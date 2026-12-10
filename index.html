@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tippathai Thaitrong Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE an Apple product page for a person: short lines, big numbers, calm space
+   IDEA the portfolio behaves like a product launch page, Kelvin is the product and results are the specs
+   PICTURE a full-width hero portrait, then a swipeable highlights reel of results in brand blues
+   COLOUR HIEX palette as one fixed world: white and Tint Blue sections, deep HIEX Blue for dark sections, Bright Blue links, Orange accent
+   TYPE HiEx Poppins Mod (Poppins fallback), heavy weights, tight tracking, very large centred headlines
+   LAYOUT centred headline bands that alternate light and dark; cards with large radii; phone stacks to one column */
+:root{color-scheme:light;
+--hiex-blue:#002D72;--middle-blue:#1658B8;--bright-blue:#157BE5;--light-blue:#CFEBFF;--tint-blue:#F2F7FE;--orange:#E35205;--light-orange:#FFB86D;--white:#FFFFFF;
+--night:#001433;
+--bg:var(--white);--ink:#0b1a33;--head:#001a42;--mute:#56657d;--line:rgba(0,45,114,.12);--panel:var(--tint-blue);--card:var(--white);--bar:var(--light-blue);--accent:var(--orange);--link:var(--bright-blue)}
+.dk{--bg:var(--night);--ink:#e8f0fb;--head:#ffffff;--mute:#9fb3d1;--line:rgba(207,235,255,.14);--panel:#062451;--card:#0a2c5e;--bar:rgba(207,235,255,.14);--link:#7cc0ff;background:var(--night);color:var(--ink)}
+.lt{background:var(--tint-blue)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:60px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 'HiEx Poppins Mod','Poppins','Helvetica Neue',Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline}
+.band{padding-block:clamp(64px,9vw,140px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1200px;margin:0 auto}
+h1,h2,h3{margin:0;color:var(--head);letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(52px,9vw,112px);font-weight:700;line-height:1.02}
+h2{font-size:clamp(36px,5.6vw,72px);font-weight:700;line-height:1.05}
+h3{font-size:clamp(20px,2vw,24px);font-weight:600;line-height:1.25;letter-spacing:-.015em}
+p{margin:0 0 12px}
+.c{text-align:center}
+.c h2,.c .sub{margin-left:auto;margin-right:auto}
+.sub{font-size:clamp(19px,2vw,24px);color:var(--mute);max-width:36ch;margin-top:18px;line-height:1.4;font-weight:500}
+.eyebrow{font-size:clamp(17px,1.6vw,21px);font-weight:600;color:var(--accent);margin-bottom:10px}
+.grad{background:linear-gradient(90deg,var(--bright-blue),#6a5cff 45%,var(--orange));-webkit-background-clip:text;background-clip:text;color:transparent}
+.dk .grad{background:linear-gradient(90deg,#7cc0ff,var(--light-orange));-webkit-background-clip:text;background-clip:text}
+
+nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.78);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:6px 22px;padding:10px max(5vw,16px);flex-wrap:wrap}
+nav b{font-size:19px;font-weight:600;color:var(--head);margin-right:auto;letter-spacing:-.01em}
+nav a.l{font-size:13px;color:#33435c}
+nav a.l:hover{color:var(--bright-blue);text-decoration:none}
+.pillbtn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 22px;border-radius:999px;background:var(--bright-blue);color:#fff;font-weight:500;font-size:17px;border:0;cursor:pointer;font-family:inherit}
+.pillbtn:hover{background:#0f6ad0;text-decoration:none}
+.pillbtn.sm{min-height:30px;padding:0 14px;font-size:13px}
+.pillbtn.ghost{background:transparent;color:var(--link);border:1.5px solid var(--link)}
+.pillbtn.ghost:hover{background:var(--link);color:#fff}
+.more-link{font-size:17px;color:var(--link)}
+.more-link::after{content:" ›";font-size:1.2em}
+.cta{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;margin-top:28px}
+.c .cta{justify-content:center}
+.prog{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:var(--orange);transform-origin:left;transform:scaleX(0)}
+
+.hero{padding-top:clamp(48px,7vw,96px);padding-bottom:0}
+.hero .sub{max-width:42ch}
+.rot{display:inline-block;color:var(--bright-blue);transition:opacity .35s,transform .35s}
+.rot.out{opacity:0;transform:translateY(.25em)}
+.hero-img{position:relative;margin:clamp(40px,5vw,64px) auto 0;max-width:1200px;border-radius:32px;overflow:hidden}
+.hero-img img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:50% 72%}
+.chip{position:absolute;background:rgba(255,255,255,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:20px;padding:14px 18px;color:var(--head);box-shadow:0 12px 30px rgba(0,20,51,.18);animation:bob 4s ease-in-out infinite}
+.chip b{display:block;font-size:clamp(24px,3vw,36px);font-weight:700;line-height:1;letter-spacing:-.02em}
+.chip span{font-size:13px;color:var(--mute)}
+.chip.a{left:4%;bottom:10%}
+.chip.b{right:4%;top:10%;animation-delay:2s}
+@keyframes bob{50%{transform:translateY(-8px)}}
+
+.hl-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px}
+.reel{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:36px max(5vw,16px) 8px;margin:0 calc(-1*max(5vw,16px));scrollbar-width:none}
+.reel::-webkit-scrollbar{display:none}
+.tile{flex:0 0 min(78vw,360px);scroll-snap-align:center;border-radius:28px;padding:30px 28px;min-height:440px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;position:relative;overflow:hidden}
+.tile .t{font-size:15px;font-weight:600;opacity:.85}
+.tile b{display:block;font-size:clamp(64px,8vw,92px);font-weight:700;letter-spacing:-.04em;line-height:1}
+.tile p{font-size:22px;font-weight:600;line-height:1.25;margin:10px 0 0;letter-spacing:-.01em}
+.tile small{display:block;font-size:14px;opacity:.75;margin-top:8px}
+.tile::after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;right:-80px;top:-80px;background:rgba(255,255,255,.08)}
+.reel-ctl{display:flex;gap:10px}
+.rbtn{width:44px;height:44px;border-radius:50%;border:0;background:#dfe8f5;color:var(--head);font-size:22px;cursor:pointer;font-family:inherit}
+.rbtn:hover{background:var(--light-blue)}
+.rbtn:focus-visible,.pillbtn:focus-visible,.tabs button:focus-visible{outline:3px solid var(--bright-blue);outline-offset:3px}
+
+.panel{background:var(--card);border-radius:28px;padding:clamp(22px,3.4vw,44px)}
+.lt .panel{background:#fff}
+.chart{margin-top:44px}
+.chart-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 16px;margin-bottom:16px}
+.chart-h p{margin:0;color:var(--mute);font-size:14px}
+.tabs{display:inline-flex;background:var(--tint-blue);border-radius:999px;padding:4px;gap:2px;flex-wrap:wrap}
+.tabs button{font:inherit;font-size:14px;min-height:36px;padding:0 16px;border-radius:999px;border:0;background:transparent;color:var(--head);cursor:pointer}
+.tabs button[aria-pressed=true]{background:#fff;box-shadow:0 2px 8px rgba(0,45,114,.15);font-weight:600}
+.row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 5.4em;gap:14px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.lab{font-size:15px;line-height:1.3;color:var(--head)}
+.lab small{display:block;color:var(--mute);font-size:13px}
+.bar{height:22px;background:var(--bar);border-radius:999px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--hiex-blue),var(--bright-blue));transform-origin:left;animation:grow 1s cubic-bezier(.2,.8,.2,1) both}
+.row.top .bar i{background:linear-gradient(90deg,var(--bright-blue),var(--orange))}
+.val{font-weight:700;font-size:20px;text-align:right;white-space:nowrap;color:var(--head)}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+
+.ticker{overflow:hidden;background:var(--night);color:#cfe3ff;padding:16px 0;white-space:nowrap;border-top:1px solid rgba(207,235,255,.1)}
+.ticker .track{display:inline-flex;gap:48px;padding-right:48px;animation:slide 40s linear infinite;font-weight:500;font-size:15px}
+.ticker .track span::before{content:"•";margin-right:48px;color:var(--light-orange)}
+.ticker:hover .track{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:56px;text-align:left}
+.flow div{background:var(--card);border-radius:24px;padding:26px;position:relative;transition:transform .4s,background .4s}
+.flow div.on{background:linear-gradient(160deg,var(--middle-blue),var(--hiex-blue));transform:translateY(-6px)}
+.flow .n{font-size:13px;font-weight:600;color:var(--light-orange)}
+.flow h3{margin:6px 0 4px;font-size:26px}
+.flow em{font-style:normal;color:var(--light-orange);font-weight:600;display:block;margin-bottom:10px}
+.flow p{font-size:15px;color:var(--mute);margin:0}
+.flow div.on p{color:#d8e6fa}
+
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 56px;align-items:center;margin-top:28px}
+.case+.case{margin-top:24px}
+.case .panel{height:100%}
+.tag{display:inline-block;font-size:14px;font-weight:600;color:var(--accent);margin-bottom:10px}
+.case h3{font-size:clamp(28px,3.4vw,42px);font-weight:700;letter-spacing:-.025em;line-height:1.08;margin-bottom:16px}
+.case dt{font-weight:600;margin-top:14px;color:var(--head);font-size:15px}
+.case dd{margin:2px 0 0;color:var(--mute);font-size:16px}
+.case dl{margin:0}
+.big{font-size:clamp(56px,7vw,96px);font-weight:700;line-height:.95;letter-spacing:-.05em}
+.big+span{display:block;font-weight:600;margin:8px 0 18px;color:var(--head);font-size:19px}
+.db{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line);font-size:14px;color:var(--head)}
+.trk{position:relative;height:24px}
+.trk::before{content:"";position:absolute;left:0;right:0;top:11px;height:2px;background:var(--bar)}
+.trk b{position:absolute;top:11px;height:2px;background:var(--bright-blue);transition:width 1s ease-out .2s}
+.trk s,.trk u{position:absolute;top:5px;width:14px;height:14px;border-radius:50%;margin-left:-7px}
+.trk s{background:var(--card);border:2px solid var(--mute)}
+.trk u{background:var(--bright-blue);transition:left 1s ease-out .2s}
+.db em{font-style:normal;color:var(--mute);white-space:nowrap}
+.db em strong{color:var(--head)}
+.more{margin-top:14px;color:var(--mute);font-size:15px}
+.soon ul{margin:10px 0 16px;padding-left:20px;color:var(--mute);font-size:15px}
+.soon img{border-radius:18px;aspect-ratio:16/10;object-fit:cover;width:100%}
+
+.stat3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.stat3 div{padding:4px 8px 0 0}
+.stat3 b{display:block;font-size:clamp(34px,4vw,52px);font-weight:700;color:var(--head);line-height:1.05;letter-spacing:-.03em}
+.stat3 span{font-size:14px;color:var(--mute)}
+.net{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px 40px;margin-top:56px;align-items:stretch;text-align:left}
+.pp{margin-top:26px}
+.pill{display:inline-block;padding:7px 15px;border-radius:999px;font-size:14px;margin:0 6px 8px 0;color:var(--head);background:var(--panel);transition:opacity .4s,transform .4s,background .25s}
+.pill:hover{background:var(--bright-blue);color:#fff}
+.pp .pill{opacity:0;transform:translateY(10px) scale(.95)}
+.pp.in .pill{opacity:1;transform:none}
+.map{background:var(--card);border-radius:28px;overflow:hidden}
+#netfig{position:relative;min-height:420px}
+#netfig>svg{position:absolute;inset:0;width:100%;height:100%}
+#netsvg text{font:500 13px 'Poppins',sans-serif;fill:var(--head);paint-order:stroke;stroke:var(--card);stroke-width:4px}
+#netsvg .sub2{font-size:12px;fill:var(--mute);font-weight:400}
+#netsvg .ln{fill:none;stroke:rgba(124,192,255,.35);stroke-width:2;stroke-dasharray:6 6;transition:stroke .3s}
+#netsvg .nd{fill:var(--card);stroke:#7cc0ff;stroke-width:2;transition:fill .3s}
+#netsvg .hub{fill:var(--bright-blue);stroke:var(--light-orange);stroke-width:3}
+#netsvg .ring{fill:none;stroke:var(--light-orange);stroke-width:2;transform-box:fill-box;transform-origin:center;animation:ring 2.4s ease-out infinite}
+@keyframes ring{from{transform:scale(1);opacity:.8}to{transform:scale(2.4);opacity:0}}
+#netsvg .dot{fill:var(--light-orange)}
+#netsvg .dotg{fill:rgba(207,235,255,.10)}
+#netsvg g.k{cursor:pointer}
+#netsvg g.k.hl .nd{fill:#7cc0ff}
+#netsvg .ln.hl{stroke:#7cc0ff;stroke-dasharray:none}
+.markets{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:16px;text-align:left}
+.markets div{background:var(--card);border-radius:22px;padding:18px 20px;transition:transform .3s,box-shadow .3s}
+.markets b{display:block;color:var(--head);font-weight:600}
+.markets span{font-size:14px;color:var(--mute)}
+.markets div.hl,.markets div:hover{transform:translateY(-4px);box-shadow:0 0 0 2px var(--light-orange)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:16px;text-align:left}
+.two .panel h3{margin-bottom:10px}
+.two .panel p{color:var(--mute);margin:0;font-size:16px}
+
+.cgrid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:40px 64px;margin-top:56px;align-items:center;text-align:left}
+.phone{margin:0 auto;background:#0d0d0f;border-radius:44px;padding:12px;box-shadow:0 30px 60px rgba(0,20,51,.22),inset 0 0 0 2px #2b2b30;max-width:380px;transform:rotate(-3deg);transition:transform .5s}
+.phone:hover{transform:rotate(0) translateY(-6px)}
+.phone img{border-radius:32px}
+.phone figcaption{color:#c9d3e2;font-size:13px;text-align:center;padding:12px 4px 4px}
+.why{list-style:none;margin:16px 0 0;padding:0;counter-reset:w}
+.why li{counter-increment:w;display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+.why li::before{content:counter(w);width:32px;height:32px;border-radius:50%;background:var(--light-blue);color:var(--hiex-blue);font-weight:600;display:flex;align-items:center;justify-content:center;transition:background .3s,color .3s}
+.why li:hover::before{background:var(--orange);color:#fff}
+.why b{display:block;color:var(--head);font-weight:600}
+.why span{color:var(--mute);font-size:15px}
+.kol{margin-top:56px;background:linear-gradient(150deg,var(--middle-blue),var(--hiex-blue));border-radius:28px;padding:clamp(26px,4vw,48px);color:#fff;text-align:left;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px 48px;align-items:center}
+.kol h3{color:#fff;font-size:clamp(30px,3.6vw,44px);font-weight:700}
+.kol p{color:#d8e6fa;margin:12px 0 0}
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.steps div{background:rgba(255,255,255,.1);border-radius:20px;padding:18px;font-size:15px;transition:background .3s}
+.steps div:hover{background:rgba(255,255,255,.18)}
+.steps div b{display:block;color:var(--light-orange);font-size:22px;font-weight:700;margin-bottom:2px}
+
+.gallery{columns:3 260px;column-gap:18px;margin-top:56px;text-align:left}
+.gallery figure{break-inside:avoid;margin:0 0 18px;background:var(--card);border-radius:24px;overflow:hidden;cursor:zoom-in;transition:transform .3s,box-shadow .3s}
+.gallery figure:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,45,114,.14)}
+.gallery .im{overflow:hidden}
+.gallery img{transition:transform .6s}
+.gallery figure:hover img{transform:scale(1.05)}
+.gallery figcaption{padding:14px 18px 18px;font-size:14px;color:var(--mute)}
+.gallery figcaption b{display:block;color:var(--head);font-weight:600;font-size:16px}
+.gallery figure:focus-visible{outline:3px solid var(--bright-blue);outline-offset:3px}
+
+.tl{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;text-align:left}
+.tl li{background:var(--card);border-radius:22px;padding:18px 16px;transition:transform .3s,background .3s}
+.tl li:hover{transform:translateY(-4px)}
+.tl li.now{background:linear-gradient(160deg,var(--bright-blue),var(--hiex-blue))}
+.tl li.now *{color:#fff!important}
+.yr{font-weight:700;font-size:22px;color:var(--accent);letter-spacing:-.02em}
+.tl strong{display:block;line-height:1.3;margin:6px 0;font-weight:600;font-size:15px;color:var(--head)}
+.tl span{display:block;font-size:13px;color:var(--mute);line-height:1.45}
+
+.kit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:56px;text-align:left}
+.kit h3{margin-bottom:16px}
+.cred{border-top:1px solid var(--line);padding:13px 0}
+.cred strong{display:block;font-weight:600;color:var(--head);font-size:16px}
+.cred span{color:var(--mute);font-size:14px}
+.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px;text-align:left}
+
+.tools p{font-size:14px;color:var(--mute);margin:6px 0 0}
+
+.quote{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:56px;text-align:left}
+.quote blockquote{margin:0;font-size:clamp(24px,2.6vw,32px);line-height:1.25;font-weight:600;color:var(--head);letter-spacing:-.02em}
+.otas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:16px;text-align:left}
+.oc{background:var(--card);border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:12px;transition:transform .3s,box-shadow .3s}
+.oc:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,45,114,.14)}
+.oc figure{margin:0;height:64px;background:#fff;border:1px solid var(--line);border-radius:16px;display:flex;align-items:center;justify-content:center;padding:8px}
+.oc figure img{max-height:100%;max-width:100%;object-fit:contain;transition:transform .3s}
+.oc:hover figure img{transform:scale(1.08)}
+.beh{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--head);font-size:15px}
+.beh svg{flex:none;width:36px;height:36px;padding:7px;border-radius:50%;background:var(--light-blue);color:var(--hiex-blue);transition:background .3s,color .3s}
+.oc:hover .beh svg{background:var(--orange);color:#fff}
+.win{font-size:12px;color:var(--mute)}
+.win .ax{position:relative;height:20px;margin:4px 0 2px;border-radius:999px;background:var(--tint-blue);overflow:hidden}
+.win .zone{position:absolute;top:0;bottom:0;background:linear-gradient(90deg,var(--bright-blue),var(--middle-blue));border-radius:999px;transform:scaleX(0);transform-origin:var(--o,left);transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
+.win.in .zone{transform:scaleX(1)}
+.win .ends{display:flex;justify-content:space-between}
+.oc p{margin:0;font-size:14px;color:var(--mute)}
+.oc .play{margin-top:auto;padding-top:10px;border-top:1px solid var(--line);font-size:14px;color:var(--head)}
+.oc .play b{color:var(--accent);font-weight:600}
+.tabs{background:#e3ecf8}
+#distribution .oc{background:var(--tint-blue)}
+.fine{color:var(--mute);font-size:13px;margin:16px 0 0}
+
+footer .contact{margin-top:28px;font-size:17px;color:var(--mute);line-height:2}
+.cpy{font:inherit;font-size:13px;min-height:30px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--head);cursor:pointer;margin-left:6px}
+.cpy:hover{background:var(--bright-blue);border-color:var(--bright-blue)}
+.note{font-size:12px;color:var(--mute);margin:48px auto 0;max-width:70ch;border-top:1px solid var(--line);padding-top:18px}
+
+.lb{position:fixed;inset:0;z-index:20;background:rgba(0,10,26,.94);display:none;align-items:center;justify-content:center;padding:56px 16px 24px;flex-direction:column;gap:12px}
+.lb.open{display:flex}
+.lb img{max-height:78vh;max-width:min(1100px,100%);border-radius:18px;object-fit:contain}
+.lb p{color:#fff;margin:0;text-align:center;max-width:60ch;font-size:15px}
+.lb p b{display:block}
+.lb button{position:absolute;font:inherit;background:rgba(255,255,255,.9);color:var(--hiex-blue);border:0;border-radius:999px;width:46px;height:46px;font-size:20px;cursor:pointer}
+.lb .x{top:12px;right:16px}.lb .pv{left:16px;top:50%}.lb .nx{right:16px;top:50%}
+
+@supports (animation-timeline:view()){
+  .rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 28%}
+  .hero-img img{animation:settle linear both;animation-timeline:view();animation-range:entry 0% exit 60%}
+}
+@keyframes rise{from{opacity:0;transform:translateY(48px)}to{opacity:1;transform:none}}
+@keyframes settle{from{transform:scale(1.12)}to{transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.pp .pill,.win .zone{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+@media(max-width:1000px){.tl{grid-template-columns:repeat(4,minmax(0,1fr))}.otas{grid-template-columns:repeat(2,minmax(0,1fr))}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.case .st{order:-1}.case,.net,.cgrid,.kol,.kit,.quote,.two{grid-template-columns:minmax(0,1fr)}.tools{grid-template-columns:repeat(2,minmax(0,1fr))}.markets{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-img img{aspect-ratio:4/5}.chip.b{top:auto;bottom:28%}}
+@media(max-width:600px){nav a.l{display:none}.row{grid-template-columns:minmax(0,1fr) 4.6em;gap:4px 10px}.lab{grid-column:1/-1}.val{font-size:18px}.flow,.tools,.markets,.otas,.steps{grid-template-columns:minmax(0,1fr)}.tl{grid-template-columns:repeat(2,minmax(0,1fr))}.db{grid-template-columns:minmax(0,1fr)}.stat3 b{font-size:30px}.tile{min-height:380px}.hero-img{border-radius:22px}.chip{padding:10px 14px}}
+
+.lang{display:inline-flex;background:#e3ecf8;border-radius:999px;padding:3px;gap:2px}
+.lang button{font:inherit;font-size:12px;font-weight:600;min-height:28px;min-width:36px;padding:0 10px;border-radius:999px;border:0;background:transparent;color:#33435c;cursor:pointer}
+.lang button[aria-pressed=true]{background:#fff;color:var(--head);box-shadow:0 1px 4px rgba(0,45,114,.18)}
+.lang button:focus-visible{outline:3px solid var(--bright-blue);outline-offset:2px}
+html[lang=th] body,html[lang=th] button,html[lang=th] #netsvg text{font-family:'HiEx Poppins Mod','Poppins','Noto Sans Thai',sans-serif}
+html[lang=th] body{line-height:1.7}
+html[lang=th] h1,html[lang=th] h2,html[lang=th] h3,html[lang=th] .tile p,html[lang=th] blockquote{letter-spacing:0;line-height:1.3}
+html[lang=th] h1{font-size:clamp(40px,7vw,88px)}
+html[lang=th] h2{font-size:clamp(30px,4.6vw,60px)}
+html[lang=th] .case h3{font-size:clamp(26px,3vw,38px)}
+html[lang=th] .sub{line-height:1.6}
+
+.otg{margin-top:56px;text-align:left;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px 32px}
+.otg h3{font-size:clamp(28px,3.4vw,42px);font-weight:700}
+.otg p{color:var(--mute);margin:0;max-width:52ch}
+.bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:200px;gap:14px;margin-top:20px;text-align:left}
+.bento figure{margin:0;position:relative;border-radius:24px;overflow:hidden;cursor:zoom-in;background:var(--card)}
+.bento figure img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.bento figure:hover img{transform:scale(1.05)}
+.bento figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;background:linear-gradient(transparent,rgba(0,15,40,.85));color:#fff;font-size:13px;line-height:1.35}
+.bento figcaption b{display:block;font-size:15px;font-weight:600}
+.bento figure:focus-visible{outline:3px solid var(--light-orange);outline-offset:3px}
+.c2{grid-column:span 2}.r2{grid-row:span 2}
+@media(max-width:820px){.bento{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:170px}.bento .r2{grid-row:span 2}.bento .tall{grid-column:span 1}}
+@media(max-width:480px){.bento{grid-auto-rows:150px}.bento figure:not(.c2) figcaption span{display:none}}
+
+.creds{display:grid;gap:10px}
+.cr{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px;border-radius:20px;background:var(--tint-blue);transition:transform .3s,box-shadow .3s}
+.cr:hover{transform:translateX(6px);box-shadow:0 10px 24px rgba(0,45,114,.12)}
+.cr .ico{width:52px;height:52px;border-radius:16px;display:flex;align-items:center;justify-content:center;color:#fff;transition:transform .4s}
+.cr:hover .ico{transform:rotate(-8deg) scale(1.06)}
+.cr .ico svg{width:26px;height:26px}
+.cr strong{display:block;font-weight:600;color:var(--head);font-size:15px;line-height:1.3}
+.cr span{color:var(--mute);font-size:13px}
+.cr em{font-style:normal;font-size:12px;font-weight:600;padding:5px 10px;border-radius:999px;background:#fff;color:var(--middle-blue);white-space:nowrap}
+.sys-h{margin:24px 0 10px;font-weight:600;color:var(--head)}
+.sys{display:flex;flex-wrap:wrap;gap:8px}
+.sys span{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:var(--tint-blue);font-size:14px;color:var(--head);transition:transform .25s,background .25s,color .25s}
+.sys span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--dot)}
+.sys span:hover{transform:translateY(-3px);background:var(--hiex-blue);color:#fff}
+.built{margin-top:56px;text-align:left;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px 32px}
+.built h3{font-size:clamp(28px,3.4vw,42px);font-weight:700}
+.built p{color:var(--mute);margin:0;max-width:52ch}
+.tools article{background:var(--card);border-radius:24px;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.tools article:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,45,114,.14)}
+.tools .mock{height:150px;padding:18px;background:linear-gradient(150deg,var(--middle-blue),var(--hiex-blue));position:relative;overflow:hidden}
+.tools .txt{padding:20px 22px 22px}
+.tools .txt p{font-size:14px;color:var(--mute);margin:6px 0 0}
+.mrow{display:grid;grid-template-columns:48px minmax(0,1fr) 34px;gap:8px;align-items:center;margin-bottom:9px}
+.mrow i{height:8px;border-radius:999px;background:rgba(255,255,255,.35)}
+.mrow b{height:10px;border-radius:999px;background:linear-gradient(90deg,var(--light-blue),var(--light-orange));transform-origin:left;animation:bar 3.6s ease-in-out infinite}
+.mrow u{height:8px;border-radius:999px;background:rgba(255,255,255,.6)}
+@keyframes bar{0%,100%{transform:scaleX(.45)}50%{transform:scaleX(1)}}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.cal i{aspect-ratio:1;border-radius:6px;background:rgba(255,255,255,.14);animation:fill 4.2s ease-in-out infinite}
+@keyframes fill{0%,20%{background:rgba(255,255,255,.14)}40%,80%{background:var(--c)}100%{background:rgba(255,255,255,.14)}}
+.chk{list-style:none;margin:0;padding:0}
+.chk li{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.chk li span{width:20px;height:20px;border-radius:6px;border:2px solid rgba(255,255,255,.6);display:flex;align-items:center;justify-content:center;flex:none}
+.chk li span::after{content:"✓";color:var(--hiex-blue);font-size:13px;font-weight:700;opacity:0;animation:tick 4.8s infinite;animation-delay:inherit}
+.chk li span{animation:box 4.8s infinite}
+@keyframes box{0%,15%{background:transparent}25%,85%{background:var(--light-orange);border-color:var(--light-orange)}100%{background:transparent}}
+@keyframes tick{0%,15%{opacity:0}25%,85%{opacity:1}100%{opacity:0}}
+.chk li i{height:8px;border-radius:999px;background:rgba(255,255,255,.4)}
+@media(max-width:600px){.cr{grid-template-columns:44px minmax(0,1fr)}.cr .ico{width:44px;height:44px}.cr em{grid-column:2;justify-self:start}}
+
+#skills{display:grid;gap:12px}
+.sk{background:var(--tint-blue);border-radius:20px;padding:16px 16px 8px;transition:transform .3s,box-shadow .3s}
+.sk:hover{transform:translateX(6px);box-shadow:0 10px 24px rgba(0,45,114,.12)}
+.sk-h{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.sk-h .ico{width:40px;height:40px;border-radius:13px;display:flex;align-items:center;justify-content:center;color:#fff;flex:none;transition:transform .4s}
+.sk:hover .sk-h .ico{transform:rotate(-8deg) scale(1.06)}
+.sk-h .ico svg{width:20px;height:20px}
+.sk-h b{font-weight:700;color:var(--head);font-size:18px}
+.sk-h small{margin-left:auto;font-size:12px;font-weight:600;color:var(--middle-blue);background:#fff;border-radius:999px;padding:3px 10px}
+.sk .pill{background:#fff}
+
+.levers{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:32px}
+.levers span{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;background:var(--tint-blue);font-size:14px;font-weight:500;color:var(--head);transition:transform .25s,background .25s,color .25s}
+.levers span b{color:var(--accent);font-weight:700}
+.levers span:hover{transform:translateY(-3px);background:var(--hiex-blue);color:#fff}
+.levers span:hover b{color:var(--light-orange)}
+.pk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:32px;text-align:left}
+.pk-h{display:flex;justify-content:space-between;align-items:start;gap:12px;flex-wrap:wrap}
+.pk-h h3{font-size:clamp(24px,2.6vw,32px);font-weight:700}
+.pk-n{font-size:13px;color:var(--mute);margin:14px 0 8px}
+.prow{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 4.6em;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}
+.prow .nm{font-size:14px;color:var(--head);line-height:1.3}
+.prow .nm small{display:block;font-size:12px;color:var(--mute)}
+.prow .br{height:16px;background:#fff;border-radius:999px;overflow:hidden}
+.prow .br i{display:block;height:100%;border-radius:999px;background:var(--g);transform-origin:left;animation:grow 1s cubic-bezier(.2,.8,.2,1) both}
+.prow .pr{font-weight:700;font-size:15px;text-align:right;white-space:nowrap;color:var(--head)}
+.offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13em),1fr));gap:10px;margin-top:16px}
+.offers div{background:#fff;border-radius:18px;padding:14px 16px;transition:transform .3s,box-shadow .3s}
+.offers div:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,45,114,.12)}
+.offers b{display:block;font-size:22px;font-weight:700;color:var(--head);letter-spacing:-.02em}
+.offers strong{display:block;font-size:14px;color:var(--head);font-weight:600}
+.offers span{font-size:12px;color:var(--mute)}
+.offers .hot{display:inline-block;margin-top:6px;font-size:11px;font-weight:700;color:#fff;background:var(--orange);border-radius:999px;padding:2px 8px;font-style:normal}
+.mx table{width:100%;border-collapse:separate;border-spacing:0 8px;font-size:14px}
+.mx th{font-size:12px;font-weight:600;color:var(--mute);text-align:right;padding:0 8px}
+.mx th:first-child{text-align:left}
+.mx td{background:#fff;padding:10px 8px;text-align:right;white-space:nowrap;color:var(--head)}
+.mx td:first-child{text-align:left;border-radius:14px 0 0 14px;font-weight:600;white-space:normal}
+.mx td:last-child{border-radius:0 14px 14px 0}
+.mx td b{font-size:17px;font-weight:700}
+.mx td s{text-decoration:none;font-size:11px;font-weight:700;color:#fff;background:var(--bright-blue);border-radius:999px;padding:1px 7px;margin-left:6px}
+@media(max-width:820px){.pk{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.prow{grid-template-columns:minmax(0,1fr) 4.6em}.prow .nm{grid-column:1/-1}}
+
+.lg{display:flex;flex-wrap:wrap;gap:6px 18px;margin:0 0 6px;font-size:12px;color:var(--mute)}
+.lg span{display:inline-flex;align-items:center;gap:6px}
+.lg i{width:22px;height:8px;border-radius:999px;display:inline-block}
+.lg b{font-weight:500}
+.prow.new{background:#fff;border-radius:12px;padding-left:8px;padding-right:8px;border-bottom-color:transparent;margin:3px 0}
+.prow .nm .hot{display:inline-block;margin-left:6px;font-size:10px;font-weight:700;color:#fff;background:var(--orange);border-radius:999px;padding:1px 7px;font-style:normal;vertical-align:2px}
+.pk-x{font-size:14px;color:var(--head);margin:12px 0 0;padding:12px 14px;border-radius:14px;background:#fff;border-left:3px solid var(--orange)}
+.offers .note2{grid-column:1/-1;background:linear-gradient(150deg,var(--middle-blue),var(--hiex-blue))}
+.offers .note2 strong{color:#fff}
+.offers .note2 span{color:#d8e6fa}
+
+.scope{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:40px}
+.scope div{background:#fff;border-radius:22px;padding:20px 18px;text-align:left}
+.scope b{display:block;font-size:clamp(40px,5vw,60px);font-weight:700;line-height:1;letter-spacing:-.04em;background:linear-gradient(90deg,var(--bright-blue),var(--orange));-webkit-background-clip:text;background-clip:text;color:transparent}
+.scope span{font-size:14px;color:var(--mute)}
+.plays{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px;text-align:left}
+.play{background:#fff;border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:10px;transition:transform .3s,box-shadow .3s}
+.play:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,45,114,.14)}
+.play .pi{width:44px;height:44px;border-radius:14px;background:linear-gradient(150deg,var(--bright-blue),var(--hiex-blue));color:#fff;display:flex;align-items:center;justify-content:center;transition:transform .4s}
+.play:hover .pi{transform:rotate(-8deg) scale(1.06);background:linear-gradient(150deg,var(--light-orange),var(--orange))}
+.play .pi svg{width:22px;height:22px}
+.play h3{font-size:21px}
+.play p{margin:0;color:var(--mute);font-size:15px}
+.pt{margin-top:auto;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;align-items:center;padding-top:14px;border-top:1px solid var(--line)}
+.pt small{display:block;font-size:11px;font-weight:600;color:var(--accent);text-transform:none}
+.pt span{font-size:13px;color:var(--head);line-height:1.35}
+.pt i{font-style:normal;font-size:20px;color:var(--bright-blue);transition:transform .4s}
+.play:hover .pt i{transform:translateX(6px)}
+.dir{max-width:46ch;margin:18px auto 0;padding:14px 20px;border-radius:18px;background:rgba(255,255,255,.08);color:#e8f0fb;font-size:16px}
+@media(max-width:1000px){.plays{grid-template-columns:repeat(2,minmax(0,1fr))}.scope{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.plays{grid-template-columns:minmax(0,1fr)}}
+
+.qt{position:relative;max-width:920px;margin:48px auto 0;padding:clamp(32px,5vw,64px);border-radius:32px;background:var(--tint-blue);text-align:left;overflow:hidden;transition:transform .4s,box-shadow .4s}
+.qt:hover{transform:translateY(-4px);box-shadow:0 24px 50px rgba(0,45,114,.12)}
+.qt .qm{position:absolute;top:-30px;left:24px;font-size:220px;line-height:1;font-weight:700;background:linear-gradient(160deg,var(--bright-blue),var(--orange));-webkit-background-clip:text;background-clip:text;color:transparent;opacity:.25;pointer-events:none}
+.qt blockquote{position:relative;margin:0;font-size:clamp(22px,2.6vw,32px);line-height:1.35;font-weight:600;color:var(--head);letter-spacing:-.015em}
+.qt mark{background:linear-gradient(transparent 60%,rgba(255,184,109,.55) 60%);color:inherit;padding:0 2px}
+.qth{margin:18px 0 0;color:var(--mute);font-size:16px;line-height:1.7}
+.qth small{font-size:12px}
+.qt figcaption{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
+.qt .av{width:56px;height:56px;border-radius:50%;background:linear-gradient(150deg,var(--bright-blue),var(--hiex-blue));color:#fff;font-weight:700;font-size:18px;display:flex;align-items:center;justify-content:center;flex:none}
+.qt figcaption b{display:block;font-size:18px;color:var(--head)}
+.qt figcaption div span{display:block;font-size:14px;color:var(--mute)}
+.qt figcaption small{font-size:12px;color:var(--mute)}
+.qtags{margin-left:auto;display:flex;flex-wrap:wrap;gap:6px}
+.qtags em{font-style:normal;font-size:12px;font-weight:600;color:var(--middle-blue);background:#fff;border-radius:999px;padding:5px 11px}
+.qt .more-link{display:inline-block;margin-top:18px}
+@media(max-width:600px){.qtags{margin-left:0}.qt .qm{font-size:160px}.qt blockquote{font-size:20px}}
+
+.journey{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:56px;text-align:left;position:relative}
+.journey::before{content:"";position:absolute;left:24px;right:24px;top:26px;height:2px;background:linear-gradient(90deg,var(--bright-blue),var(--light-orange));opacity:.6}
+.stop{position:relative;background:var(--card);border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:12px;transition:transform .3s,box-shadow .3s}
+.stop:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,0,0,.3)}
+.sh{display:flex;align-items:center;gap:12px}
+.sn{width:40px;height:40px;border-radius:50%;background:linear-gradient(150deg,var(--bright-blue),var(--hiex-blue));color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;flex:none;box-shadow:0 0 0 6px var(--night);transition:background .3s}
+.stop:hover .sn{background:linear-gradient(150deg,var(--light-orange),var(--orange))}
+.stop h3{font-size:22px}
+.stop p{margin:0;color:var(--mute);font-size:14px}
+.thumbs{display:grid;gap:8px;height:130px;overflow:hidden;border-radius:14px}
+.thumbs.t2{grid-template-columns:1fr 1fr}
+.thumbs img{width:100%;height:130px;object-fit:cover;object-position:50% 25%;border-radius:14px;transition:transform .5s}
+.stop:hover .thumbs img{transform:scale(1.04)}
+.stop ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.stop li{font-size:13px;color:var(--head);padding-left:18px;position:relative}
+.stop li::before{content:"";position:absolute;left:0;top:7px;width:8px;height:8px;border-radius:50%;background:var(--light-orange)}
+.rules{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:48px;text-align:left}
+.rule{border-radius:24px;padding:22px;background:linear-gradient(160deg,rgba(21,123,229,.22),rgba(0,45,114,.15));border:1px solid var(--line);transition:transform .3s,border-color .3s}
+.rule:hover{transform:translateY(-4px);border-color:var(--light-orange)}
+.rule b{display:block;font-size:13px;color:var(--light-orange);font-weight:700}
+.rule h3{font-size:20px;margin:6px 0 8px}
+.rule p{margin:0;font-size:14px;color:var(--mute)}
+@media(max-width:1000px){.journey,.rules{grid-template-columns:repeat(2,minmax(0,1fr))}.journey::before{display:none}}
+@media(max-width:600px){.journey,.rules{grid-template-columns:minmax(0,1fr)}.thumbs,.thumbs img{height:160px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Kelvin</b><a class="l" href="#highlights" data-t="n1">Highlights</a><a class="l" href="#cases" data-t="n2">Case studies</a><a class="l" href="#packages" data-t="n8">Packages</a><a class="l" href="#scale" data-t="n9">Scale</a><a class="l" href="#network" data-t="n3">Network</a><a class="l" href="#content" data-t="n4">Content</a><a class="l" href="#brand" data-t="n10">Brand</a><a class="l" href="#work" data-t="n5">Work</a><a class="l" href="#career" data-t="n6">Career</a><div class="lang" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="th" aria-pressed="false">TH</button></div><a class="pillbtn sm" href="#contact" data-t="n7">Contact</a></div><i class="prog" id="prog"></i></nav>
+
+<header class="band hero c"><div class="wrap">
+  <p class="eyebrow">Tippathai (Kelvin) Thaitrong</p>
+  <h1 data-t="h1">Demand in.<br><span class="grad">Revenue out.</span></h1>
+  <p class="sub"><span data-t="hs">Commercial strategy across Marketing, Revenue, Distribution and Sales, from one hotel to a multi-country portfolio. Built for</span> <span class="rot" id="rot">revenue</span><span data-t="hp">.</span></p>
+  <div class="cta"><a class="pillbtn" href="#highlights" data-t="c1">See the results</a><a class="more-link" href="#contact" data-t="c2">Get in touch</a></div>
+  <figure class="hero-img" style="margin-bottom:0"><img src="img/portrait.jpg" alt="Portrait of Tippathai (Kelvin) Thaitrong"><div class="chip a"><b>34.5x</b><span data-t="ch1">ROAS at launch</span></div><div class="chip b"><b>+100.1%</b><span data-t="ch2">OTA revenue</span></div></figure>
+</div></header>
+
+<section class="band" id="highlights"><div class="wrap">
+  <div class="hl-head"><h2 data-t="hl">Get the highlights.</h2><div class="reel-ctl"><button class="rbtn" type="button" id="prev" aria-label="Previous highlight">‹</button><button class="rbtn" type="button" id="next" aria-label="Next highlight">›</button></div></div>
+  <div class="reel" id="reel"></div>
+  <div class="panel lt chart rv" style="background:var(--tint-blue)">
+    <div class="chart-h"><div><h3 data-t="nh">The numbers. In full.</h3><p data-t="np">Year-on-year uplift, VHG Hospitality Asia portfolio, 2024 to 2026</p></div><div class="tabs" id="tabs"><button type="button" aria-pressed="true" data-f="all" data-t="ta">All</button><button type="button" aria-pressed="false" data-f="Anurak">Anurak</button><button type="button" aria-pressed="false" data-f="Cardamom">Cardamom</button></div></div>
+    <div id="bars"></div>
+  </div>
+</div></section>
+
+<div class="ticker" aria-label="Channels and partners I work with"><div class="track" id="ticker"></div></div>
+
+<section class="band dk c"><div class="wrap">
+  <p class="eyebrow" data-t="fe">How I work</p>
+  <h2 data-t="fh">Four teams.<br><span class="grad">One revenue goal.</span></h2>
+  <p class="sub" data-t="fs">Marketing creates demand. Distribution captures it. Revenue optimises it. Sales expands it.</p>
+  <div class="flow rv" id="flow"></div>
+</div></section>
+
+<section class="band lt" id="cases"><div class="wrap">
+  <div class="c"><p class="eyebrow" data-t="ce">Case studies</p><h2 data-t="chh">Real hotels.<br>Real numbers.</h2></div>
+  <div id="caselist"></div>
+</div></section>
+
+<section class="band c" id="packages"><div class="wrap">
+  <p class="eyebrow" data-t="pke">Packages and rates</p>
+  <h2 data-t="pkh">Priced by data.<br><span class="grad">Packaged with purpose.</span></h2>
+  <p class="sub" data-t="pks">I reset package rates at Anurak Community Lodge and Cardamom Tented Camp using historical booking data, then built new packages and low-season offers to reach guests the hotels were missing.</p>
+  <div class="levers" id="levers"></div>
+  <div class="pk">
+    <div class="panel lt rv" style="background:var(--tint-blue)">
+      <div class="pk-h"><div><span class="tag">Anurak Community Lodge, Khao Sok</span><h3 data-t="pka">Rates reset. Three journeys built.</h3></div><a class="more-link" href="https://anuraklodge.com/packages-specials/" data-t="pkv">See it live</a></div>
+      <p class="pk-n" data-t="pkan">Price per person, THB</p>
+      <div class="lg"><span><i style="background:linear-gradient(90deg,#157BE5,#E35205)"></i><b data-t="lg1">Built end to end: concept, itinerary and rate</b></span><span><i style="background:linear-gradient(90deg,#002D72,#157BE5)"></i><b data-t="lg2">Rate reset from historical data</b></span></div>
+      <div id="anu"></div>
+      <p class="pk-x" data-t="pkx">The three new journeys open Cheow Lan Lake and Ratchaprapha to budget travellers, Thai locals and expats, from THB 7,000 to 7,700 per person, against THB 11,440 and up for the core packages.</p>
+      <p class="pk-n" style="margin-top:20px" data-t="pko">Low-season offers I created</p>
+      <div class="offers" id="anuoff"></div>
+    </div>
+    <div class="panel lt rv" style="background:var(--tint-blue)">
+      <div class="pk-h"><div><span class="tag">Cardamom Tented Camp, Cambodia</span><h3 data-t="pkc">One camp. A rate for every guest.</h3></div><a class="more-link" href="https://cardamomtentedcamp.com/getaway/" data-t="pkv2">See it live</a></div>
+      <p class="pk-n" data-t="pkcn">Rates reset from historical data across stay length, tent type, solo travellers and Cambodia residents. Price per person, USD.</p>
+      <div class="mx scroll" id="mx"></div>
+      <div class="offers" id="caroff"></div>
+    </div>
+  </div>
+  <p class="fine" data-t="pkf">Published prices on the hotel websites, November 2026.</p>
+</div></section>
+
+<section class="band lt c" id="scale"><div class="wrap">
+  <p class="eyebrow" data-t="sce">Portfolio thinking</p>
+  <h2 data-t="sch">Proven at property level.<br><span class="grad">Built for portfolio scale.</span></h2>
+  <p class="sub" data-t="scs">Most of my work already spans more than one hotel. These are the playbooks I would take to a cluster, a country or a region.</p>
+  <div class="scope" id="scope"></div>
+  <div class="plays" id="plays"></div>
+</div></section>
+
+<section class="band dk c" id="network"><div class="wrap">
+  <p class="eyebrow" data-t="ne">B2B network</p>
+  <h2 data-t="nhh">Friends in<br><span class="grad">every market.</span></h2>
+  <p class="sub" data-t="ns">Travel agents and DMCs bring the long lead time, high-value business OTAs alone cannot. I build those partnerships, and keep them busy.</p>
+  <div class="net">
+    <div class="panel rv">
+      <div class="stat3">
+        <div><b>70+</b><span data-t="s1">trade contracts in 7 countries</span></div>
+        <div><b>20+</b><span data-t="s2">deals before opening</span></div>
+        <div><b>THB 1.7M</b><span data-t="s3">group bookings</span></div>
+      </div>
+      <h3 style="margin-top:28px" data-t="ph">Partners onboarded or reactivated</h3>
+      <div id="partners" class="pp"></div>
+    </div>
+    <div class="map rv"><div class="fig" id="netfig"><svg id="netsvg" role="img" aria-label="Network map linking the properties in Thailand and Cambodia to trade partners in Europe, North America, Australia and New Zealand, Vietnam and Singapore"></svg></div></div>
+  </div>
+  <div class="markets" id="markets"></div>
+  <div class="otg"><h3 data-t="gh">On the ground.</h3><p data-t="gs">Partnerships are built face to face: with OTA market managers, at trade shows and across industry events.</p></div>
+  <div class="bento" id="bento"></div>
+  <div class="two">
+    <div class="panel"><h3 data-t="ah">Agencies, aligned.</h3><p data-t="ap">I brief and manage digital marketing, social media and PR agencies, including Syndacast, Move Ahead Media and Delivering Asia: setting the commercial goal, signing off creative and holding campaigns to booking and ROAS targets, not reach alone. At IHG I also work with IHGANA Marketing Shared Services.</p></div>
+    <div class="panel"><h3 data-t="th3">Trade sales, simplified.</h3><p data-t="tp">Contract rates for every property, a Group and Series Booking Tracker, an Agent Inspection and FAM Trip SOP, and sales kits for standard and VIP accounts. Partners get fast, accurate answers.</p></div>
+  </div>
+</div></section>
+
+<section class="band c" id="content"><div class="wrap">
+  <p class="eyebrow" data-t="ke">Content and creators</p>
+  <h2 data-t="kh">Posts with<br><span class="grad">a purpose.</span></h2>
+  <p class="sub" data-t="ks">Every post has a job. Move a booking window. Grow a direct channel. Tie the stay to loyalty.</p>
+  <div class="cgrid">
+    <figure class="phone rv"><img src="img/post-launch.jpg" alt="Bilingual launch post announcing bookings from 15 January 2027 with the IHG Global Cyber Sale" loading="lazy"><figcaption data-t="kc">Launch post, Holiday Inn Express &amp; Suites Bangkok Sukhumvit Asoke, November 2026</figcaption></figure>
+    <div class="rv">
+      <h3 data-t="wh">Six reasons it works.</h3>
+      <ol class="why" id="why"></ol>
+    </div>
+  </div>
+  <div class="kol rv">
+    <div>
+      <h3 data-t="oh">Creators who convert.</h3>
+      <p data-t="op">I select and brief KOLs and travel creators whose audience matches the guest a property needs, then build their content around a bookable offer. Reach turns into stays, not just views.</p>
+    </div>
+    <div class="steps" id="kolsteps"></div>
+  </div>
+</div></section>
+
+<section class="band dk c" id="brand"><div class="wrap">
+  <p class="eyebrow" data-t="bre">Brand consistency</p>
+  <h2 data-t="brh">On brand.<br><span class="grad">At every touchpoint.</span></h2>
+  <p class="sub" data-t="brs">In a pre-opening, every touchpoint starts from zero. I turn global Holiday Inn Express standards into local pieces that guests, partners and the team actually see.</p>
+  <div class="rules" id="rules"></div>
+</div></section>
+
+<section class="band lt c" id="work"><div class="wrap">
+  <p class="eyebrow" data-t="we">Selected work</p>
+  <h2 data-t="whh">Made for day one.</h2>
+  <p class="sub" data-t="ws">Photoshoots, sales kits and launch materials for a hotel still being built. Each one with a commercial job.</p>
+  <div class="gallery" id="gallery"></div>
+</div></section>
+
+<section class="band c" id="distribution"><div class="wrap">
+  <p class="eyebrow" data-t="de">Distribution</p>
+  <h2 data-t="dh">Every channel.<br><span class="grad">Its own playbook.</span></h2>
+  <div class="quote">
+    <div class="panel lt rv" style="background:var(--tint-blue)">
+      <blockquote data-t="dq">The hotels winning on distribution are not the ones on the most channels. They understand which guests come from where.</blockquote>
+      <p style="color:var(--mute);margin-top:16px" data-t="dqs">From my most-read LinkedIn post, across 3 properties in Thailand and Cambodia.</p>
+      <a class="more-link" href="https://www.linkedin.com/in/tippathai-kelvin/recent-activity/all/" data-t="dl">Read on LinkedIn</a>
+    </div>
+    <div class="panel rv" style="background:var(--tint-blue)">
+      <div class="stat3">
+        <div><b>+71%</b><span data-t="d1">OTA production</span></div>
+        <div><b>+69%</b><span data-t="d2">OTA revenue</span></div>
+        <div><b>+3.1%</b><span data-t="d3">ADR, held while volume grew</span></div>
+      </div>
+      <p style="color:var(--mute);margin:20px 0 0" data-t="dp">Same hotels. Same rooms. The difference was treating each channel as its own guest, with its own rate, timing and content.</p>
+    </div>
+  </div>
+  <div class="otas" id="ota"></div>
+  <p class="fine" data-t="df">Booking windows show each channel's pattern, not an exact scale.</p>
+</div></section>
+
+<section class="band lt c" id="career"><div class="wrap">
+  <p class="eyebrow" data-t="re">Career</p>
+  <h2 data-t="rh">From the front desk.<br>To the commercial desk.</h2>
+  <p class="sub" data-t="rs">Every role added one more part of the revenue chain.</p>
+  <ol class="tl rv" id="timeline"></ol>
+  <div class="kit">
+    <div class="panel"><h3 data-t="kw">What I work with.</h3><div id="skills"></div></div>
+    <div class="panel"><h3 data-t="kl">Learning and systems.</h3>
+      <div class="creds" id="creds"></div>
+      <p class="sys-h" data-t="sy">Systems I use every day</p>
+      <div class="sys" id="sys"></div>
+    </div>
+  </div>
+  <div class="built"><h3 data-t="bh">Built to run the business.</h3><p data-t="bs">Tools I designed so sales, reservations and partners work from one version of the truth.</p></div>
+  <div class="tools" id="tools"></div>
+</div></section>
+
+<section class="band c" id="voices"><div class="wrap">
+  <p class="eyebrow" data-t="ve">In their words</p>
+  <h2 data-t="vh">Don't just take<br><span class="grad">my word for it.</span></h2>
+  <div id="quotes"></div>
+</div></section>
+
+<footer class="band dk c" id="contact"><div class="wrap">
+  <p class="eyebrow" data-t="xe">Contact</p>
+  <h2 data-t="xh">Many hotels.<br><span class="grad">One commercial engine.</span></h2>
+  <p class="sub" data-t="xs">Open to conversations about commercial strategy, distribution and partnerships, for one hotel or a whole portfolio.</p>
+  <p class="dir" data-t="xd">Where I am heading: commercial leadership at portfolio level, bringing sales, marketing and revenue together across many hotels.</p>
+  <div class="cta"><a class="pillbtn" id="mail" href="#contact" data-t="x1">Email me</a><a class="more-link" href="https://www.linkedin.com/in/tippathai-kelvin" data-t="x2">Connect on LinkedIn</a></div>
+  <div class="contact"><span id="em">Email shown when JavaScript is on</span> <button type="button" id="cp" class="cpy" data-t="xc">Copy</button><br>linkedin.com/in/tippathai-kelvin<br><span data-t="xb">Based in Bangkok, Thailand</span></div>
+  <p class="note" data-t="xn">Performance figures come from property reports at VHG Hospitality Asia, 2024 to 2026. Holiday Inn Express work shown as part of the BKKBA pre-opening. Partner and channel names and logos belong to their owners.</p>
+</div></footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Work preview"><button class="x" type="button" aria-label="Close">✕</button><button class="pv" type="button" aria-label="Previous">‹</button><img alt=""><p></p><button class="nx" type="button" aria-label="Next">›</button></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let L='en';try{if(localStorage.getItem('lang')==='th')L='th'}catch(e){}
+const tx=v=>typeof v==='object'&&v?(v[L]??v.en):v;
+
+const TH={
+n1:"ไฮไลต์",n10:"แบรนด์",bre:"ความสม่ำเสมอของแบรนด์",brh:'ตรงแบรนด์<br><span class="grad">ในทุกจุดสัมผัส</span>',brs:"ในช่วง pre-opening ทุกจุดสัมผัสต้องเริ่มจากศูนย์ ผมแปลงมาตรฐานระดับโลกของ Holiday Inn Express ให้เป็นชิ้นงานในพื้นที่ ที่แขก พาร์ทเนอร์ และทีมงานได้เห็นจริง",ve:"เสียงจากหัวหน้า",vh:'ไม่ต้องเชื่อผม<br><span class="grad">ฟังจากหัวหน้าผมได้เลย</span>',sce:"คิดแบบพอร์ตโฟลิโอ",sch:'พิสูจน์แล้วในระดับโรงแรม<br><span class="grad">พร้อมขยายสู่ระดับพอร์ตโฟลิโอ</span>',scs:"งานส่วนใหญ่ของผมดูแลมากกว่าหนึ่งโรงแรมอยู่แล้ว นี่คือเพลย์บุ๊กที่ผมพร้อมนำไปใช้ในระดับคลัสเตอร์ ประเทศ หรือภูมิภาค",xd:"เป้าหมายของผม: เป็นผู้นำด้าน commercial ในระดับพอร์ตโฟลิโอ ที่รวม sales, marketing และ revenue ให้ทำงานร่วมกันในหลายโรงแรม",n8:"แพ็กเกจ",n9:"ขยายผล",pke:"แพ็กเกจและราคา",pkh:'ตั้งราคาจากข้อมูล<br><span class="grad">สร้างแพ็กเกจอย่างมีเป้าหมาย</span>',pks:"ผมปรับราคาแพ็กเกจของ Anurak Community Lodge และ Cardamom Tented Camp ใหม่จากข้อมูลการจองในอดีต แล้วสร้างแพ็กเกจใหม่และดีลช่วง low season เพื่อเข้าถึงกลุ่มลูกค้าที่โรงแรมยังไม่ได้",pka:"ปรับราคาใหม่ สร้างใหม่สามเส้นทาง",lg1:"สร้างเองทั้งหมด: คอนเซปต์ เส้นทาง และราคา",lg2:"ปรับราคาใหม่จากข้อมูลในอดีต",pkx:"สามเส้นทางใหม่พาเขื่อนเชี่ยวหลานและทะเลสาบรัชชประภาไปถึงนักท่องเที่ยวงบประหยัด คนไทย และชาวต่างชาติที่อยู่ในไทย ในราคา 7,000 ถึง 7,700 บาทต่อท่าน เทียบกับแพ็กเกจหลักที่เริ่ม 11,440 บาท",pko:"ดีลช่วง low season ที่ผมคิดขึ้น",pkv:"ดูหน้าจริง",pkv2:"ดูหน้าจริง",pkan:"ราคาต่อท่าน (บาท)",pkc:"แคมป์เดียว มีเรตสำหรับลูกค้าทุกกลุ่ม",pkcn:"ปรับราคาใหม่จากข้อมูลในอดีต ครอบคลุมจำนวนคืน ประเภทเต็นท์ ผู้เดินทางคนเดียว และผู้พักอาศัยในกัมพูชา ราคาต่อท่าน (USD)",pkf:"ราคาที่ประกาศบนเว็บไซต์โรงแรม ณ พฤศจิกายน 2026",n2:"กรณีศึกษา",n3:"เครือข่าย",n4:"คอนเทนต์",n5:"ผลงาน",n6:"เส้นทางอาชีพ",n7:"ติดต่อ",
+h1:'เปลี่ยนดีมานด์<br><span class="grad">ให้เป็นรายได้</span>',
+hs:"กลยุทธ์เชิงพาณิชย์ ครบทั้ง Marketing, Revenue, Distribution และ Sales ตั้งแต่โรงแรมเดียวจนถึงพอร์ตโฟลิโอหลายประเทศ สร้างมาเพื่อ",
+hp:"&#8203;",c1:"ดูผลงาน",c2:"ติดต่อผม",ch1:"ROAS ช่วงเปิดตัว",ch2:"รายได้ OTA",
+hl:"ดูไฮไลต์",nh:"ตัวเลขทั้งหมด แบบเต็มๆ",np:"การเติบโตเทียบปีต่อปี พอร์ตโฟลิโอ VHG Hospitality Asia ปี 2024 ถึง 2026",ta:"ทั้งหมด",
+fe:"วิธีทำงาน",fh:'สี่ทีม<br><span class="grad">เป้าหมายรายได้เดียว</span>',fs:"Marketing สร้างดีมานด์ Distribution เก็บดีมานด์ Revenue ทำให้คุ้มที่สุด Sales ขยายให้ไกลขึ้น",
+ce:"กรณีศึกษา",chh:"โรงแรมจริง<br>ตัวเลขจริง",
+ne:"เครือข่าย B2B",nhh:'มีเพื่อน<br><span class="grad">ในทุกตลาด</span>',ns:"Travel agent และ DMC นำธุรกิจที่จองล่วงหน้านานและมูลค่าสูงมาให้ ซึ่ง OTA อย่างเดียวให้ไม่ได้ ผมสร้างพาร์ทเนอร์เหล่านี้ และทำให้พวกเขาส่งแขกมาอย่างต่อเนื่อง",
+s1:"สัญญาเทรดใน 7 ประเทศ",s2:"ดีลก่อนเปิดโรงแรม",s3:"ยอดจองกรุ๊ป",ph:"พาร์ทเนอร์ที่ดึงเข้ามาและปลุกให้กลับมา",
+gh:"ลงพื้นที่จริง",gs:"พาร์ทเนอร์สร้างได้ด้วยการเจอหน้ากัน ทั้งกับ market manager ของ OTA ในงานเทรดโชว์ และในงานอีเวนต์ของวงการ",ah:"เอเจนซี เดินไปทางเดียวกัน",ap:"ผมบรีฟและดูแลเอเจนซีทั้งด้าน digital marketing, โซเชียลมีเดีย และ PR เช่น Syndacast, Move Ahead Media และ Delivering Asia ตั้งเป้าหมายเชิงพาณิชย์ อนุมัติงานครีเอทีฟ และวัดผลแคมเปญจากยอดจองและ ROAS ไม่ใช่แค่ reach ที่ IHG ผมยังทำงานร่วมกับ IHGANA Marketing Shared Services ด้วย",
+th3:"งานขายเทรด ง่ายขึ้น",tp:"Contract rate ของทุกโรงแรม, Group and Series Booking Tracker, SOP สำหรับ Agent Inspection และ FAM Trip รวมถึง sales kit สำหรับลูกค้าทั่วไปและ VIP พาร์ทเนอร์จึงได้คำตอบที่เร็วและแม่นยำ",
+ke:"คอนเทนต์และครีเอเตอร์",kh:'ทุกโพสต์<br><span class="grad">มีเป้าหมาย</span>',ks:"ทุกโพสต์มีหน้าที่ ขยับช่วงเวลาการจอง เพิ่มยอดจองตรง หรือผูกการเข้าพักเข้ากับ loyalty",
+kc:"โพสต์เปิดจอง Holiday Inn Express &amp; Suites Bangkok Sukhumvit Asoke พฤศจิกายน 2026",wh:"หกเหตุผลที่โพสต์นี้ได้ผล",
+oh:"ครีเอเตอร์ที่เปลี่ยนยอดวิวเป็นยอดจอง",op:"ผมคัดเลือกและบรีฟ KOL และครีเอเตอร์สายท่องเที่ยวที่มีผู้ติดตามตรงกับกลุ่มลูกค้าที่โรงแรมต้องการ แล้วสร้างคอนเทนต์ให้ผูกกับข้อเสนอที่จองได้จริง reach จึงกลายเป็นการเข้าพัก ไม่ใช่แค่ยอดวิว",
+we:"ผลงานคัดสรร",whh:"พร้อมตั้งแต่วันแรก",ws:"งานถ่ายภาพ sales kit และสื่อเปิดตัวสำหรับโรงแรมที่ยังสร้างไม่เสร็จ ทุกชิ้นมีหน้าที่เชิงพาณิชย์",
+de:"Distribution",dh:'ทุกช่องทาง<br><span class="grad">มีเพลย์บุ๊กของตัวเอง</span>',
+dq:"โรงแรมที่ชนะเรื่อง distribution ไม่ใช่โรงแรมที่อยู่บนช่องทางเยอะที่สุด แต่เป็นโรงแรมที่เข้าใจว่าลูกค้าแต่ละกลุ่มมาจากไหน",
+dqs:"จากโพสต์ LinkedIn ที่มีคนอ่านมากที่สุดของผม ครอบคลุม 3 โรงแรมในไทยและกัมพูชา",dl:"อ่านบน LinkedIn",
+d1:"ยอดผลิตจาก OTA",d2:"รายได้ OTA",d3:"ADR รักษาไว้ได้ขณะยอดโต",dp:"โรงแรมเดิม ห้องเดิม สิ่งที่ต่างคือการมองแต่ละช่องทางเป็นลูกค้าคนละกลุ่ม มีราคา จังหวะ และเนื้อหาของตัวเอง",
+df:"แถบช่วงการจองแสดงรูปแบบของแต่ละช่องทาง ไม่ได้วาดตามสเกลจริง",
+re:"เส้นทางอาชีพ",rh:"จากเคาน์เตอร์ต้อนรับ<br>สู่โต๊ะกลยุทธ์",rs:"ทุกบทบาทเพิ่มอีกหนึ่งข้อต่อในห่วงโซ่รายได้",
+kw:"สิ่งที่ผมถนัด",kl:"การเรียนรู้และระบบ",sy:"ระบบที่ใช้งานทุกวัน",bh:"เครื่องมือที่สร้างไว้ขับเคลื่อนธุรกิจ",bs:"เครื่องมือที่ผมออกแบบเอง ให้ทีมขาย ทีมสำรองห้องพัก และพาร์ทเนอร์ทำงานจากข้อมูลชุดเดียวกัน",cr1:"The Sales Management Association และ LinkedIn",
+cr2:"ปริญญาตรี บริหารธุรกิจบัณฑิต (BBA) สาขาการตลาดเชิงกลยุทธ์",cr3:"มหาวิทยาลัยหอการค้าไทย กรุงเทพฯ",cr4:"ระบบที่ใช้งานจริง",
+cr5:"OTA extranet, PMS, booking engine, Mailchimp CRM automation, IHG Boost, Koddi, Expedia TravelAds และ Expedia Accelerator",
+xe:"ติดต่อ",xh:'หลายโรงแรม<br><span class="grad">ขับเคลื่อนด้วยระบบเดียว</span>',xs:"ยินดีพูดคุยเรื่องกลยุทธ์เชิงพาณิชย์ distribution และพาร์ทเนอร์ ทั้งสำหรับโรงแรมเดียวและทั้งพอร์ตโฟลิโอ",
+x1:"ส่งอีเมลหาผม",x2:"เชื่อมต่อบน LinkedIn",xc:"คัดลอก",xb:"อยู่ที่กรุงเทพฯ ประเทศไทย",
+xn:"ตัวเลขผลงานมาจากรายงานผลประกอบการของโรงแรมในเครือ VHG Hospitality Asia ปี 2024 ถึง 2026 ผลงาน Holiday Inn Express เป็นส่วนหนึ่งของ pre-opening โรงแรม BKKBA ชื่อและโลโก้ของพาร์ทเนอร์และช่องทางเป็นของเจ้าของแต่ละราย"
+};
+const EN={};document.querySelectorAll('[data-t]').forEach(el=>EN[el.dataset.t]=el.innerHTML);
+const UI={to:{en:"to",th:"เป็น"},ch:{en:"The challenge",th:"โจทย์"},did:{en:"What I did",th:"สิ่งที่ผมทำ"},soon:{en:"In progress. Results in 2027.",th:"กำลังดำเนินการ ผลลัพธ์มาในปี 2027"},soonc:{en:"Directing Phase 1 of the hotel photoshoot.",th:"กำกับการถ่ายภาพโรงแรม เฟส 1"},when:{en:"When they book",th:"ช่วงที่จอง"},ahead:{en:"Months ahead",th:"ล่วงหน้าหลายเดือน"},arr:{en:"Arrival",th:"วันเข้าพัก"},hub:{en:"Our hotels",th:"โรงแรมของเรา"},hubs:{en:"Thailand and Cambodia",th:"ไทยและกัมพูชา"},copied:{en:"Copied",th:"คัดลอกแล้ว"},sel:{en:"Select and copy",th:"เลือกแล้วคัดลอก"}};
+const CAM={en:"Cardamom, Cambodia",th:"Cardamom กัมพูชา"};
+
+const tiles=[
+  ["Anurak Community Lodge","+100.1%",{en:"OTA revenue. Doubled in a year.",th:"รายได้ OTA โตเท่าตัวในปีเดียว"},{en:"On +70.9% room nights",th:"ด้วยคืนเข้าพัก +70.9%"},"linear-gradient(160deg,#157BE5,#002D72)"],
+  ["Visama Explorer Nan","34.5x",{en:"ROAS. Every room sold in 24 hours.",th:"ROAS ขายห้องหมดใน 24 ชั่วโมง"},{en:"Launch campaign, pre-opening",th:"แคมเปญเปิดตัวช่วง pre-opening"},"linear-gradient(160deg,#E35205,#851726)"],
+  ["Anurak Community Lodge","+35.6%",{en:"Direct booking ADR. Rate-led, not discount-led.",th:"ADR จองตรง โตด้วยราคา ไม่ใช่ส่วนลด"},{en:"Direct room nights +17.9%",th:"คืนเข้าพักจองตรง +17.9%"},"linear-gradient(160deg,#1658B8,#001433)"],
+  [CAM,"+38%",{en:"DMC and B2B revenue. Trade-led growth.",th:"รายได้ DMC และ B2B โตด้วยเทรด"},{en:"DMC share 54.8% to 64.5%",th:"สัดส่วน DMC จาก 54.8% เป็น 64.5%"},"linear-gradient(160deg,#002D72,#157BE5)"],
+  [{en:"Partners in 7 countries",th:"พาร์ทเนอร์ใน 7 ประเทศ"},"70+",{en:"Trade contracts signed. Partners worldwide.",th:"สัญญาเทรดที่เซ็น พาร์ทเนอร์ทั่วโลก"},{en:"Plus 20+ deals before opening",th:"อีก 20+ ดีลก่อนเปิดโรงแรม"},"linear-gradient(160deg,#0b3f8f,#001433)"],
+  ["Holiday Inn Express","195",{en:"Rooms to launch with IHG in Bangkok.",th:"ห้องพักที่จะเปิดตัวกับ IHG ในกรุงเทพฯ"},{en:"Results coming in 2027",th:"ผลลัพธ์จะมาในปี 2027"},"linear-gradient(160deg,#157BE5,#E35205)"]
+];
+const uplift=[
+  [{en:"OTA revenue",th:"รายได้ OTA"},"Anurak",100.1],
+  [{en:"OTA room nights",th:"คืนเข้าพักจาก OTA"},"Anurak",70.9],
+  [{en:"DMC and B2B revenue",th:"รายได้ DMC และ B2B"},"Cardamom",38.0],
+  [{en:"Direct booking ADR",th:"ADR จองตรง"},"Anurak",35.6],
+  [{en:"Booking-engine room nights",th:"คืนเข้าพักผ่าน booking engine"},"Anurak",29.0],
+  [{en:"Total revenue",th:"รายได้รวม"},"Cardamom",17.4],
+  [{en:"Blended ADR since 2024",th:"ADR เฉลี่ยตั้งแต่ปี 2024"},"Cardamom",16.3],
+  [{en:"Total revenue",th:"รายได้รวม"},"Anurak",13.2],
+  [{en:"OTA ADR",th:"ADR ของ OTA"},"Anurak",12.4]
+];
+const prop=p=>p==='Anurak'?'Anurak Community Lodge':tx(CAM);
+const flow=[
+  ["Marketing",{en:"Creates demand.",th:"สร้างดีมานด์"},{en:"Digital acquisition, SEO, paid social, website conversion and CRM, with agency partners.",th:"Digital acquisition, SEO, โฆษณาโซเชียล, conversion บนเว็บไซต์ และ CRM ร่วมกับเอเจนซี"}],
+  ["Distribution",{en:"Captures it.",th:"เก็บดีมานด์"},{en:"OTA and meta search strategy, channel mix and merchandising by guest profile.",th:"กลยุทธ์ OTA และ meta search การจัดสัดส่วนช่องทาง และ merchandising ตามโปรไฟล์ลูกค้า"}],
+  ["Revenue",{en:"Optimises it.",th:"ทำให้คุ้มที่สุด"},{en:"Pricing from pace, lead time and demand. Volume-led to rate-led.",th:"ตั้งราคาจาก pace, lead time และดีมานด์ เปลี่ยนจากเน้นปริมาณเป็นเน้นราคา"}],
+  ["Sales",{en:"Expands it.",th:"ขยายให้ไกลขึ้น"},{en:"DMC, wholesale and travel-agent partnerships, groups and new source markets.",th:"พาร์ทเนอร์ DMC, wholesale และ travel agent งานกรุ๊ป และตลาดใหม่"}]
+];
+const cases=[
+  {tag:{en:"Anurak Community Lodge, Khao Sok",th:"Anurak Community Lodge เขาสก"},t:{en:"Rate-led.<br>Not discount-led.",th:"โตด้วยราคา<br>ไม่ใช่ด้วยส่วนลด"},
+   c:{en:"Direct bookings were small and price-driven, leaving revenue with costlier channels.",th:"ยอดจองตรงน้อยและขับเคลื่อนด้วยราคาถูก รายได้จึงไปตกอยู่กับช่องทางที่ต้นทุนสูงกว่า"},
+   d:{en:"Rebuilt website content, package architecture and booking-engine conversion paths around higher-value stays, supported by automated Mailchimp campaigns.",th:"ปรับเนื้อหาเว็บไซต์ โครงสร้างแพ็กเกจ และเส้นทางการจองบน booking engine ใหม่ ให้เน้นการเข้าพักที่มูลค่าสูงขึ้น เสริมด้วยแคมเปญ Mailchimp อัตโนมัติ"},
+   big:"+35.6%",bl:{en:"Direct booking ADR",th:"ADR จองตรง"},db:[[{en:"Direct revenue share",th:"สัดส่วนรายได้จองตรง"},11.6,12.9]],
+   more:{en:"Direct room nights +17.9% while overall volume softened. Blended ADR +9.6% over two years.",th:"คืนเข้าพักจองตรง +17.9% แม้ภาพรวมจะชะลอตัว ADR เฉลี่ย +9.6% ในสองปี"}},
+  {tag:{en:"Anurak Community Lodge, Khao Sok",th:"Anurak Community Lodge เขาสก"},t:{en:"OTA revenue.<br>Doubled.",th:"รายได้ OTA<br>โตเท่าตัว"},
+   c:{en:"Every OTA ran the same rate, content and promotions.",th:"ทุก OTA ใช้ราคา เนื้อหา และโปรโมชันเดียวกันหมด"},
+   d:{en:"A playbook per channel: Booking.com for long lead time European guests, Agoda for last-minute demand, Expedia aligned to US travel calendars, and Trip.com as a B2B partnership for Thai travellers.",th:"แยกเพลย์บุ๊กตามช่องทาง Booking.com สำหรับลูกค้ายุโรปที่จองล่วงหน้านาน Agoda สำหรับดีมานด์นาทีสุดท้าย Expedia ปรับตามปฏิทินท่องเที่ยวของสหรัฐฯ และ Trip.com ในฐานะพาร์ทเนอร์ B2B เพื่อเข้าถึงนักท่องเที่ยวไทย"},
+   big:"+100.1%",bl:{en:"OTA revenue, year on year",th:"รายได้ OTA เทียบปีต่อปี"},db:[[{en:"OTA share of revenue",th:"สัดส่วนรายได้จาก OTA"},9.9,17.4]],
+   more:{en:"Room nights +70.9%. OTA ADR then rose a further 12.4% as the channel moved from discounts to rate.",th:"คืนเข้าพัก +70.9% จากนั้น ADR ของ OTA โตต่ออีก 12.4% เมื่อช่องทางนี้เปลี่ยนจากการลดราคามาเน้นราคา"}},
+  {tag:{en:"Visama Explorer Nan, pre-opening",th:"Visama Explorer Nan ช่วง pre-opening"},t:{en:"From zero.<br>To sold out.",th:"จากศูนย์<br>สู่ห้องเต็ม"},
+   c:{en:"A new eco-luxury hotel with no trade network, no reviews and no booking history.",th:"โรงแรม eco-luxury เปิดใหม่ ไม่มีเครือข่ายเทรด ไม่มีรีวิว และไม่มีประวัติการจอง"},
+   d:{en:"Signed 20+ DMC and travel-agent agreements before the December 2025 opening and designed the launch campaign on Facebook, later extended to Instagram, TikTok and LinkedIn.",th:"เซ็นสัญญากับ DMC และ travel agent กว่า 20 รายก่อนเปิดโรงแรมในเดือนธันวาคม 2025 และออกแบบแคมเปญเปิดตัวบน Facebook ก่อนต่อยอดไปยัง Instagram, TikTok และ LinkedIn"},
+   big:"34.5x",bl:{en:"ROAS, with every room sold within 24 hours",th:"ROAS ขายห้องหมดภายใน 24 ชั่วโมง"},db:[],
+   more:{en:"Trade readiness was in place before the first guest arrived.",th:"ระบบขายผ่านเทรดพร้อมก่อนแขกคนแรกจะมาถึง"}},
+  {tag:CAM,t:{en:"Trade-led.<br>Year-round.",th:"โตด้วยเทรด<br>ได้ทั้งปี"},
+   c:{en:"Demand was uneven and exposed to softening European travel.",th:"ดีมานด์ไม่สม่ำเสมอ และพึ่งพานักท่องเที่ยวยุโรปที่เริ่มชะลอตัว"},
+   d:{en:"Shifted focus to DMC-led business, redirected sales towards strengthening markets (USA, Canada, Australia, New Zealand) and opened the Vietnam market.",th:"หันมาเน้นธุรกิจจาก DMC ย้ายแรงขายไปยังตลาดที่กำลังโต (สหรัฐฯ แคนาดา ออสเตรเลีย นิวซีแลนด์) และเปิดตลาดเวียดนาม"},
+   big:"+38%",bl:{en:"DMC and B2B wholesale revenue",th:"รายได้ DMC และ B2B wholesale"},db:[[{en:"DMC share of revenue",th:"สัดส่วนรายได้จาก DMC"},54.8,64.5]],
+   more:{en:"Total revenue +17.4%, DMC room nights +28.3%, blended ADR +16.3% since 2024.",th:"รายได้รวม +17.4% คืนเข้าพักจาก DMC +28.3% ADR เฉลี่ย +16.3% ตั้งแต่ปี 2024"}},
+  {tag:"Holiday Inn Express & Suites Bangkok Sukhumvit Asoke",t:{en:"A new hotel.<br>A new chapter.",th:"โรงแรมใหม่<br>บทใหม่"},
+   c:{en:"Selling a 195-room hotel that is still being built, inside an international brand system.",th:"ขายโรงแรม 195 ห้องที่ยังสร้างไม่เสร็จ ภายใต้ระบบแบรนด์ระดับสากล"},
+   d:{en:"Leading pre-opening digital marketing and commercial activation with Revenue Management, IHG shared services and external agencies.",th:"นำทีม digital marketing และการขับเคลื่อนเชิงพาณิชย์ช่วง pre-opening ร่วมกับ Revenue Management, IHG shared services และเอเจนซีภายนอก"},
+   soon:[{en:"Paid social and Google campaigns focused on direct revenue",th:"แคมเปญโซเชียลและ Google ที่เน้นรายได้จองตรง"},{en:"SEO across IHG.com and the hotel website",th:"SEO บน IHG.com และเว็บไซต์โรงแรม"},{en:"OTA and meta search merchandising: IHG Boost, Koddi, Expedia TravelAds and Accelerator",th:"Merchandising บน OTA และ meta search: IHG Boost, Koddi, Expedia TravelAds และ Accelerator"},{en:"Hotel photoshoot direction, Phase 1 complete",th:"กำกับการถ่ายภาพโรงแรม เฟส 1 เสร็จแล้ว"}],img:"img/kelvin-shoot.jpg"}
+];
+const partners=["Discova","Easia Travel","Go Beyond","ICS Travel Group","G Adventures","Destination Asia","Khiri Travel","DTH Travel","H.I.S.","Go Vacation","Emotion Asia"];
+const markets=[
+  {k:"eu",n:{en:"Europe",th:"ยุโรป"},s:{en:"Long-standing DMC and tour operator base for eco-luxury stays",th:"ฐาน DMC และ tour operator ที่แข็งแรงมายาวนาน สำหรับที่พักแบบ eco-luxury"},x:.46,y:.15},
+  {k:"na",n:{en:"North America",th:"อเมริกาเหนือ"},s:{en:"USA and Canada, grown as Europe softened",th:"สหรัฐฯ และแคนาดา ที่โตขึ้นขณะที่ยุโรปชะลอตัว"},x:.10,y:.40},
+  {k:"au",n:{en:"Australia and New Zealand",th:"ออสเตรเลียและนิวซีแลนด์"},sh:{en:"Australia, NZ",th:"ออสเตรเลีย, NZ"},s:{en:"Strengthening source markets, targeted through trade",th:"ตลาดที่กำลังโต เจาะผ่านช่องทางเทรด"},x:.84,y:.88},
+  {k:"vn",n:{en:"Vietnam",th:"เวียดนาม"},s:{en:"A new market opened for Cardamom, with higher DMC rates",th:"ตลาดใหม่ที่เปิดให้ Cardamom ด้วยราคา DMC ที่สูงขึ้น"},x:.88,y:.30},
+  {k:"sg",n:{en:"Singapore",th:"สิงคโปร์"},s:{en:"Trade partners for regional and short-haul demand",th:"พาร์ทเนอร์เทรดสำหรับดีมานด์ระยะใกล้ในภูมิภาค"},x:.30,y:.84}
+];
+const why=[
+  [{en:"A hook that moves the booking window.",th:"Hook ที่ทำให้ลูกค้าจองเร็วขึ้น"},{en:"Bookings now open from 15 January 2027, earlier than guests expected.",th:"เปิดรับจองเข้าพักตั้งแต่ 15 มกราคม 2027 เร็วกว่าที่ลูกค้าคาดไว้"}],
+  [{en:"A clear offer. With dates.",th:"ข้อเสนอชัด พร้อมวันที่"},{en:"Up to 30% off. Book by 15 December, stay 15 January to 30 April.",th:"ลดสูงสุด 30% จองภายใน 15 ธันวาคม เข้าพัก 15 มกราคม ถึง 30 เมษายน"}],
+  [{en:"Loyalty, built in.",th:"ผูก loyalty ไว้ในตัว"},{en:"The IHG Global Cyber Sale is for IHG One Rewards members, growing direct members from day one.",th:"IHG Global Cyber Sale สำหรับสมาชิก IHG One Rewards ช่วยเพิ่มสมาชิกจองตรงตั้งแต่วันแรก"}],
+  [{en:"Location, proven.",th:"ทำเลที่พิสูจน์ได้"},{en:"Sukhumvit 23, near BTS Asok and MRT Sukhumvit. The first thing city guests check.",th:"สุขุมวิท 23 ใกล้ BTS อโศก และ MRT สุขุมวิท สิ่งแรกที่ลูกค้าในเมืองเช็ก"}],
+  [{en:"Bilingual by design.",th:"สองภาษาตั้งแต่ต้น"},{en:"English and Thai in one post, for international travellers and the domestic market.",th:"อังกฤษและไทยในโพสต์เดียว ถึงทั้งนักท่องเที่ยวต่างชาติและตลาดในประเทศ"}],
+  [{en:"Made to be found.",th:"ออกแบบให้ถูกค้นเจอ"},{en:"Brand, area and campaign hashtags reach beyond current followers.",th:"Hashtag แบรนด์ ย่าน และแคมเปญ พาโพสต์ไปไกลกว่าผู้ติดตามเดิม"}]
+];
+const kol=[[{en:"Match.",th:"จับคู่"},{en:"An audience that fits the guest.",th:"ผู้ติดตามตรงกับลูกค้า"}],[{en:"Brief.",th:"บรีฟ"},{en:"Story, angle and must-haves.",th:"เรื่องราว มุมมอง และสิ่งที่ต้องมี"}],[{en:"Offer.",th:"ข้อเสนอ"},{en:"A bookable deal in every post.",th:"ดีลที่จองได้ในทุกโพสต์"}],[{en:"Measure.",th:"วัดผล"},{en:"Bookings, not just views.",th:"ดูยอดจอง ไม่ใช่แค่ยอดวิว"}]];
+const gallery=[
+  ["img/shoot-monitor.jpg",{en:"Hotel photoshoot direction",th:"กำกับการถ่ายภาพโรงแรม"},{en:"Every room type shot twice: wide for the website and OTAs, vertical for social.",th:"ถ่ายทุกประเภทห้องสองแบบ แนวนอนสำหรับเว็บไซต์และ OTA แนวตั้งสำหรับโซเชียล"}],
+  ["img/shoot-direct.jpg",{en:"On set with the photographer",th:"ในกองถ่ายกับช่างภาพ"},{en:"Styling each corner so a guest can picture themselves in the room.",th:"จัดทุกมุมให้ลูกค้านึกภาพตัวเองอยู่ในห้องได้"}],
+  ["img/saleskit.jpg",{en:"Hello Express Asoke sales kit",th:"Sales kit Hello Express Asoke"},{en:"Trade and corporate sales kit, designed to the Holiday Inn Express brand.",th:"Sales kit สำหรับเทรดและลูกค้าองค์กร ออกแบบตามแบรนด์ Holiday Inn Express"}],
+  ["img/vipbox.jpg",{en:"VIP sales kit box",th:"กล่อง VIP sales kit"},{en:"Gift set for key accounts and VIP partners.",th:"ชุดของขวัญสำหรับ key account และพาร์ทเนอร์ VIP"}],
+  ["img/trial-stay-invite-v2.jpg",{en:"Trial stay invitation",th:"บัตรเชิญ trial stay"},{en:"Pre-opening invitation for first guests and partners.",th:"บัตรเชิญช่วง pre-opening สำหรับแขกและพาร์ทเนอร์กลุ่มแรก"}],
+  ["img/salesbook.jpg",{en:"Sales kit book, printed",th:"Sales kit ฉบับพิมพ์"},{en:"Covers produced for sales calls and agent visits.",th:"ปกที่ผลิตสำหรับการเข้าพบลูกค้าและ agent"}],
+  ["img/barrier.jpg",{en:"Arrival and parking signage",th:"ป้ายต้อนรับและที่จอดรถ"},{en:"Car barrier, welcome and entrance sign concepts to brand standards.",th:"คอนเซปต์ป้ายกั้นรถ ป้ายต้อนรับ และป้ายทางเข้า ตามมาตรฐานแบรนด์"}],
+  ["img/lanyard.jpg",{en:"Employee lanyard",th:"สายคล้องบัตรพนักงาน"},{en:"Team identity piece for the pre-opening staff.",th:"ชิ้นงานอัตลักษณ์ทีมสำหรับพนักงานช่วง pre-opening"}],
+  ["img/shirt.jpg",{en:"Team shirt design",th:"ดีไซน์เสื้อทีม"},{en:"Staff polo carrying the hotel's team mission.",th:"เสื้อโปโลพนักงานที่สื่อพันธกิจของทีม"}],
+  ["img/shoot-twin.jpg",{en:"Twin room, live preview",th:"ห้อง twin พรีวิวสด"},{en:"Checking composition on the tethered monitor before each shot.",th:"เช็กองค์ประกอบภาพบนจอก่อนกดชัตเตอร์ทุกครั้ง"}],
+  ["img/shoot-door.jpg",{en:"Detail shots",th:"ภาพรายละเอียด"},{en:"Doors, safety signage and finishes captured for listings.",th:"ประตู ป้ายความปลอดภัย และงานตกแต่ง สำหรับใช้บนลิสติ้ง"}]
+];
+const events=[
+  ["img/ev-booking.jpg","c2 r2",{en:"Booking.com market manager",th:"พบ market manager ของ Booking.com"},{en:"Planning channel strategy for a new property.",th:"วางกลยุทธ์ช่องทางสำหรับโรงแรมใหม่"},"50% 35%"],
+  ["img/ev-trip.jpg","r2 tall",{en:"Trip.com Group",th:"Trip.com Group"},{en:"Meeting the market manager to open a B2B partnership.",th:"พบ market manager เพื่อเปิดพาร์ทเนอร์ B2B"},"50% 55%"],
+  ["img/ev-techspace.jpg","r2 tall",{en:"Thailand Techspace 2025",th:"Thailand Techspace 2025"},{en:"Keeping up with hotel technology.",th:"ตามทันเทคโนโลยีโรงแรม"},"50% 30%"],
+  ["img/ev-tradeshow.jpg","c2 r2",{en:"Leading the trade show team",th:"นำทีมขายในงานเทรดโชว์"},{en:"Selling Anurak and Visama Explorer Nan direct to travellers.",th:"ขาย Anurak และ Visama Explorer Nan ตรงถึงนักท่องเที่ยว"},"50% 40%"],
+  ["img/ev-ntcc-1.jpg","c2",{en:"NTCC Networking & SME Fair 2025",th:"NTCC Networking & SME Fair 2025"},{en:"Building relationships across the industry.",th:"สร้างความสัมพันธ์กับคนในวงการ"},"50% 30%"],
+  ["img/ev-booth.jpg","",{en:"Pitching at the booth",th:"นำเสนอที่บูธ"},{en:"Turning conversations into contracts.",th:"เปลี่ยนบทสนทนาให้เป็นสัญญา"},"50% 40%"],
+  ["img/ev-dida.jpg","",{en:"DIDA Engage Thailand",th:"DIDA Engage Thailand"},{en:"B2B distribution partners.",th:"พาร์ทเนอร์ B2B distribution"},"30% 40%"],
+  ["img/ev-ntcc-2.jpg","c2",{en:"Hotelier to hotelier",th:"คุยกันแบบคนโรงแรม"},{en:"Sharing ideas with peers at NTCC.",th:"แลกเปลี่ยนไอเดียกับคนโรงแรมที่งาน NTCC"},"50% 30%"],
+  ["img/ev-party.jpg","c2",{en:"Celebrating with trade partners",th:"ฉลองกับพาร์ทเนอร์เทรด"},{en:"Year-end gathering with the travel trade.",th:"งานพบปะส่งท้ายปีกับพาร์ทเนอร์ท่องเที่ยว"},"50% 35%"]
+];
+const ic={
+  cal:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
+  clock:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+  globe:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>',
+  link:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>'
+};
+const PL={en:"Play:",th:"เพลย์:"};
+const ota=[
+  {n:"Booking.com",l:"booking",i:"cal",b:{en:"Plans months ahead.",th:"วางแผนล่วงหน้าหลายเดือน"},g:{en:"Predominantly European guests with long booking windows and high intent.",th:"ส่วนใหญ่เป็นลูกค้ายุโรป จองล่วงหน้านาน และตั้งใจจองสูง"},z:[2,58],o:"left",play:{en:"protect rate, push early bird offers, invest in content.",th:"รักษาราคา ดันโปร early bird ลงทุนกับคุณภาพเนื้อหา"}},
+  {n:"Agoda",l:"agoda",i:"clock",b:{en:"Books last minute.",th:"จองนาทีสุดท้าย"},g:{en:"Short lead times, price-sensitive, converts fast when rooms are available.",th:"จองกระชั้นชิด อ่อนไหวต่อราคา ตัดสินใจเร็วเมื่อมีห้องว่าง"},z:[80,98],o:"right",play:{en:"keep late inventory, promote in the final 7 to 14 days.",th:"เก็บห้องไว้ขายช่วงท้าย ใช้โปรโมชันในช่วง 7 ถึง 14 วันสุดท้าย"}},
+  {n:"Expedia Group",l:"expedia",i:"globe",b:{en:"Follows US calendars.",th:"ตามปฏิทินสหรัฐฯ"},g:{en:"Inconsistent patterns, one clear signal: predominantly American guests.",th:"รูปแบบไม่แน่นอน แต่มีสัญญาณชัดหนึ่งอย่าง คือส่วนใหญ่เป็นลูกค้าอเมริกัน"},z:[18,86],o:"center",play:{en:"align messaging and offers to US travel holidays.",th:"ปรับข้อความและข้อเสนอตามวันหยุดท่องเที่ยวของสหรัฐฯ"}},
+  {n:"Trip.com",l:"trip",i:"link",b:{en:"A partner, not a listing.",th:"พาร์ทเนอร์ ไม่ใช่แค่ลิสติ้ง"},g:{en:"Growing fast with Thai travellers, approached as a B2B partnership.",th:"โตเร็วในกลุ่มนักท่องเที่ยวไทย เข้าหาในฐานะพาร์ทเนอร์ B2B"},z:[70,98],o:"right",play:{en:"capture Thai last-minute demand to lift low season.",th:"เก็บดีมานด์คนไทยที่จองกระชั้นชิด เพื่อดันยอดช่วง low season"}}
+];
+const tl=[
+  ["2019",{en:"Front Desk Receptionist",th:"พนักงานต้อนรับส่วนหน้า"},"Maesariang Viangngam Hotel"],
+  ["2020",{en:"Reservations Officer",th:"เจ้าหน้าที่สำรองห้องพัก"},{en:"OTA inventory, pickup and channel reports",th:"ดูแล inventory บน OTA, pickup และรายงานช่องทาง"}],
+  ["2021",{en:"Assistant General Manager",th:"ผู้ช่วยผู้จัดการทั่วไป"},{en:"B2B, OTA and marketing; record guest satisfaction",th:"ดูแล B2B, OTA และการตลาด คะแนนความพึงพอใจสูงสุดเป็นประวัติการณ์"}],
+  ["2022",{en:"Australia",th:"ออสเตรเลีย"},{en:"IBIS Hobart and W Brisbane internships",th:"ฝึกงานที่ IBIS Hobart และ W Brisbane"}],
+  ["2023",{en:"Store Manager",th:"ผู้จัดการร้าน"},{en:"Massage Indulgence, Brisbane; revenue +140% YoY",th:"Massage Indulgence, Brisbane รายได้ +140% เทียบปีก่อน"}],
+  ["2024",{en:"Sales Executive, then Sales Manager",th:"Sales Executive และ Sales Manager"},{en:"VHG Hospitality Asia; led a team of 5 in two countries",th:"VHG Hospitality Asia นำทีม 5 คนในสองประเทศ"}],
+  ["2026","Digital Marketing Manager",{en:"IHG Hotels & Resorts, Bangkok",th:"IHG Hotels & Resorts กรุงเทพฯ"}]
+];
+const skills=[
+  {n:"Marketing",g:"linear-gradient(150deg,#157BE5,#002D72)",i:"mkt",k:["Digital acquisition","SEO",{en:"Paid social",th:"โฆษณาโซเชียล"},{en:"Website conversion",th:"Conversion บนเว็บไซต์"},{en:"CRM and email automation",th:"CRM และอีเมลอัตโนมัติ"},{en:"KOL partnerships",th:"พาร์ทเนอร์ KOL"},{en:"Agency management",th:"การบริหารเอเจนซี"}]},
+  {n:"Distribution",g:"linear-gradient(150deg,#1658B8,#001433)",i:"data",k:[{en:"OTA and distribution management",th:"การบริหาร OTA และ distribution"},"Meta search",{en:"Channel mix",th:"การจัดสัดส่วนช่องทาง"}]},
+  {n:"Revenue",g:"linear-gradient(150deg,#E35205,#851726)",i:"rev",k:[{en:"Revenue optimisation",th:"การบริหารรายได้"},{en:"Pricing strategy",th:"กลยุทธ์ราคา"},{en:"Commercial analytics",th:"การวิเคราะห์เชิงพาณิชย์"}]},
+  {n:"Sales",g:"linear-gradient(150deg,#FFB86D,#E35205)",i:"sales",k:[{en:"B2B sales",th:"การขาย B2B"},{en:"DMC and travel-agent partnerships",th:"พาร์ทเนอร์ DMC และ travel agent"},{en:"Group and series business",th:"งานกรุ๊ปและซีรีส์"},{en:"Team leadership",th:"การนำทีม"}]}
+];
+const tools=[
+  ["Package Rate Master",{en:"Package pricing structure for Anurak and Visama Explorer Nan.",th:"โครงสร้างราคาแพ็กเกจสำหรับ Anurak และ Visama Explorer Nan"}],
+  [{en:"Contract rates and trackers",th:"Contract rate และ tracker"},{en:"Contract rates for three properties plus a Group and Series Booking Tracker.",th:"Contract rate ของสามโรงแรม พร้อม Group and Series Booking Tracker"}],
+  [{en:"Agent inspection SOP",th:"SOP การพา agent ชมโรงแรม"},{en:"Process for FAM trips and agent site inspections.",th:"ขั้นตอนสำหรับ FAM trip และการพา agent ตรวจโรงแรม"}]
+];
+const levers=[[{en:"Rates from historical data",th:"ราคาจากข้อมูลในอดีต"},"✓"],[{en:"Stay-length ladder",th:"บันไดตามจำนวนคืน"},"2N / 3N"],[{en:"Room-type upsell",th:"อัปเซลประเภทห้อง"},"River View"],[{en:"Single traveller rate",th:"เรตเดินทางคนเดียว"},"+$80"],[{en:"Local-market rate",th:"เรตตลาดในประเทศ"},{en:"Cambodia",th:"กัมพูชา"}],[{en:"New segments",th:"กลุ่มลูกค้าใหม่"},{en:"budget, locals, expats",th:"งบประหยัด คนไทย ชาวต่างชาติในไทย"}],[{en:"Low-season levers",th:"เครื่องมือช่วง low season"},{en:"first 100 room nights",th:"100 คืนแรก"}]];
+const anu=[
+  ["Jungle & Lake","4D3N",18290,0],["Culinary Foraging","4D3N",16340,0],["Discovery","3D2N",12840,0],["Getaway","3D2N",11440,0],
+  ["Sunrise to Starlight Cheow Lan","3D2N",7700,1],["Non-Stop Adventure","3D2N",7200,1],["Adventure at Ratchaprapha","3D2N",7000,1]
+];
+const anuoff=[["THB 1,690","Nature Escape",{en:"Per room per night, with breakfast, bamboo rafting and tree planting",th:"ต่อห้องต่อคืน รวมอาหารเช้า ล่องแพไม้ไผ่ และปลูกต้นไม้"},""],["THB 2,290","Wake Up in the Rainforest",{en:"Per room per night, with breakfast",th:"ต่อห้องต่อคืน รวมอาหารเช้า"},{en:"First 100 room nights only",th:"เฉพาะ 100 คืนแรก"}],["",{en:"Then demand changed",th:"แล้วดีมานด์ก็เปลี่ยน"},{en:"Indian market demand arrived in October, so I scaled both offers back and now open them only when occupancy dips.",th:"ตลาดอินเดียเริ่มเข้ามาในเดือนตุลาคม ผมจึงลดการใช้ทั้งสองดีล และเปิดเฉพาะช่วงที่ occupancy ต่ำ"},""]];
+const mx=[["3D2N","Standard",445,250],["3D2N","River View",556,353],["4D3N","Standard",668,366],["4D3N","River View",834,521]];
+const caroff=[["$393","Trekker",{en:"3D2N, guided treks and river kayaking",th:"3 วัน 2 คืน เดินป่าพร้อมไกด์และพายเรือคายัก"},""],["$523","Explorer",{en:"4D3N, an extra day deeper in the forest",th:"4 วัน 3 คืน เพิ่มอีกวันเข้าป่าลึกขึ้น"},""],["+$80",{en:"Single traveller",th:"เดินทางคนเดียว"},{en:"Added per person on Getaway rates",th:"เพิ่มต่อท่านบนเรต Getaway"},""]];
+const scope=[["3",{en:"properties managed at once",th:"โรงแรมที่ดูแลพร้อมกัน"}],["2",{en:"countries, Thailand and Cambodia",th:"ประเทศ ไทยและกัมพูชา"}],["5",{en:"people led across Sales, Reservations and Social",th:"คนในทีม Sales, Reservations และ Social"}],["4",{en:"commercial functions connected",th:"ฟังก์ชัน commercial ที่เชื่อมเข้าด้วยกัน"}]];
+const plays=[
+  {i:"globe",t:{en:"Channel playbook",th:"เพลย์บุ๊กช่องทาง"},d:{en:"One strategy per OTA, built from guest behaviour and booking-window data.",th:"กลยุทธ์แยกตาม OTA สร้างจากพฤติกรรมลูกค้าและข้อมูลช่วงเวลาการจอง"},pv:{en:"3 properties, 2 countries",th:"3 โรงแรม 2 ประเทศ"},rf:{en:"Country or cluster OTA strategy",th:"กลยุทธ์ OTA ระดับประเทศหรือคลัสเตอร์"}},
+  {i:"rev",t:{en:"Rate architecture",th:"โครงสร้างราคา"},d:{en:"Package and rate ladders reset from historical data, with local-market and low-season levers.",th:"บันไดราคาแพ็กเกจที่ปรับจากข้อมูลในอดีต พร้อมเรตตลาดในประเทศและเครื่องมือช่วง low season"},pv:{en:"Anurak and Cardamom",th:"Anurak และ Cardamom"},rf:{en:"Pricing frameworks across hotels",th:"กรอบการตั้งราคาสำหรับหลายโรงแรม"}},
+  {i:"cal",t:{en:"Pre-opening readiness",th:"ความพร้อมก่อนเปิดโรงแรม"},d:{en:"Trade contracts, channels and a launch campaign live before day one.",th:"สัญญาเทรด ช่องทางขาย และแคมเปญเปิดตัว พร้อมก่อนวันแรก"},pv:{en:"Visama Explorer Nan, Holiday Inn Express Asoke",th:"Visama Explorer Nan, Holiday Inn Express Asoke"},rf:{en:"A regional pipeline of openings",th:"โรงแรมที่จะเปิดใหม่ทั้งภูมิภาค"}},
+  {i:"link",t:{en:"Trade partner engine",th:"ระบบพาร์ทเนอร์เทรด"},d:{en:"Onboarding, contract rates and FAM trip SOPs for DMCs and travel agents.",th:"การดึงพาร์ทเนอร์เข้าระบบ contract rate และ SOP สำหรับ FAM trip ของ DMC และ travel agent"},pv:{en:"70+ contracts, 11 named partners",th:"70+ สัญญา พาร์ทเนอร์ 11 ราย"},rf:{en:"Regional B2B and wholesale programmes",th:"โปรแกรม B2B และ wholesale ระดับภูมิภาค"}},
+  {i:"data",t:{en:"Shared commercial tools",th:"เครื่องมือ commercial ที่ใช้ร่วมกัน"},d:{en:"Rate masters, booking trackers and SOPs that teams actually adopt.",th:"Rate master, booking tracker และ SOP ที่ทีมนำไปใช้จริง"},pv:{en:"3 properties",th:"3 โรงแรม"},rf:{en:"Standard tools for a hotel group",th:"เครื่องมือมาตรฐานสำหรับกลุ่มโรงแรม"}},
+  {i:"mkt",t:{en:"Agency and creator management",th:"การบริหารเอเจนซีและครีเอเตอร์"},d:{en:"Briefs tied to bookings and ROAS, not reach alone.",th:"บรีฟที่ผูกกับยอดจองและ ROAS ไม่ใช่แค่ reach"},pv:{en:"Syndacast, Move Ahead Media, Delivering Asia",th:"Syndacast, Move Ahead Media, Delivering Asia"},rf:{en:"Regional agency rosters",th:"การดูแลเอเจนซีระดับภูมิภาค"}}
+];
+const quotes=[{
+  q:'It\u2019s rare to see someone step into a new role and <mark>perform at such a high level from day one.</mark> In a short time, Tippathai has exceeded expectations as our VHG Asia Hospitality Sales Manager. He brought a fresh, <mark>data-driven energy</mark> to our sales strategy while maintaining the warm, guest-first approach that defines all our properties.',
+  th:"หาได้ยากที่จะเห็นใครสักคนเข้ามารับตำแหน่งใหม่ แล้วทำงานได้ในระดับสูงตั้งแต่วันแรก ในเวลาอันสั้น Tippathai ทำได้เกินความคาดหมายในฐานะ Sales Manager ของ VHG เขานำพลังใหม่ที่ขับเคลื่อนด้วยข้อมูลมาสู่กลยุทธ์การขาย โดยยังรักษาความอบอุ่นและการให้ความสำคัญกับลูกค้าก่อน ซึ่งเป็นตัวตนของทุกโรงแรมในเครือ",
+  n:"Ulf Buchert",i:"UB",r:{en:"Managed Tippathai directly at VHG Hospitality Asia",th:"หัวหน้าโดยตรงที่ VHG Hospitality Asia"},
+  d:{en:"LinkedIn recommendation, June 2026",th:"คำแนะนำบน LinkedIn มิถุนายน 2026"},
+  tags:[{en:"Hospitality pre-opening experience",th:"ประสบการณ์เปิดโรงแรม"},{en:"Co-Founder, Rolling Hospitality",th:"Co-Founder, Rolling Hospitality"}]
+}];
+const journey=[
+  {n:"01",t:{en:"Discover",th:"รู้จัก"},d:{en:"Launch content and a photoshoot planned for every screen.",th:"คอนเทนต์เปิดตัว และงานถ่ายภาพที่วางแผนให้ใช้ได้ทุกหน้าจอ"},img:["img/post-launch.jpg","img/shoot-monitor.jpg"],items:[{en:"Bilingual launch post",th:"โพสต์เปิดตัวสองภาษา"},{en:"Wide and vertical shots",th:"ภาพแนวนอนและแนวตั้ง"}]},
+  {n:"02",t:{en:"Book",th:"จอง"},d:{en:"One look across IHG.com, OTAs and the trade.",th:"ภาพลักษณ์เดียวกันทั้งบน IHG.com, OTA และช่องทางเทรด"},img:["img/saleskit.jpg","img/trial-stay-invite-v2.jpg"],items:[{en:"Trade sales kits",th:"Sales kit สำหรับเทรด"},{en:"Trial stay invitation",th:"บัตรเชิญ trial stay"}]},
+  {n:"03",t:{en:"Arrive",th:"มาถึง"},d:{en:"The brand starts on the street, before the lobby.",th:"แบรนด์เริ่มตั้งแต่บนถนน ก่อนถึงล็อบบี้"},img:["img/barrier.jpg"],items:[{en:"Parking and welcome signage",th:"ป้ายที่จอดรถและป้ายต้อนรับ"},{en:"Shuttle tuk-tuk wrap (in design)",th:"ลายรถตุ๊กตุ๊กรับส่ง (กำลังออกแบบ)"}]},
+  {n:"04",t:{en:"Stay",th:"เข้าพัก"},d:{en:"Consistent from the team uniform to the room screen.",th:"สม่ำเสมอตั้งแต่ชุดพนักงานจนถึงหน้าจอในห้องพัก"},img:["img/lanyard.jpg","img/shirt.jpg"],items:[{en:"Team lanyard and polo",th:"สายคล้องบัตรและเสื้อโปโลทีม"},{en:"In-room TV content (in progress)",th:"คอนเทนต์ทีวีในห้องพัก (กำลังทำ)"}]}
+];
+const rules=[
+  {t:{en:"Start from the standard.",th:"เริ่มจากมาตรฐาน"},d:{en:"Logo lockups, colours and type follow IHG brand guidelines and the collateral guide, before anything goes to print.",th:"โลโก้ สี และฟอนต์ ยึดตามคู่มือแบรนด์ IHG และ collateral guide ก่อนส่งพิมพ์ทุกชิ้น"}},
+  {t:{en:"Localise, don't reinvent.",th:"ปรับให้เข้ากับพื้นที่ ไม่ใช่สร้างใหม่"},d:{en:"Bangkok context the brand book cannot give: BTS and MRT access, Thai and English copy, Asoke after dark.",th:"บริบทกรุงเทพฯ ที่คู่มือแบรนด์ให้ไม่ได้ ทั้งการเดินทางด้วย BTS และ MRT ข้อความไทยและอังกฤษ และบรรยากาศอโศกยามค่ำ"}},
+  {t:{en:"One look, every channel.",th:"ภาพลักษณ์เดียว ทุกช่องทาง"},d:{en:"Every key angle shot twice, wide for web and OTAs, vertical for social, so guests meet the same hotel everywhere.",th:"ถ่ายทุกมุมสำคัญสองแบบ แนวนอนสำหรับเว็บและ OTA แนวตั้งสำหรับโซเชียล ให้ลูกค้าเห็นโรงแรมเดียวกันทุกที่"}},
+  {t:{en:"Fresh, within the rules.",th:"สดใหม่ ภายใต้กติกา"},d:{en:"Brand guidelines set the boundaries, not the ceiling. Playful where the brand allows, strict where it matters.",th:"คู่มือแบรนด์คือขอบเขต ไม่ใช่เพดาน สนุกได้ในจุดที่แบรนด์เปิดให้ เคร่งครัดในจุดที่สำคัญ"}}
+];
+const cic={
+  cap:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/><path d="M22 9v5"/></svg>',
+  rev:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>',
+  mkt:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l15-6v14L3 13z"/><path d="M7 13v5h3"/></svg>',
+  data:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>',
+  sales:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12l3 3 5-6"/><circle cx="12" cy="12" r="9"/></svg>'
+};
+const creds=[
+  {i:"rev",g:"linear-gradient(150deg,#E35205,#851726)",t:"Certification in Revenue Management for Hotels & Resorts",o:"Dusit Thani College, 2026",c:{en:"Revenue",th:"Revenue"}},
+  {i:"mkt",g:"linear-gradient(150deg,#157BE5,#002D72)",t:"Google Digital Marketing & E-commerce Specialization",o:"Google",c:{en:"Marketing",th:"Marketing"}},
+  {i:"data",g:"linear-gradient(150deg,#1658B8,#001433)",t:"Google Data Analytics",o:"Google",c:{en:"Data",th:"Data"}},
+  {i:"sales",g:"linear-gradient(150deg,#FFB86D,#E35205)",t:"Sales Management Foundations Professional Certificate",o:{en:"The Sales Management Association and LinkedIn",th:"The Sales Management Association และ LinkedIn"},c:{en:"Sales",th:"Sales"}},
+  {i:"cap",g:"linear-gradient(150deg,#002D72,#157BE5)",t:{en:"Bachelor of Business Administration (BBA), Strategic Marketing",th:"ปริญญาตรี บริหารธุรกิจบัณฑิต (BBA) สาขาการตลาดเชิงกลยุทธ์"},o:{en:"University of the Thai Chamber of Commerce, Bangkok",th:"มหาวิทยาลัยหอการค้าไทย กรุงเทพฯ"},c:{en:"Degree",th:"ปริญญา"}}
+];
+const sys=[["OTA extranets","#157BE5"],["IHG Boost","#157BE5"],["Koddi","#157BE5"],["Expedia TravelAds","#157BE5"],["Expedia Accelerator","#157BE5"],["PMS","#E35205"],["Booking engines","#E35205"],["Mailchimp CRM automation","#FFB86D"]];
+const mock=[
+  ()=>[["#fff",.9],["#fff",.6],["#fff",.75],["#fff",.5]].map((r,i)=>`<div class="mrow"><i></i><b style="animation-delay:${i*.35}s"></b><u></u></div>`).join(''),
+  ()=>`<div class="cal">${Array.from({length:21},(_,i)=>{const on=[2,3,4,9,10,11,12,16,17,18].includes(i);return `<i style="--c:${on?(i%3?'#7cc0ff':'#FFB86D'):'rgba(255,255,255,.14)'};animation-delay:${(i%7)*.25}s"></i>`}).join('')}</div>`,
+  ()=>`<ul class="chk">${[70,55,80,45].map((w,i)=>`<li><span style="animation-delay:${i*.6}s"></span><i style="width:${w}%"></i></li>`).join('')}</ul>`
+];
+const words={en:["revenue","direct bookings","full houses","rate growth","trade partners"],th:["รายได้","ยอดจองตรง","ห้องเต็มทุกคืน","ราคาที่โตขึ้น","พาร์ทเนอร์ทั่วโลก"]};
+
+/* ---------- observers ---------- */
+const count=el=>{const t=el.textContent,m=t.match(/^([^\d]*)([\d.]+)(.*)$/);if(!m||reduce)return;const n=parseFloat(m[2]),dp=(m[2].split('.')[1]||'').length,t0=performance.now(),dur=1200;
+  const step=now=>{const k=Math.min(1,(now-t0)/dur),e=1-(1-k)**3;el.textContent=m[1]+(n*e).toFixed(dp)+m[3];if(k<1)requestAnimationFrame(step);else el.textContent=t};requestAnimationFrame(step)};
+const io=new IntersectionObserver(es=>{for(const x of es){if(!x.isIntersecting)continue;const el=x.target;io.unobserve(el);
+  if(el.classList.contains('win')||el.classList.contains('pp'))el.classList.add('in');
+  else if(el.classList.contains('trk')){el.querySelector('b').style.width=el.dataset.w+'%';el.querySelector('u').style.left=el.dataset.b+'%'}
+  else count(el)}},{threshold:.4});
+const watch=(sel,anim)=>document.querySelectorAll(sel).forEach(el=>{if(reduce||!anim){if(el.classList.contains('trk')){el.querySelector('b').style.width=el.dataset.w+'%';el.querySelector('u').style.left=el.dataset.b+'%'}else el.classList.add('in')}else io.observe(el)});
+
+/* ---------- render ---------- */
+let first=true,curF='all';
+const bars=f=>{curF=f;const d=uplift.filter(u=>f==='all'||u[1]===f);$('bars').innerHTML=d.map(([a,b,v],i)=>`<div class="row${i===0?' top':''}"><div class="lab">${tx(a)}<small>${prop(b)}</small></div><div class="bar"><i style="width:${(v/max*100).toFixed(1)}%;animation-delay:${i*60}ms"></i></div><div class="val">+${v}%</div></div>`).join('')};
+const max=Math.max(...uplift.map(u=>u[2]));
+const sc=v=>v/70*100;
+const dumb=([l,a,b])=>`<div class="db"><span>${tx(l)}</span><div><div class="trk" data-w="${sc(b)-sc(a)}" data-b="${sc(b)}"><b style="left:${sc(a)}%;width:0"></b><s style="left:${sc(a)}%"></s><u style="left:${sc(a)}%"></u></div><em>${a}% ${tx(UI.to)} <strong>${b}%</strong></em></div></div>`;
+let fi=0;
+const render=()=>{
+  document.documentElement.lang=L==='th'?'th':'en-GB';
+  document.querySelectorAll('[data-t]').forEach(el=>{const k=el.dataset.t;el.innerHTML=L==='th'&&TH[k]?TH[k]:EN[k]});
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===L));
+  $('rot').textContent=words[L][wi%5];
+  $('reel').innerHTML=tiles.map(t=>`<article class="tile" style="background:${t[4]}"><span class="t">${tx(t[0])}</span><div><b class="cnt">${t[1]}</b><p>${tx(t[2])}</p><small>${tx(t[3])}</small></div></article>`).join('');
+  bars(curF);
+  $('flow').innerHTML=flow.map((f,i)=>`<div class="${i===fi?'on':''}"><span class="n">0${i+1}</span><h3>${f[0]}</h3><em>${tx(f[1])}</em><p>${tx(f[2])}</p></div>`).join('');
+  $('caselist').innerHTML=cases.map((k,i)=>{const story=`<div class="panel rv st"><span class="tag">${tx(k.tag)}</span><h3>${tx(k.t)}</h3><dl><dt>${tx(UI.ch)}</dt><dd>${tx(k.c)}</dd><dt>${tx(UI.did)}</dt><dd>${tx(k.d)}</dd></dl></div>`;
+    const res=k.soon?`<div class="panel soon rv"><span class="tag">${tx(UI.soon)}</span><ul>${k.soon.map(s=>`<li>${tx(s)}</li>`).join('')}</ul><img src="${k.img}" alt="Kelvin directing the room photoshoot" loading="lazy" style="object-position:50% 62%"><p class="more" style="margin:10px 0 0">${tx(UI.soonc)}</p></div>`:`<div class="panel rv"><div class="big grad">${k.big}</div><span>${tx(k.bl)}</span>${k.db.map(dumb).join('')}<p class="more">${tx(k.more)}</p></div>`;
+    return `<article class="case">${i%2?res+story:story+res}</article>`}).join('');
+  $('partners').innerHTML=partners.map((p,i)=>`<span class="pill" style="transition-delay:${i*90}ms">${p}</span>`).join('');
+  $('bento').innerHTML=events.map((g,i)=>`<figure class="${g[1]}" data-i="${i}" tabindex="0"><img src="${g[0]}" alt="${tx(g[2])}" loading="lazy" style="object-position:${g[4]}"><figcaption><b>${tx(g[2])}</b><span>${tx(g[3])}</span></figcaption></figure>`).join('');
+  $('markets').innerHTML=markets.map(m=>`<div data-k="${m.k}"><b>${tx(m.n)}</b><span>${tx(m.s)}</span></div>`).join('');
+  drawNet();
+  $('why').innerHTML=why.map(w=>`<li><div><b>${tx(w[0])}</b><span>${tx(w[1])}</span></div></li>`).join('');
+  $('kolsteps').innerHTML=kol.map(s=>`<div><b>${tx(s[0])}</b>${tx(s[1])}</div>`).join('');
+  $('gallery').innerHTML=gallery.map((g,i)=>`<figure data-i="${i}" tabindex="0"><div class="im"><img src="${g[0]}" alt="${tx(g[1])}" loading="lazy"></div><figcaption><b>${tx(g[1])}</b>${tx(g[2])}</figcaption></figure>`).join('');
+  $('ota').innerHTML=ota.map(o=>`<article class="oc rv"><figure><img src="img/logo-${o.l}.png" alt="${o.n} logo" loading="lazy"></figure><div class="beh">${ic[o.i]}<span>${tx(o.b)}</span></div><p>${tx(o.g)}</p><div class="win"><span>${tx(UI.when)}</span><div class="ax"><i class="zone" style="left:${o.z[0]}%;width:${o.z[1]-o.z[0]}%;--o:${o.o}"></i></div><div class="ends"><span>${tx(UI.ahead)}</span><span>${tx(UI.arr)}</span></div></div><div class="play"><b>${tx(PL)}</b> ${tx(o.play)}</div></article>`).join('');
+  $('timeline').innerHTML=tl.map((t,i)=>`<li class="${i===tl.length-1?'now':''}"><span class="yr">${t[0]}</span><strong>${tx(t[1])}</strong><span>${tx(t[2])}</span></li>`).join('');
+  $('skills').innerHTML=skills.map(g=>`<div class="sk"><div class="sk-h"><span class="ico" style="background:${g.g}">${cic[g.i]}</span><b>${g.n}</b><small>${g.k.length}</small></div><div>${g.k.map(x=>`<span class="pill">${tx(x)}</span>`).join('')}</div></div>`).join('');
+  $('tools').innerHTML=tools.map((w,i)=>`<article><div class="mock" aria-hidden="true">${mock[i]()}</div><div class="txt"><h3>${tx(w[0])}</h3><p>${tx(w[1])}</p></div></article>`).join('');
+  $('levers').innerHTML=levers.map(l=>`<span>${tx(l[0])} <b>${tx(l[1])}</b></span>`).join('');
+  const amax=Math.max(...anu.map(a=>a[2]));
+  $('anu').innerHTML=anu.map((a,i)=>`<div class="prow${a[3]?' new':''}"><div class="nm">${a[0]}${a[3]?`<em class="hot">${L==='th'?'สร้างใหม่':'New'}</em>`:''}<small>${a[1]}</small></div><div class="br"><i style="width:${(a[2]/amax*100).toFixed(1)}%;--g:${a[3]?'linear-gradient(90deg,#157BE5,#E35205)':'linear-gradient(90deg,#002D72,#157BE5)'};animation-delay:${i*70}ms"></i></div><div class="pr">${a[2].toLocaleString('en-GB')}</div></div>`).join('');
+  const off=o=>`<div${o[0]?'':' class="note2"'}>${o[0]?`<b>${o[0]}</b>`:''}<strong>${tx(o[1])}</strong><span>${tx(o[2])}</span>${o[3]?`<br><em class="hot">${tx(o[3])}</em>`:''}</div>`;
+  $('anuoff').innerHTML=anuoff.map(off).join('');
+  $('caroff').innerHTML=caroff.map(off).join('');
+  $('mx').innerHTML=`<table><thead><tr><th>${L==='th'?'แพ็กเกจ':'Stay'}</th><th>Getaway</th><th>${L==='th'?'ผู้พักอาศัยในกัมพูชา':'Cambodia residents'}</th></tr></thead><tbody>${mx.map(r=>`<tr><td>${r[0]}<br><span style="font-weight:400;color:var(--mute);font-size:12px">${r[1]}</span></td><td><b>$${r[2]}</b></td><td><b>$${r[3]}</b><s>-${Math.round((1-r[3]/r[2])*100)}%</s></td></tr>`).join('')}</tbody></table>`;
+  $('scope').innerHTML=scope.map(x=>`<div><b class="cnt">${x[0]}</b><span>${tx(x[1])}</span></div>`).join('');
+  $('plays').innerHTML=plays.map(x=>`<article class="play rv"><div class="pi">${(ic[x.i]||cic[x.i])}</div><h3>${tx(x.t)}</h3><p>${tx(x.d)}</p><div class="pt"><div><small>${L==='th'?'พิสูจน์แล้วที่':'Proven at'}</small><span>${tx(x.pv)}</span></div><i aria-hidden="true">→</i><div><small>${L==='th'?'พร้อมสำหรับ':'Ready for'}</small><span>${tx(x.rf)}</span></div></div></article>`).join('');
+  $('quotes').innerHTML=quotes.map(x=>`<figure class="qt rv"><span class="qm" aria-hidden="true">\u201C</span><blockquote>${x.q}</blockquote>${L==='th'?`<p class="qth">${x.th}<br><small>คำแปลโดยประมาณ ต้นฉบับเป็นภาษาอังกฤษ</small></p>`:''}<figcaption><span class="av">${x.i}</span><div><b>${x.n}</b><span>${tx(x.r)}</span><small>${tx(x.d)}</small></div><div class="qtags">${x.tags.map(t=>`<em>${tx(t)}</em>`).join('')}</div></figcaption><a class="more-link" href="https://www.linkedin.com/in/tippathai-kelvin/details/recommendations/">${L==='th'?'ดูบน LinkedIn':'Read it on LinkedIn'}</a></figure>`).join('');
+  /* journey (Discover, Book, Arrive, Stay) kept in data, hidden until better imagery is ready */
+  $('rules').innerHTML=rules.map((r,i)=>`<div class="rule rv"><b>0${i+1}</b><h3>${tx(r.t)}</h3><p>${tx(r.d)}</p></div>`).join('');
+  $('creds').innerHTML=creds.map(c=>`<div class="cr"><div class="ico" style="background:${c.g}">${cic[c.i]}</div><div><strong>${tx(c.t)}</strong><span>${tx(c.o)}</span></div><em>${tx(c.c)}</em></div>`).join('');
+  $('sys').innerHTML=sys.map(x=>`<span style="--dot:${x[1]}">${x[0]}</span>`).join('');
+  $('em').textContent=em;
+  if(first){document.querySelectorAll('.big,.stat3 b,.tile .cnt,.chip b,.scope b').forEach(el=>reduce||io.observe(el));watch('.trk',true);watch('.win',true);watch('#partners',true)}
+  else{watch('.trk',false);watch('.win',false);watch('#partners',false)}
+  first=false;
+};
+
+/* ---------- network map ---------- */
+const ns=$('netsvg');
+const hl=k=>{document.querySelectorAll('#markets div,#netsvg g.k,#netsvg .ln').forEach(e=>e.classList.toggle('hl',!!k&&e.dataset.k===k))};
+const drawNet=()=>{const W=ns.clientWidth,H=ns.clientHeight;if(!W)return;const sm=W<480;
+  const hx=W*.58,hy=H*.56;let dots='';const g=sm?22:26;
+  for(let x=g/2;x<W;x+=g)for(let y=g/2;y<H;y+=g)dots+=`<circle class="dotg" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="1.6"/>`;
+  const paths=markets.map(m=>{const x=Math.min(W-16,Math.max(16,m.x*W)),y=m.y*H,cx=(x+hx)/2+(y-hy)*.25,cy=(y+hy)/2-(x-hx)*.25;return {m,x,y,d:`M${hx},${hy} Q${cx.toFixed(1)},${cy.toFixed(1)} ${x.toFixed(1)},${y.toFixed(1)}`}});
+  const lab=p=>{const anchor=p.x<W*.3?'start':p.x>W*.7?'end':'middle';const ty=(p.y<hy||p.y>H*.8)?p.y-16:p.y+26;return `<text x="${p.x}" y="${ty}" text-anchor="${anchor}">${sm&&p.m.sh?tx(p.m.sh):tx(p.m.n)}</text>`};
+  ns.innerHTML=dots+paths.map(p=>`<path id="pth-${p.m.k}" class="ln" data-k="${p.m.k}" d="${p.d}"/>`).join('')+
+   (reduce?'':paths.map((p,i)=>`<circle class="dot" r="4"><animateMotion dur="${2.6+i*.4}s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#pth-${p.m.k}"/></animateMotion></circle>`).join(''))+
+   paths.map(p=>`<g class="k" data-k="${p.m.k}"><circle class="nd" cx="${p.x}" cy="${p.y}" r="9"/>${lab(p)}</g>`).join('')+
+   `<circle class="ring" cx="${hx}" cy="${hy}" r="14"/><circle class="hub" cx="${hx}" cy="${hy}" r="14"/><text x="${hx}" y="${hy+36}" text-anchor="middle">${tx(UI.hub)}</text>`};
+const nro=new ResizeObserver(drawNet);nro.observe(ns);
+ns.addEventListener('mouseover',e=>{const g=e.target.closest('g.k');hl(g&&g.dataset.k)});
+ns.addEventListener('mouseleave',()=>hl(null));
+ns.addEventListener('click',e=>{const g=e.target.closest('g.k');hl(g&&g.dataset.k)});
+$('markets').addEventListener('mouseover',e=>{const d=e.target.closest('[data-k]');hl(d&&d.dataset.k)});
+$('markets').addEventListener('mouseleave',()=>hl(null));
+
+/* ---------- interactions ---------- */
+const reel=$('reel');const stepW=()=>reel.firstElementChild.getBoundingClientRect().width+20;
+$('prev').addEventListener('click',()=>reel.scrollBy({left:-stepW(),behavior:'smooth'}));
+$('next').addEventListener('click',()=>reel.scrollBy({left:stepW(),behavior:'smooth'}));
+reel.tabIndex=0;reel.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();reel.scrollBy({left:stepW(),behavior:'smooth'})}if(e.key==='ArrowLeft'){e.preventDefault();reel.scrollBy({left:-stepW(),behavior:'smooth'})}});
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;for(const x of $('tabs').children)x.setAttribute('aria-pressed',x===b);bars(b.dataset.f)});
+const tick=["Booking.com","Agoda","Expedia Group","Trip.com","Discova","Easia Travel","G Adventures","Destination Asia","Go Beyond","ICS Travel Group","Khiri Travel","DTH Travel","H.I.S.","Go Vacation","Emotion Asia","IHG Boost","Koddi","Expedia TravelAds","Google Ads","Meta Ads","Mailchimp"];
+const once=tick.map(t=>`<span>${t}</span>`).join('');$('ticker').innerHTML=once+once;
+if(!reduce)setInterval(()=>{const fl=$('flow').children;fl[fi].classList.remove('on');fi=(fi+1)%fl.length;fl[fi].classList.add('on')},2200);
+let wi=0;
+if(!reduce)setInterval(()=>{const r=$('rot');r.classList.add('out');setTimeout(()=>{wi=(wi+1)%5;r.textContent=words[L][wi];r.classList.remove('out')},350)},2600);
+const lb=$('lb'),lbi=lb.querySelector('img'),lbp=lb.querySelector('p');let cur=0,set=[];
+const ev2=events.map(e=>[e[0],e[2],e[3]]);
+const show=(i,list)=>{if(list)set=list;cur=(i+set.length)%set.length;const g=set[cur];lbi.src=g[0];lbi.alt=tx(g[1]);lbp.innerHTML=`<b>${tx(g[1])}</b>${tx(g[2])}`;lb.classList.add('open')};
+const close=()=>lb.classList.remove('open');
+$('gallery').addEventListener('click',e=>{const f=e.target.closest('figure');if(f)show(+f.dataset.i,gallery)});
+$('bento').addEventListener('click',e=>{const f=e.target.closest('figure');if(f)show(+f.dataset.i,ev2)});
+$('bento').addEventListener('keydown',e=>{const f=e.target.closest('figure');if(f&&(e.key==='Enter'||e.key===' ')){e.preventDefault();show(+f.dataset.i,ev2)}});
+$('gallery').addEventListener('keydown',e=>{const f=e.target.closest('figure');if(f&&(e.key==='Enter'||e.key===' ')){e.preventDefault();show(+f.dataset.i,gallery)}});
+lb.addEventListener('click',e=>{if(e.target.classList.contains('x')||e.target===lb)close();else if(e.target.classList.contains('pv'))show(cur-1);else if(e.target.classList.contains('nx'))show(cur+1)});
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+const prog=$('prog');const onScroll=()=>{const h=document.documentElement;const p=h.scrollTop/((h.scrollHeight-h.clientHeight)||1);prog.style.transform=`scaleX(${Math.min(1,p)})`};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+document.querySelector('.lang').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.dataset.l===L)return;L=b.dataset.l;try{localStorage.setItem('lang',L)}catch(err){}render()});
+
+/* email is assembled in the browser so it never appears as plain text in the page source */
+const ec=[116,118,106,53,114,118,118,115,123,124,118,71,117,112,125,115,108,114,53,112,104,111,123,104,119,119,112,123];
+const em=ec.map(c=>String.fromCharCode(c-7)).reverse().join('');
+$('mail').href='mai'+'lto:'+em;
+$('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(em);$('cp').textContent=tx(UI.copied)}catch(e){$('cp').textContent=tx(UI.sel)}setTimeout(()=>$('cp').innerHTML=L==='th'?TH.xc:EN.xc,2000)});
+
+render();
+}
+</script>
+</body>
+
+</html>
