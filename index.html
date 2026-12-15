@@ -448,6 +448,29 @@ html[lang=th] .sub{line-height:1.6}
 .rule b{display:block;font-size:13px;color:var(--light-orange);font-weight:700}
 .rule h3{font-size:20px;margin:6px 0 8px}
 .rule p{margin:0;font-size:14px;color:var(--mute)}
+
+.bx{display:grid;grid-template-columns:1.15fr 1fr;gap:18px;margin-top:18px;text-align:left}
+.bxp{border-radius:28px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(160deg,rgba(21,123,229,.22),rgba(0,45,114,.15))}
+.bxp .bxi{background:#fff;cursor:zoom-in;overflow:hidden;position:relative}
+.bxp .bxi img{display:block;width:100%;transition:transform .6s}
+.bxp .bxi:hover img{transform:scale(1.03)}
+.bxp .bxi:focus-visible{outline:3px solid var(--bright-blue);outline-offset:-3px}
+.bxb{padding:26px 28px 28px}
+.bxb .k{display:block;font-size:13px;font-weight:700;color:var(--light-orange);letter-spacing:.02em}
+.bxb h3{font-size:clamp(22px,2.4vw,30px);margin:8px 0 10px;line-height:1.15}
+.bxb p{margin:0 0 14px;font-size:15px;color:var(--mute)}
+.bxc{display:flex;flex-wrap:wrap;gap:8px}
+.bxc span{font-size:12.5px;font-weight:600;padding:7px 12px;border-radius:999px;background:rgba(207,235,255,.12);border:1px solid var(--line);color:var(--head)}
+.bxs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:4px 0 18px}
+.bxs div{border-radius:18px;padding:14px 12px;background:rgba(0,20,51,.35);border:1px solid var(--line)}
+.bxs b{display:block;font-size:clamp(28px,3.4vw,40px);line-height:1;font-weight:700;color:var(--light-orange)}
+.bxs small{display:block;margin-top:6px;font-size:12px;color:var(--mute);line-height:1.35}
+.bxl{list-style:none;margin:0 0 4px;padding:0;display:flex;flex-direction:column;gap:10px}
+.bxl li{font-size:14px;color:var(--head);padding-left:20px;position:relative;line-height:1.5}
+.bxl li::before{content:"";position:absolute;left:0;top:8px;width:8px;height:8px;border-radius:50%;background:var(--light-orange)}
+.bxl li span{color:var(--mute)}
+.bxt{display:flex;flex-direction:column}
+@media(max-width:1000px){.bx{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:1000px){.journey,.rules{grid-template-columns:repeat(2,minmax(0,1fr))}.journey::before{display:none}}
 @media(max-width:600px){.journey,.rules{grid-template-columns:minmax(0,1fr)}.thumbs,.thumbs img{height:160px}}
 </style>
@@ -569,6 +592,31 @@ html[lang=th] .sub{line-height:1.6}
   <h2 data-t="brh">On brand.<br><span class="grad">At every touchpoint.</span></h2>
   <p class="sub" data-t="brs">In a pre-opening, every touchpoint starts from zero. I turn global Holiday Inn Express standards into local pieces that guests, partners and the team actually see.</p>
   <div class="rules" id="rules"></div>
+  <div class="bx">
+    <div class="bxp rv">
+      <div class="bxi" id="tukfig" tabindex="0" role="button" aria-label="Open shuttle tuk-tuk design"><img src="img/tuktuk-wrap-v10e.jpg" alt="BKKBA shuttle tuk-tuk wrap design, front, rear and side views" loading="lazy"></div>
+      <div class="bxb">
+        <span class="k" data-t="tke">Brand in motion</span>
+        <h3 data-t="tkh">A shuttle that carries the brand.</h3>
+        <p data-t="tkp">The hotel's shuttle tuk-tuk, wrapped in HIEX Blue with flowing waves in Light Blue, Light Orange and Orange. Logo on the roof, "Simple, Smart Travel" on the side, and "Follow me to" with the booking link at the rear. Every colour and logo placement conforms to the Holiday Inn Express guidelines.</p>
+        <div class="bxc"><span data-t="tkc1">HIEX Blue 288 C</span><span data-t="tkc2">Brand palette only</span><span data-t="tkc3">Built with ASM Siam</span></div>
+      </div>
+    </div>
+    <div class="bxp bxt rv">
+      <div class="bxb">
+        <span class="k" data-t="tre">Guest-facing accuracy</span>
+        <h3 data-t="trh">Spotted what machine translation missed.</h3>
+        <p data-t="trp">I audited the Thai pages of our hotel on IHG.com and the booking flow, then raised 48 lines with ready-to-use fixes, ranked by how much they mislead a guest. IHG has acknowledged them and is working on the corrections.</p>
+        <div class="bxs"><div><b>48</b><small data-t="trs1">lines reviewed</small></div><div><b>11</b><small data-t="trs2">high priority, wrong or conflicting info</small></div><div><b>5</b><small data-t="trs3">page types checked</small></div></div>
+        <ul class="bxl">
+          <li data-t="trl1">Check-in and check-out times that could be read as midnight. Fixed to 15:00 and 12:00 in Thai format.</li>
+          <li data-t="trl2">One page saying we have a local shuttle and that we do not.</li>
+          <li data-t="trl3">Stray digits in room names. The same pattern appears at other hotels, so I flagged the system-level cause, not just ours.</li>
+          <li data-t="trl4">A Thai glossary, so one term is used across every page.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
 </div></section>
 
 <section class="band lt c" id="work"><div class="wrap">
@@ -643,7 +691,7 @@ let L='en';try{if(localStorage.getItem('lang')==='th')L='th'}catch(e){}
 const tx=v=>typeof v==='object'&&v?(v[L]??v.en):v;
 
 const TH={
-n1:"ไฮไลต์",n10:"แบรนด์",bre:"ความสม่ำเสมอของแบรนด์",brh:'ตรงแบรนด์<br><span class="grad">ในทุกจุดสัมผัส</span>',brs:"ในช่วง pre-opening ทุกจุดสัมผัสต้องเริ่มจากศูนย์ ผมแปลงมาตรฐานระดับโลกของ Holiday Inn Express ให้เป็นชิ้นงานในพื้นที่ ที่แขก พาร์ทเนอร์ และทีมงานได้เห็นจริง",ve:"เสียงจากหัวหน้า",vh:'ไม่ต้องเชื่อผม<br><span class="grad">ฟังจากหัวหน้าผมได้เลย</span>',sce:"คิดแบบพอร์ตโฟลิโอ",sch:'พิสูจน์แล้วในระดับโรงแรม<br><span class="grad">พร้อมขยายสู่ระดับพอร์ตโฟลิโอ</span>',scs:"งานส่วนใหญ่ของผมดูแลมากกว่าหนึ่งโรงแรมอยู่แล้ว นี่คือเพลย์บุ๊กที่ผมพร้อมนำไปใช้ในระดับคลัสเตอร์ ประเทศ หรือภูมิภาค",xd:"เป้าหมายของผม: เป็นผู้นำด้าน commercial ในระดับพอร์ตโฟลิโอ ที่รวม sales, marketing และ revenue ให้ทำงานร่วมกันในหลายโรงแรม",n8:"แพ็กเกจ",n9:"ขยายผล",pke:"แพ็กเกจและราคา",pkh:'ตั้งราคาจากข้อมูล<br><span class="grad">สร้างแพ็กเกจอย่างมีเป้าหมาย</span>',pks:"ผมปรับราคาแพ็กเกจของ Anurak Community Lodge และ Cardamom Tented Camp ใหม่จากข้อมูลการจองในอดีต แล้วสร้างแพ็กเกจใหม่และดีลช่วง low season เพื่อเข้าถึงกลุ่มลูกค้าที่โรงแรมยังไม่ได้",pka:"ปรับราคาใหม่ สร้างใหม่สามเส้นทาง",lg1:"สร้างเองทั้งหมด: คอนเซปต์ เส้นทาง และราคา",lg2:"ปรับราคาใหม่จากข้อมูลในอดีต",pkx:"สามเส้นทางใหม่พาเขื่อนเชี่ยวหลานและทะเลสาบรัชชประภาไปถึงนักท่องเที่ยวงบประหยัด คนไทย และชาวต่างชาติที่อยู่ในไทย ในราคา 7,000 ถึง 7,700 บาทต่อท่าน เทียบกับแพ็กเกจหลักที่เริ่ม 11,440 บาท",pko:"ดีลช่วง low season ที่ผมคิดขึ้น",pkv:"ดูหน้าจริง",pkv2:"ดูหน้าจริง",pkan:"ราคาต่อท่าน (บาท)",pkc:"แคมป์เดียว มีเรตสำหรับลูกค้าทุกกลุ่ม",pkcn:"ปรับราคาใหม่จากข้อมูลในอดีต ครอบคลุมจำนวนคืน ประเภทเต็นท์ ผู้เดินทางคนเดียว และผู้พักอาศัยในกัมพูชา ราคาต่อท่าน (USD)",pkf:"ราคาที่ประกาศบนเว็บไซต์โรงแรม ณ พฤศจิกายน 2026",n2:"กรณีศึกษา",n3:"เครือข่าย",n4:"คอนเทนต์",n5:"ผลงาน",n6:"เส้นทางอาชีพ",n7:"ติดต่อ",
+n1:"ไฮไลต์",n10:"แบรนด์",bre:"ความสม่ำเสมอของแบรนด์",brh:'ตรงแบรนด์<br><span class="grad">ในทุกจุดสัมผัส</span>',brs:"ในช่วง pre-opening ทุกจุดสัมผัสต้องเริ่มจากศูนย์ ผมแปลงมาตรฐานระดับโลกของ Holiday Inn Express ให้เป็นชิ้นงานในพื้นที่ ที่แขก พาร์ทเนอร์ และทีมงานได้เห็นจริง",tke:"แบรนด์ที่เคลื่อนที่ได้",tkh:"รถรับส่งที่พาแบรนด์ไปทุกถนน",tkp:"รถตุ๊กตุ๊กรับส่งของโรงแรม แรปด้วยสี HIEX Blue พร้อมลายคลื่นสี Light Blue, Light Orange และ Orange โลโก้บนหลังคา \"Simple, Smart Travel\" ที่ข้างรถ และ \"Follow me to\" พร้อมลิงก์จองที่ท้ายรถ ทุกสีและตำแหน่งโลโก้เป็นไปตามคู่มือ Holiday Inn Express",tkc1:"HIEX Blue 288 C",tkc2:"ใช้เฉพาะสีแบรนด์",tkc3:"ทำงานร่วมกับ ASM Siam",tre:"ความถูกต้องที่แขกเห็นจริง",trh:"จับจุดที่แปลด้วยเครื่องพลาด",trp:"ผมตรวจหน้าภาษาไทยของโรงแรมบน IHG.com และขั้นตอนการจอง แล้วแจ้ง 48 จุด พร้อมคำแก้ที่นำไปใช้ได้ทันที เรียงตามระดับที่ทำให้แขกเข้าใจผิด ปัจจุบัน IHG รับทราบและกำลังดำเนินการแก้ไขแล้ว",trs1:"จุดที่ตรวจ",trs2:"ความสำคัญสูง ข้อมูลผิดหรือขัดกัน",trs3:"ประเภทหน้าที่ตรวจ",trl1:"เวลาเช็คอินและเช็คเอาต์ที่อ่านได้ว่าเที่ยงคืน แก้เป็น 15:00 และ 12:00 ตามรูปแบบไทย",trl2:"หน้าเดียวกันบอกว่ามีรถรับส่งในพื้นที่ และบอกว่าไม่มี",trl3:"ตัวเลขแปลกปลอมหน้าชื่อห้อง พบแบบเดียวกันที่โรงแรมอื่นด้วย จึงชี้สาเหตุระดับระบบ ไม่ใช่แค่ของเรา",trl4:"อภิธานศัพท์ภาษาไทย เพื่อใช้คำเดียวกันทุกหน้า",ve:"เสียงจากหัวหน้า",vh:'ไม่ต้องเชื่อผม<br><span class="grad">ฟังจากหัวหน้าผมได้เลย</span>',sce:"คิดแบบพอร์ตโฟลิโอ",sch:'พิสูจน์แล้วในระดับโรงแรม<br><span class="grad">พร้อมขยายสู่ระดับพอร์ตโฟลิโอ</span>',scs:"งานส่วนใหญ่ของผมดูแลมากกว่าหนึ่งโรงแรมอยู่แล้ว นี่คือเพลย์บุ๊กที่ผมพร้อมนำไปใช้ในระดับคลัสเตอร์ ประเทศ หรือภูมิภาค",xd:"เป้าหมายของผม: เป็นผู้นำด้าน commercial ในระดับพอร์ตโฟลิโอ ที่รวม sales, marketing และ revenue ให้ทำงานร่วมกันในหลายโรงแรม",n8:"แพ็กเกจ",n9:"ขยายผล",pke:"แพ็กเกจและราคา",pkh:'ตั้งราคาจากข้อมูล<br><span class="grad">สร้างแพ็กเกจอย่างมีเป้าหมาย</span>',pks:"ผมปรับราคาแพ็กเกจของ Anurak Community Lodge และ Cardamom Tented Camp ใหม่จากข้อมูลการจองในอดีต แล้วสร้างแพ็กเกจใหม่และดีลช่วง low season เพื่อเข้าถึงกลุ่มลูกค้าที่โรงแรมยังไม่ได้",pka:"ปรับราคาใหม่ สร้างใหม่สามเส้นทาง",lg1:"สร้างเองทั้งหมด: คอนเซปต์ เส้นทาง และราคา",lg2:"ปรับราคาใหม่จากข้อมูลในอดีต",pkx:"สามเส้นทางใหม่พาเขื่อนเชี่ยวหลานและทะเลสาบรัชชประภาไปถึงนักท่องเที่ยวงบประหยัด คนไทย และชาวต่างชาติที่อยู่ในไทย ในราคา 7,000 ถึง 7,700 บาทต่อท่าน เทียบกับแพ็กเกจหลักที่เริ่ม 11,440 บาท",pko:"ดีลช่วง low season ที่ผมคิดขึ้น",pkv:"ดูหน้าจริง",pkv2:"ดูหน้าจริง",pkan:"ราคาต่อท่าน (บาท)",pkc:"แคมป์เดียว มีเรตสำหรับลูกค้าทุกกลุ่ม",pkcn:"ปรับราคาใหม่จากข้อมูลในอดีต ครอบคลุมจำนวนคืน ประเภทเต็นท์ ผู้เดินทางคนเดียว และผู้พักอาศัยในกัมพูชา ราคาต่อท่าน (USD)",pkf:"ราคาที่ประกาศบนเว็บไซต์โรงแรม ณ พฤศจิกายน 2026",n2:"กรณีศึกษา",n3:"เครือข่าย",n4:"คอนเทนต์",n5:"ผลงาน",n6:"เส้นทางอาชีพ",n7:"ติดต่อ",
 h1:'เปลี่ยนดีมานด์<br><span class="grad">ให้เป็นรายได้</span>',
 hs:"กลยุทธ์เชิงพาณิชย์ ครบทั้ง Marketing, Revenue, Distribution และ Sales ตั้งแต่โรงแรมเดียวจนถึงพอร์ตโฟลิโอหลายประเทศ สร้างมาเพื่อ",
 hp:"&#8203;",c1:"ดูผลงาน",c2:"ติดต่อผม",ch1:"ROAS ช่วงเปิดตัว",ch2:"รายได้ OTA",
@@ -951,6 +999,8 @@ const lb=$('lb'),lbi=lb.querySelector('img'),lbp=lb.querySelector('p');let cur=0
 const ev2=events.map(e=>[e[0],e[2],e[3]]);
 const show=(i,list)=>{if(list)set=list;cur=(i+set.length)%set.length;const g=set[cur];lbi.src=g[0];lbi.alt=tx(g[1]);lbp.innerHTML=`<b>${tx(g[1])}</b>${tx(g[2])}`;lb.classList.add('open')};
 const close=()=>lb.classList.remove('open');
+$('tukfig').addEventListener('click',()=>show(0,[["img/tuktuk-wrap-v10e.jpg",{en:"BKKBA shuttle tuk-tuk wrap",th:"ดีไซน์แรปรถตุ๊กตุ๊กรับส่ง BKKBA"},{en:"Front, rear and both sides, in HIEX Blue with brand-palette waves.",th:"ด้านหน้า ท้าย และสองข้าง สี HIEX Blue พร้อมลายคลื่นในสีแบรนด์"}]]));
+$('tukfig').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();$('tukfig').click()}});
 $('gallery').addEventListener('click',e=>{const f=e.target.closest('figure');if(f)show(+f.dataset.i,gallery)});
 $('bento').addEventListener('click',e=>{const f=e.target.closest('figure');if(f)show(+f.dataset.i,ev2)});
 $('bento').addEventListener('keydown',e=>{const f=e.target.closest('figure');if(f&&(e.key==='Enter'||e.key===' ')){e.preventDefault();show(+f.dataset.i,ev2)}});
