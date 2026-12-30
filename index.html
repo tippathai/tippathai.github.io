@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tippathai Thaitrong Portfolio</title>
+<meta name="description" content="Commercial and digital marketing leader in Bangkok. Hotel case studies across marketing, revenue, distribution and sales in Thailand and Cambodia.">
+<link rel="canonical" href="https://tippathai.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tippathai (Kelvin) Thaitrong. Demand in. Revenue out.">
+<meta property="og:description" content="Commercial and digital marketing leader in Bangkok. Hotel case studies across marketing, revenue, distribution and sales in Thailand and Cambodia.">
+<meta property="og:url" content="https://tippathai.github.io/">
+<meta property="og:image" content="https://tippathai.github.io/img/hello-kelvin-v2.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -201,7 +208,7 @@ nav a.l:hover{color:var(--bright-blue);text-decoration:none}
 .gallery figcaption b{display:block;color:var(--head);font-weight:600;font-size:16px}
 .gallery figure:focus-visible{outline:3px solid var(--bright-blue);outline-offset:3px}
 
-.tl{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;text-align:left}
+.tl{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;text-align:left}
 .tl li{background:var(--card);border-radius:22px;padding:18px 16px;transition:transform .3s,background .3s}
 .tl li:hover{transform:translateY(-4px)}
 .tl li.now{background:linear-gradient(160deg,var(--bright-blue),var(--hiex-blue))}
@@ -471,27 +478,166 @@ html[lang=th] .sub{line-height:1.6}
 .bxl li span{color:var(--mute)}
 .bxt{display:flex;flex-direction:column}
 @media(max-width:1000px){.bx{grid-template-columns:minmax(0,1fr)}}
+
+.pf{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;margin-top:56px;text-align:left}
+.pfs{display:flex;flex-direction:column;gap:12px}
+.pfst{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:18px 20px;border-radius:22px;border:1px solid var(--line);background:linear-gradient(160deg,rgba(21,123,229,.18),rgba(0,45,114,.12));transition:border-color .3s,transform .3s}
+.pfst:hover{border-color:var(--light-orange);transform:translateX(4px)}
+.pfst b{font-size:13px;font-weight:700;color:var(--light-orange);padding-top:3px}
+.pfst h3{font-size:19px;margin:0 0 4px}
+.pfst p{margin:0;font-size:14.5px;color:var(--mute)}
+.pfst q{color:var(--light-orange);font-weight:600;quotes:"\201C" "\201D"}
+.pfv{display:flex;flex-direction:column;align-items:center;gap:14px}
+.pfphone{position:relative;width:min(320px,78vw);aspect-ratio:9/16;background:#0d0d0f;border-radius:44px;padding:10px;box-shadow:0 30px 70px rgba(0,0,0,.45),inset 0 0 0 2px #2b2b30}
+.pfphone video{width:100%;height:100%;object-fit:cover;border-radius:34px;display:block;background:#001433}
+.pfsnd{position:absolute;right:22px;bottom:22px;width:42px;height:42px;border-radius:50%;border:0;background:rgba(0,20,51,.7);color:#fff;cursor:pointer;display:grid;place-items:center;backdrop-filter:blur(6px)}
+.pfsnd svg{width:20px;height:20px}
+.pfsnd:focus-visible,.pft button:focus-visible{outline:3px solid var(--bright-blue);outline-offset:2px}
+.pft{display:flex;gap:4px;padding:4px;border-radius:999px;background:rgba(207,235,255,.1);border:1px solid var(--line)}
+.pft button{border:0;background:none;color:var(--mute);font:inherit;font-size:13px;font-weight:600;padding:8px 16px;border-radius:999px;cursor:pointer}
+.pft button[aria-pressed=true]{background:#fff;color:var(--hiex-blue)}
+.pfc{margin:0;font-size:13px;color:var(--mute);text-align:center;max-width:320px}
+.pfr{margin:88px 0 0;font-size:clamp(22px,2.6vw,32px)}
+#brand .rules{margin-top:28px}
+@media(max-width:900px){.pf{grid-template-columns:minmax(0,1fr);gap:36px}.pfv{order:-1}}
+
+.soc{margin-top:56px;text-align:left}
+.och{font-size:clamp(28px,3.6vw,44px);text-align:center;margin:0}
+.ocs{max-width:640px;margin:12px auto 0;text-align:center;color:var(--mute);font-size:17px}
+.ocst{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:36px 0 48px}
+.ocst div{background:var(--tint-blue);border-radius:22px;padding:20px}
+.ocst b{display:block;font-size:clamp(34px,4vw,48px);line-height:1;font-weight:700;color:var(--hiex-blue)}
+.ocst span{display:block;margin-top:8px;font-size:13.5px;color:var(--mute)}
+.rls{display:flex;gap:22px;justify-content:center;flex-wrap:wrap}
+.rl{width:min(220px,44vw);margin:0;text-align:center}
+.rlf{position:relative;aspect-ratio:9/16;background:#0d0d0f;border-radius:30px;padding:7px;box-shadow:0 22px 44px rgba(0,20,51,.2),inset 0 0 0 2px #2b2b30;transition:transform .4s}
+.rl:nth-child(odd) .rlf{transform:rotate(-2deg)}.rl:nth-child(even) .rlf{transform:rotate(2deg) translateY(18px)}
+.rl:hover .rlf{transform:none}
+.rlf video,.rlf img{width:100%;height:100%;object-fit:cover;border-radius:24px;display:block;background:var(--night)}
+.rl figcaption{font-size:13px;color:var(--mute);margin-top:14px}
+.rl figcaption b{display:block;color:var(--head);font-size:15px}
+.rl:nth-child(even) figcaption{margin-top:32px}
+.rln{text-align:center;font-size:12px;color:var(--mute);margin:14px 0 0}
+.fdh{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:72px 0 18px}
+.fdh h3{font-size:clamp(24px,2.8vw,34px);margin:0}
+.fdt{display:flex;flex-wrap:wrap;gap:6px}
+.fdt button{border:1px solid var(--line);background:#fff;color:var(--middle-blue);font:inherit;font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px;cursor:pointer;transition:background .2s,color .2s}
+.fdt button[aria-pressed=true]{background:var(--hiex-blue);color:#fff;border-color:var(--hiex-blue)}
+.fdt button:focus-visible,.feed figure:focus-visible,.lig figure:focus-visible{outline:3px solid var(--bright-blue);outline-offset:2px}
+.feed{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.feed figure,.lig figure{margin:0;position:relative;border-radius:16px;overflow:hidden;cursor:zoom-in;aspect-ratio:1;background:var(--tint-blue);transition:opacity .35s,transform .35s}
+.feed figure.off{opacity:.12;transform:scale(.96);pointer-events:none}
+.feed img,.lig img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.feed figure:hover img,.lig figure:hover img{transform:scale(1.05)}
+.feed figcaption{position:absolute;left:8px;bottom:8px;font-size:11.5px;font-weight:600;padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.94);color:var(--hiex-blue)}
+.feed figcaption i{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px;vertical-align:1px}
+.dmd{display:grid;grid-template-columns:1fr 1.1fr;gap:32px;align-items:center;margin-top:56px;padding:34px;border-radius:28px;background:linear-gradient(135deg,var(--hiex-blue),var(--middle-blue));color:#fff}
+.dmd .k,.lit .k{display:block;font-size:13px;font-weight:700;color:var(--light-orange)}
+.dmd h3{color:#fff;font-size:clamp(22px,2.4vw,30px);margin:8px 0 10px;line-height:1.2}
+.dmd p{margin:0;color:#cfe3ff;font-size:15px}
+.dml{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.dml li{display:grid;grid-template-columns:86px 1fr;gap:14px;align-items:center;padding:12px 16px;border-radius:16px;background:rgba(255,255,255,.1);border:1px solid rgba(207,235,255,.18);transition:background .3s}
+.dml li:hover{background:rgba(255,255,255,.18)}
+.dml b{font-size:13px;color:var(--light-orange);font-weight:700}
+.dml span{font-size:14px;line-height:1.4}
+.dml small{display:block;color:#cfe3ff;font-size:12.5px}
+.lip{display:grid;grid-template-columns:.9fr 1.1fr;gap:32px;align-items:center;margin-top:20px;padding:34px;border-radius:28px;background:var(--tint-blue)}
+.lit h3{font-size:clamp(22px,2.4vw,30px);margin:8px 0 10px}
+.lit p{margin:0;color:var(--mute);font-size:15px}
+.lit .k{color:var(--orange)}
+.lig{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(max-width:900px){.ocst{grid-template-columns:repeat(2,minmax(0,1fr))}.feed{grid-template-columns:repeat(3,minmax(0,1fr))}.dmd,.lip{grid-template-columns:minmax(0,1fr);padding:24px}}
+@media(max-width:600px){.feed{grid-template-columns:repeat(2,minmax(0,1fr))}.rl{width:min(170px,42vw)}.rl:nth-child(3){display:none}}
+
+.team{margin-top:64px;text-align:left}
+.tmh{text-align:center}.tmh h3{font-size:clamp(24px,2.8vw,34px);margin:0}
+.tmh p{max-width:640px;margin:10px auto 0;color:var(--mute);font-size:16px}
+.tmg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
+.tmc{border-radius:28px;padding:28px;border:1px solid var(--line);background:linear-gradient(160deg,rgba(21,123,229,.22),rgba(0,45,114,.15))}
+.tmc>b{display:block;font-size:13px;font-weight:700;color:var(--light-orange)}
+.tmc>strong{display:block;font-size:clamp(20px,2.2vw,26px);line-height:1.25;color:var(--head);margin:6px 0 18px}
+.tmc ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.tmc li{display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:16px;background:rgba(0,20,51,.35);border:1px solid var(--line);transition:transform .3s,border-color .3s}
+.tmc li:hover{transform:translateX(4px);border-color:var(--light-orange)}
+.tmc li>span:last-child{font-size:15px;font-weight:600;color:var(--head);line-height:1.35}
+.tmc small{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.ppl{display:flex;flex:0 0 78px}
+.ppl svg{width:34px;height:34px;padding:7px;border-radius:50%;background:var(--bright-blue);color:#fff;border:2px solid var(--night);margin-right:-12px;box-sizing:border-box}
+.tmc.w .ppl svg{background:var(--orange)}
+@media(max-width:800px){.tmg{grid-template-columns:minmax(0,1fr)}.tmc{padding:22px}}
+.feed figure{aspect-ratio:auto;border-radius:0;background:none;overflow:visible}
+.feed figure .im{aspect-ratio:1;border-radius:16px;overflow:hidden}
+.feed figcaption{position:static;background:none;padding:8px 2px 6px;font-size:12.5px;color:var(--mute)}
+.rln{margin-top:26px}
+
+.cpx{display:grid;grid-template-columns:minmax(240px,.7fr) 1.3fr;gap:48px;align-items:center}
+.cpv .rl{width:min(280px,70vw)}
+.cpt .k{display:block;font-size:13px;font-weight:700;color:var(--orange)}
+.cpt h3{font-size:clamp(24px,2.8vw,34px);margin:8px 0 10px;line-height:1.2}
+.cpt>p{margin:0;font-size:16px;color:var(--mute)}
+.cap{margin:22px 0;padding:22px 24px;border-radius:22px;background:var(--tint-blue);font-size:16px;line-height:1.95!important;color:var(--head)}
+.cap small{display:block;font-size:12.5px;font-weight:600;color:var(--middle-blue);margin-bottom:6px}
+.cap span{display:block;margin-top:10px;line-height:1.95}
+.cap mark{background:var(--light-blue);color:var(--hiex-blue);font-weight:600;padding:2px 5px;border-radius:6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.cpr{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px}
+.cpr li{font-size:14px;color:var(--mute);border-top:2px solid var(--light-blue);padding-top:10px}
+.cpr b{display:block;font-size:15px;color:var(--head)}
+@media(max-width:900px){.cpx{grid-template-columns:minmax(0,1fr);gap:32px}}
+@media(max-width:600px){.cpr{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:1000px){.journey,.rules{grid-template-columns:repeat(2,minmax(0,1fr))}.journey::before{display:none}}
 @media(max-width:600px){.journey,.rules{grid-template-columns:minmax(0,1fr)}.thumbs,.thumbs img{height:160px}}
+
+.hi .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,80px);align-items:center}
+.hip{margin:0}
+.hip img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 35%;border-radius:32px;border:1px solid var(--line)}
+.hip figcaption{font-size:13px;color:var(--mute);margin-top:12px}
+.hit h2{margin-bottom:10px}
+.hit p:not(.eyebrow){margin:0 0 16px;font-size:17px;line-height:1.65;color:var(--ink);max-width:36em}
+.hit .hil{font-size:20px;font-weight:600;color:var(--light-orange);margin-bottom:24px}
+.hit .hib{color:var(--mute);margin:24px 0 0;font-size:15px}
+@media(max-width:820px){.hi .wrap{grid-template-columns:minmax(0,1fr)}.hip img{aspect-ratio:1}}
+.fold>figure:nth-child(n+7){display:none}
+.morebtn{display:block;margin:26px auto 0;font:inherit;font-size:15px;font-weight:600;padding:11px 24px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--link);cursor:pointer;transition:background .2s}
+.morebtn:hover{background:rgba(21,123,229,.1)}
+.morebtn:focus-visible{outline:3px solid var(--bright-blue);outline-offset:2px}
+.morebtn[hidden]{display:none}
+.feed{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.feed figure.off{display:none}
+@media(max-width:600px){.feed{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+.band.hero{padding-bottom:clamp(64px,8vw,112px)}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b>Kelvin</b><a class="l" href="#highlights" data-t="n1">Highlights</a><a class="l" href="#cases" data-t="n2">Case studies</a><a class="l" href="#packages" data-t="n8">Packages</a><a class="l" href="#scale" data-t="n9">Scale</a><a class="l" href="#network" data-t="n3">Network</a><a class="l" href="#content" data-t="n4">Content</a><a class="l" href="#brand" data-t="n10">Brand</a><a class="l" href="#work" data-t="n5">Work</a><a class="l" href="#career" data-t="n6">Career</a><div class="lang" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="th" aria-pressed="false">TH</button></div><a class="pillbtn sm" href="#contact" data-t="n7">Contact</a></div><i class="prog" id="prog"></i></nav>
+<nav><div class="wrap"><b>Kelvin</b><a class="l" href="#highlights" data-t="n1">Highlights</a><a class="l" href="#cases" data-t="n2">Case studies</a><a class="l" href="#brand" data-t="n10">Brand</a><a class="l" href="#packages" data-t="n8">Packages</a><a class="l" href="#scale" data-t="n9">Scale</a><a class="l" href="#network" data-t="n3">Network</a><a class="l" href="#content" data-t="n4">Content</a><a class="l" href="#work" data-t="n5">Work</a><a class="l" href="#career" data-t="n6">Career</a><div class="lang" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="th" aria-pressed="false">TH</button></div><a class="pillbtn sm" href="#contact" data-t="n7">Contact</a></div><i class="prog" id="prog"></i></nav>
 
 <header class="band hero c"><div class="wrap">
   <p class="eyebrow">Tippathai (Kelvin) Thaitrong</p>
   <h1 data-t="h1">Demand in.<br><span class="grad">Revenue out.</span></h1>
-  <p class="sub"><span data-t="hs">Commercial strategy across Marketing, Revenue, Distribution and Sales, from one hotel to a multi-country portfolio. Built for</span> <span class="rot" id="rot">revenue</span><span data-t="hp">.</span></p>
+  <p class="sub"><span data-t="hs">I connect Marketing, Revenue, Distribution and Sales, from one hotel to a multi-country portfolio. All of it built for</span> <span class="rot" id="rot">revenue</span><span data-t="hp">.</span></p>
   <div class="cta"><a class="pillbtn" href="#highlights" data-t="c1">See the results</a><a class="more-link" href="#contact" data-t="c2">Get in touch</a></div>
-  <figure class="hero-img" style="margin-bottom:0"><img src="img/portrait.jpg" alt="Portrait of Tippathai (Kelvin) Thaitrong"><div class="chip a"><b>34.5x</b><span data-t="ch1">ROAS at launch</span></div><div class="chip b"><b>+100.1%</b><span data-t="ch2">OTA revenue</span></div></figure>
 </div></header>
+
+<section class="band dk hi" id="hello"><div class="wrap">
+  <figure class="hip rv"><img src="img/hello-kelvin-v2.jpg" alt="Portrait of Kelvin Thaitrong"></figure>
+  <div class="hit">
+    <p class="eyebrow" data-t="hie">Nice to meet you</p>
+    <h2 data-t="hih">Hi, I'm <span class="grad">Kelvin</span>.</h2>
+    <p class="hil" data-t="hil">Grew up making content. Learnt hotels at the front desk. Now I work on the numbers.</p>
+    <p data-t="hi0">My family ran creative production work, so I grew up helping with it, from primary school until I graduated: recording and editing radio spots, cutting video and working on photos. I was making content long before I knew the words content marketing.</p>
+    <p data-t="hi1">My first hotel job was in 2019, checking guests in at a hotel in Mae Sariang, in the north of Thailand. Reservations came next, then Assistant General Manager.</p>
+    <p data-t="hi2">After that came Australia, with hotel internships in Hobart and Brisbane, then a store to manage. Back in Asia, I looked after sales for hotels and lodges in Thailand and Cambodia, and helped take a new hotel in Nan from no bookings to its opening.</p>
+    <p data-t="hi3">Today I look after digital marketing at Holiday Inn Express &amp; Suites Bangkok Sukhumvit Asoke. We officially opened to guests on 23 December 2026, so you are catching me at a busy and very good time.</p>
+    <p data-t="hi4">Have a look around. The numbers are next.</p>
+    <p class="hib" data-t="hib">Based in Bangkok. Happy to talk.</p>
+  </div>
+</div></section>
 
 <section class="band" id="highlights"><div class="wrap">
   <div class="hl-head"><h2 data-t="hl">Get the highlights.</h2><div class="reel-ctl"><button class="rbtn" type="button" id="prev" aria-label="Previous highlight">‹</button><button class="rbtn" type="button" id="next" aria-label="Next highlight">›</button></div></div>
-  <div class="reel" id="reel"></div>
+  <div class="reel" id="reel"><!--pr--><article class="tile" style="background:linear-gradient(160deg,#157BE5,#002D72)"><span class="t">Anurak Community Lodge</span><div><b class="cnt">+100.1%</b><p>OTA revenue. Doubled in a year.</p><small>On +70.9% room nights</small></div></article><article class="tile" style="background:linear-gradient(160deg,#E35205,#851726)"><span class="t">Visama Explorer Nan</span><div><b class="cnt">34.5x</b><p>ROAS. Every room sold in 24 hours.</p><small>Launch campaign, pre-opening</small></div></article><article class="tile" style="background:linear-gradient(160deg,#1658B8,#001433)"><span class="t">Anurak Community Lodge</span><div><b class="cnt">+35.6%</b><p>Direct booking ADR. Rate-led, not discount-led.</p><small>Direct room nights +17.9%</small></div></article><article class="tile" style="background:linear-gradient(160deg,#002D72,#157BE5)"><span class="t">Cardamom, Cambodia</span><div><b class="cnt">+38%</b><p>DMC and B2B revenue. Trade-led growth.</p><small>DMC share 54.8% to 64.5%</small></div></article><article class="tile" style="background:linear-gradient(160deg,#0b3f8f,#001433)"><span class="t">Partners in 7 countries</span><div><b class="cnt">70+</b><p>Trade contracts signed. Partners worldwide.</p><small>Plus 20+ deals before opening</small></div></article><article class="tile" style="background:linear-gradient(160deg,#157BE5,#E35205)"><span class="t">Holiday Inn Express</span><div><b class="cnt">195</b><p>Rooms opened with IHG in Bangkok, 23 December 2026.</p><small>Results coming in 2027</small></div></article><!--/pr--></div>
   <div class="panel lt chart rv" style="background:var(--tint-blue)">
     <div class="chart-h"><div><h3 data-t="nh">The numbers. In full.</h3><p data-t="np">Year-on-year uplift, VHG Hospitality Asia portfolio, 2024 to 2026</p></div><div class="tabs" id="tabs"><button type="button" aria-pressed="true" data-f="all" data-t="ta">All</button><button type="button" aria-pressed="false" data-f="Anurak">Anurak</button><button type="button" aria-pressed="false" data-f="Cardamom">Cardamom</button></div></div>
-    <div id="bars"></div>
+    <div id="bars"><!--pr--><div class="row top"><div class="lab">OTA revenue<small>Anurak Community Lodge</small></div><div class="bar"><i style="width:100.0%;animation-delay:0ms"></i></div><div class="val">+100.1%</div></div><div class="row"><div class="lab">OTA room nights<small>Anurak Community Lodge</small></div><div class="bar"><i style="width:70.8%;animation-delay:60ms"></i></div><div class="val">+70.9%</div></div><div class="row"><div class="lab">DMC and B2B revenue<small>Cardamom, Cambodia</small></div><div class="bar"><i style="width:38.0%;animation-delay:120ms"></i></div><div class="val">+38%</div></div><div class="row"><div class="lab">Direct booking ADR<small>Anurak Community Lodge</small></div><div class="bar"><i style="width:35.6%;animation-delay:180ms"></i></div><div class="val">+35.6%</div></div><div class="row"><div class="lab">Booking-engine room nights<small>Anurak Community Lodge</small></div><div class="bar"><i style="width:29.0%;animation-delay:240ms"></i></div><div class="val">+29%</div></div><div class="row"><div class="lab">Total revenue<small>Cardamom, Cambodia</small></div><div class="bar"><i style="width:17.4%;animation-delay:300ms"></i></div><div class="val">+17.4%</div></div><div class="row"><div class="lab">Blended ADR since 2024<small>Cardamom, Cambodia</small></div><div class="bar"><i style="width:16.3%;animation-delay:360ms"></i></div><div class="val">+16.3%</div></div><div class="row"><div class="lab">Total revenue<small>Anurak Community Lodge</small></div><div class="bar"><i style="width:13.2%;animation-delay:420ms"></i></div><div class="val">+13.2%</div></div><div class="row"><div class="lab">OTA ADR<small>Anurak Community Lodge</small></div><div class="bar"><i style="width:12.4%;animation-delay:480ms"></i></div><div class="val">+12.4%</div></div><!--/pr--></div>
   </div>
 </div></section>
 
@@ -500,105 +646,49 @@ html[lang=th] .sub{line-height:1.6}
 <section class="band dk c"><div class="wrap">
   <p class="eyebrow" data-t="fe">How I work</p>
   <h2 data-t="fh">Four teams.<br><span class="grad">One revenue goal.</span></h2>
-  <p class="sub" data-t="fs">Marketing creates demand. Distribution captures it. Revenue optimises it. Sales expands it.</p>
-  <div class="flow rv" id="flow"></div>
+  <p class="sub" data-t="fs">Marketing creates demand. Distribution captures it. Revenue optimises it. Sales expands it. My job is to keep all four talking to each other.</p>
+  <div class="flow rv" id="flow"><!--pr--><div class="on"><span class="n">01</span><h3>Marketing</h3><em>Creates demand.</em><p>Digital acquisition, SEO, paid social, website conversion and CRM, with agency partners.</p></div><div class=""><span class="n">02</span><h3>Distribution</h3><em>Captures it.</em><p>OTA and meta search strategy, channel mix and merchandising by guest profile.</p></div><div class=""><span class="n">03</span><h3>Revenue</h3><em>Optimises it.</em><p>Pricing from pace, lead time and demand. Volume-led to rate-led.</p></div><div class=""><span class="n">04</span><h3>Sales</h3><em>Expands it.</em><p>DMC, wholesale and travel-agent partnerships, groups and new source markets.</p></div><!--/pr--></div>
+  <div class="team rv">
+    <div class="tmh"><h3 data-t="tmh">The team behind it today.</h3><p data-t="tmp">At Holiday Inn Express &amp; Suites Bangkok Sukhumvit Asoke, I lead four agency specialists and work side by side with sales and revenue in the hotel's commercial team.</p></div>
+    <div class="tmg" id="tmg"><!--pr--><div class="tmc "><b>I lead</b><strong>4 agency specialists</strong><ul><li><span class="ppl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"></path></svg></span><span>Digital marketing agency<small>1 person</small></span></li><li><span class="ppl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"></path></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"></path></svg><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"></path></svg></span><span>Social media agency<small>3 people</small></span></li></ul></div><div class="tmc w"><b>I work with</b><strong>The hotel's commercial team</strong><ul><li><span class="ppl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"></path></svg></span><span>Assistant Director of Sales<small>1 person</small></span></li><li><span class="ppl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"></path></svg></span><span>Sales Executive<small>1 person</small></span></li><li><span class="ppl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"></path></svg></span><span>Revenue Specialist<small>1 person</small></span></li></ul></div><!--/pr--></div>
+  </div>
 </div></section>
 
 <section class="band lt" id="cases"><div class="wrap">
-  <div class="c"><p class="eyebrow" data-t="ce">Case studies</p><h2 data-t="chh">Real hotels.<br>Real numbers.</h2></div>
-  <div id="caselist"></div>
+  <div class="c"><p class="eyebrow" data-t="ce">Case studies</p><h2 data-t="chh">Real hotels.<br>Real numbers.</h2><p class="sub" data-t="cs0">Each one started with a problem you may recognise. Here is what I did, and what changed.</p></div>
+  <div id="caselist"><!--pr--><article class="case"><div class="panel rv st"><span class="tag">Anurak Community Lodge, Khao Sok</span><h3>Rate-led.<br>Not discount-led.</h3><dl><dt>The challenge</dt><dd>Direct bookings were small and price-driven, leaving revenue with costlier channels.</dd><dt>What I did</dt><dd>Rebuilt website content, package architecture and booking-engine conversion paths around higher-value stays, supported by automated Mailchimp campaigns.</dd></dl></div><div class="panel rv"><div class="big grad">+35.6%</div><span>Direct booking ADR</span><div class="db"><span>Direct revenue share</span><div><div class="trk" data-w="1.8571428571428612" data-b="18.42857142857143"><b style="left: 16.5714%; width: 1.85714%;"></b><s style="left:16.57142857142857%"></s><u style="left: 18.4286%;"></u></div><em>11.6% to <strong>12.9%</strong></em></div></div><p class="more">Direct room nights +17.9% while overall volume softened. Blended ADR +9.6% over two years.</p></div></article><article class="case"><div class="panel rv"><div class="big grad">+100.1%</div><span>OTA revenue, year on year</span><div class="db"><span>OTA share of revenue</span><div><div class="trk" data-w="10.714285714285712" data-b="24.857142857142854"><b style="left: 14.1429%; width: 10.7143%;"></b><s style="left:14.142857142857142%"></s><u style="left: 24.8571%;"></u></div><em>9.9% to <strong>17.4%</strong></em></div></div><p class="more">Room nights +70.9%. OTA ADR then rose a further 12.4% as the channel moved from discounts to rate.</p></div><div class="panel rv st"><span class="tag">Anurak Community Lodge, Khao Sok</span><h3>OTA revenue.<br>Doubled.</h3><dl><dt>The challenge</dt><dd>Every OTA ran the same rate, content and promotions.</dd><dt>What I did</dt><dd>A playbook per channel: Booking.com for long lead time European guests, Agoda for last-minute demand, Expedia aligned to US travel calendars, and Trip.com as a B2B partnership for Thai travellers.</dd></dl></div></article><article class="case"><div class="panel rv st"><span class="tag">Visama Explorer Nan, pre-opening</span><h3>From zero.<br>To sold out.</h3><dl><dt>The challenge</dt><dd>A new eco-luxury hotel with no trade network, no reviews and no booking history.</dd><dt>What I did</dt><dd>Signed 20+ DMC and travel-agent agreements before the December 2025 opening and designed the launch campaign on Facebook, later extended to Instagram, TikTok and LinkedIn.</dd></dl></div><div class="panel rv"><div class="big grad">34.5x</div><span>ROAS, with every room sold within 24 hours</span><p class="more">Trade readiness was in place before the first guest arrived.</p></div></article><article class="case"><div class="panel rv"><div class="big grad">+38%</div><span>DMC and B2B wholesale revenue</span><div class="db"><span>DMC share of revenue</span><div><div class="trk" data-w="13.857142857142861" data-b="92.14285714285714"><b style="left: 78.2857%; width: 13.8571%;"></b><s style="left:78.28571428571428%"></s><u style="left: 92.1429%;"></u></div><em>54.8% to <strong>64.5%</strong></em></div></div><p class="more">Total revenue +17.4%, DMC room nights +28.3%, blended ADR +16.3% since 2024.</p></div><div class="panel rv st"><span class="tag">Cardamom, Cambodia</span><h3>Trade-led.<br>Year-round.</h3><dl><dt>The challenge</dt><dd>Demand was uneven and exposed to softening European travel.</dd><dt>What I did</dt><dd>Shifted focus to DMC-led business, redirected sales towards strengthening markets (USA, Canada, Australia, New Zealand) and opened the Vietnam market.</dd></dl></div></article><article class="case"><div class="panel rv st"><span class="tag">Holiday Inn Express &amp; Suites Bangkok Sukhumvit Asoke</span><h3>A new hotel.<br>A new chapter.</h3><dl><dt>The challenge</dt><dd>Selling a 195-room hotel before it was finished, then opening it on 23 December 2026, inside an international brand system.</dd><dt>What I did</dt><dd>Leading pre-opening and opening digital marketing and commercial activation with Revenue Management, IHG shared services and external agencies.</dd></dl></div><div class="panel soon rv"><span class="tag">In progress. Results in 2027.</span><ul><li>Paid social and Google campaigns focused on direct revenue</li><li>SEO across IHG.com and the hotel website</li><li>OTA and meta search merchandising: IHG Boost, Koddi, Expedia TravelAds and Accelerator</li><li>Hotel photoshoot direction, Phase 1 complete</li></ul><img src="img/kelvin-shoot.jpg" alt="Kelvin directing the room photoshoot" loading="lazy" style="object-position:50% 62%"><p class="more" style="margin:10px 0 0">Directing Phase 1 of the hotel photoshoot.</p></div></article><!--/pr--></div>
 </div></section>
 
-<section class="band c" id="packages"><div class="wrap">
-  <p class="eyebrow" data-t="pke">Packages and rates</p>
-  <h2 data-t="pkh">Priced by data.<br><span class="grad">Packaged with purpose.</span></h2>
-  <p class="sub" data-t="pks">I reset package rates at Anurak Community Lodge and Cardamom Tented Camp using historical booking data, then built new packages and low-season offers to reach guests the hotels were missing.</p>
-  <div class="levers" id="levers"></div>
-  <div class="pk">
-    <div class="panel lt rv" style="background:var(--tint-blue)">
-      <div class="pk-h"><div><span class="tag">Anurak Community Lodge, Khao Sok</span><h3 data-t="pka">Rates reset. Three journeys built.</h3></div><a class="more-link" href="https://anuraklodge.com/packages-specials/" data-t="pkv">See it live</a></div>
-      <p class="pk-n" data-t="pkan">Price per person, THB</p>
-      <div class="lg"><span><i style="background:linear-gradient(90deg,#157BE5,#E35205)"></i><b data-t="lg1">Built end to end: concept, itinerary and rate</b></span><span><i style="background:linear-gradient(90deg,#002D72,#157BE5)"></i><b data-t="lg2">Rate reset from historical data</b></span></div>
-      <div id="anu"></div>
-      <p class="pk-x" data-t="pkx">The three new journeys open Cheow Lan Lake and Ratchaprapha to budget travellers, Thai locals and expats, from THB 7,000 to 7,700 per person, against THB 11,440 and up for the core packages.</p>
-      <p class="pk-n" style="margin-top:20px" data-t="pko">Low-season offers I created</p>
-      <div class="offers" id="anuoff"></div>
-    </div>
-    <div class="panel lt rv" style="background:var(--tint-blue)">
-      <div class="pk-h"><div><span class="tag">Cardamom Tented Camp, Cambodia</span><h3 data-t="pkc">One camp. A rate for every guest.</h3></div><a class="more-link" href="https://cardamomtentedcamp.com/getaway/" data-t="pkv2">See it live</a></div>
-      <p class="pk-n" data-t="pkcn">Rates reset from historical data across stay length, tent type, solo travellers and Cambodia residents. Price per person, USD.</p>
-      <div class="mx scroll" id="mx"></div>
-      <div class="offers" id="caroff"></div>
-    </div>
-  </div>
-  <p class="fine" data-t="pkf">Published prices on the hotel websites, November 2026.</p>
-</div></section>
-
-<section class="band lt c" id="scale"><div class="wrap">
-  <p class="eyebrow" data-t="sce">Portfolio thinking</p>
-  <h2 data-t="sch">Proven at property level.<br><span class="grad">Built for portfolio scale.</span></h2>
-  <p class="sub" data-t="scs">Most of my work already spans more than one hotel. These are the playbooks I would take to a cluster, a country or a region.</p>
-  <div class="scope" id="scope"></div>
-  <div class="plays" id="plays"></div>
-</div></section>
-
-<section class="band dk c" id="network"><div class="wrap">
-  <p class="eyebrow" data-t="ne">B2B network</p>
-  <h2 data-t="nhh">Friends in<br><span class="grad">every market.</span></h2>
-  <p class="sub" data-t="ns">Travel agents and DMCs bring the long lead time, high-value business OTAs alone cannot. I build those partnerships, and keep them busy.</p>
-  <div class="net">
-    <div class="panel rv">
-      <div class="stat3">
-        <div><b>70+</b><span data-t="s1">trade contracts in 7 countries</span></div>
-        <div><b>20+</b><span data-t="s2">deals before opening</span></div>
-        <div><b>THB 1.7M</b><span data-t="s3">group bookings</span></div>
-      </div>
-      <h3 style="margin-top:28px" data-t="ph">Partners onboarded or reactivated</h3>
-      <div id="partners" class="pp"></div>
-    </div>
-    <div class="map rv"><div class="fig" id="netfig"><svg id="netsvg" role="img" aria-label="Network map linking the properties in Thailand and Cambodia to trade partners in Europe, North America, Australia and New Zealand, Vietnam and Singapore"></svg></div></div>
-  </div>
-  <div class="markets" id="markets"></div>
-  <div class="otg"><h3 data-t="gh">On the ground.</h3><p data-t="gs">Partnerships are built face to face: with OTA market managers, at trade shows and across industry events.</p></div>
-  <div class="bento" id="bento"></div>
-  <div class="two">
-    <div class="panel"><h3 data-t="ah">Agencies, aligned.</h3><p data-t="ap">I brief and manage digital marketing, social media and PR agencies, including Syndacast, Move Ahead Media and Delivering Asia: setting the commercial goal, signing off creative and holding campaigns to booking and ROAS targets, not reach alone. At IHG I also work with IHGANA Marketing Shared Services.</p></div>
-    <div class="panel"><h3 data-t="th3">Trade sales, simplified.</h3><p data-t="tp">Contract rates for every property, a Group and Series Booking Tracker, an Agent Inspection and FAM Trip SOP, and sales kits for standard and VIP accounts. Partners get fast, accurate answers.</p></div>
-  </div>
-</div></section>
-
-<section class="band c" id="content"><div class="wrap">
-  <p class="eyebrow" data-t="ke">Content and creators</p>
-  <h2 data-t="kh">Posts with<br><span class="grad">a purpose.</span></h2>
-  <p class="sub" data-t="ks">Every post has a job. Move a booking window. Grow a direct channel. Tie the stay to loyalty.</p>
-  <div class="cgrid">
-    <figure class="phone rv"><img src="img/post-launch.jpg" alt="Bilingual launch post announcing bookings from 15 January 2027 with the IHG Global Cyber Sale" loading="lazy"><figcaption data-t="kc">Launch post, Holiday Inn Express &amp; Suites Bangkok Sukhumvit Asoke, November 2026</figcaption></figure>
-    <div class="rv">
-      <h3 data-t="wh">Six reasons it works.</h3>
-      <ol class="why" id="why"></ol>
-    </div>
-  </div>
-  <div class="kol rv">
-    <div>
-      <h3 data-t="oh">Creators who convert.</h3>
-      <p data-t="op">I select and brief KOLs and travel creators whose audience matches the guest a property needs, then build their content around a bookable offer. Reach turns into stays, not just views.</p>
-    </div>
-    <div class="steps" id="kolsteps"></div>
-  </div>
+<section class="band c" id="voices"><div class="wrap">
+  <p class="eyebrow" data-t="ve">In their words</p>
+  <h2 data-t="vh">Don't just take<br><span class="grad">my word for it.</span></h2>
+  <div id="quotes"><!--pr--><figure class="qt rv"><span class="qm" aria-hidden="true">“</span><blockquote>It’s rare to see someone step into a new role and <mark>perform at such a high level from day one.</mark> In a short time, Tippathai has exceeded expectations as our VHG Asia Hospitality Sales Manager. He brought a fresh, <mark>data-driven energy</mark> to our sales strategy while maintaining the warm, guest-first approach that defines all our properties.</blockquote><figcaption><span class="av">UB</span><div><b>Ulf Buchert</b><span>Managed Tippathai directly at VHG Hospitality Asia</span><small>LinkedIn recommendation, June 2026</small></div><div class="qtags"><em>Hospitality pre-opening experience</em><em>Co-Founder, Rolling Hospitality</em></div></figcaption><a class="more-link" href="https://www.linkedin.com/in/tippathai-kelvin/details/recommendations/">Read it on LinkedIn</a></figure><!--/pr--></div>
 </div></section>
 
 <section class="band dk c" id="brand"><div class="wrap">
-  <p class="eyebrow" data-t="bre">Brand consistency</p>
-  <h2 data-t="brh">On brand.<br><span class="grad">At every touchpoint.</span></h2>
-  <p class="sub" data-t="brs">In a pre-opening, every touchpoint starts from zero. I turn global Holiday Inn Express standards into local pieces that guests, partners and the team actually see.</p>
-  <div class="rules" id="rules"></div>
+  <p class="eyebrow" data-t="bre">Brand to market</p>
+  <h2 data-t="brh">One brand promise.<br><span class="grad">Made for Bangkok.</span></h2>
+  <p class="sub" data-t="brs">You probably know the Holiday Inn Express name. My job is to give you a reason to choose it in Bangkok. Here is how one brand promise became an ad.</p>
+  <div class="pf">
+    <div class="pfs" id="pfsteps"><!--pr--><div class="pfst rv"><b>01</b><div><h3>The promise.</h3><p>Breakfast included with every stay. One of Holiday Inn Express's core brand promises, and the one I chose to lead with.</p></div></div><div class="pfst rv"><b>02</b><div><h3>The market.</h3><p>Bangkok city stays are compared rate by rate. Breakfast turns a price into value a guest can picture before they book.</p></div></div><div class="pfst rv"><b>03</b><div><h3>The film.</h3><p>20 seconds, vertical, paced after the Holiday Inn Express Gen5 brand film and closed on the hotel's own logo.</p></div></div><div class="pfst rv"><b>04</b><div><h3>Localised, not translated.</h3><p>The Thai version is written for Thai guests, not word for word: <q>พักกี่คืน ก็อิ่มทุกเช้า</q>. Same promise, a line Thais would actually say.</p></div></div><div class="pfst rv"><b>05</b><div><h3>One action.</h3><p>The promise stays on screen in every shot. The last frame asks for one thing: book direct on ihg.com.</p></div></div><!--/pr--></div>
+    <div class="pfv rv">
+      <div class="pfphone">
+        <video id="bfv" muted loop playsinline preload="metadata" poster="img/breakfast-poster-en.jpg" src="vid/breakfast-20s-en.mp4" aria-label="Breakfast included with every stay, 20 second ad"></video>
+        <button type="button" class="pfsnd" id="bfsnd" aria-pressed="false" aria-label="Turn sound on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path id="bfw" d="M17 9l4 6M21 9l-4 6"/></svg></button>
+      </div>
+      <div class="pft" role="group" aria-label="Ad language"><button type="button" data-v="en" aria-pressed="true">English</button><button type="button" data-v="th" aria-pressed="false">ภาษาไทย</button></div>
+      <p class="pfc" data-t="pfc">20s vertical ad for Reels, TikTok and Stories. Edited in Premiere Pro.</p>
+    </div>
+  </div>
+  <h3 class="pfr" data-t="pfr">The same discipline, at every touchpoint.</h3>
+  <div class="rules" id="rules"><!--pr--><div class="rule rv"><b>01</b><h3>Start from the standard.</h3><p>Logo lockups, colours and type follow IHG brand guidelines and the collateral guide, before anything goes to print.</p></div><div class="rule rv"><b>02</b><h3>Localise, don't reinvent.</h3><p>Bangkok context the brand book cannot give: BTS and MRT access, Thai and English copy, Asoke after dark.</p></div><div class="rule rv"><b>03</b><h3>One look, every channel.</h3><p>Every key angle shot twice, wide for web and OTAs, vertical for social, so guests meet the same hotel everywhere.</p></div><div class="rule rv"><b>04</b><h3>Fresh, within the rules.</h3><p>Brand guidelines set the boundaries, not the ceiling. Playful where the brand allows, strict where it matters.</p></div><!--/pr--></div>
   <div class="bx">
     <div class="bxp rv">
       <div class="bxi" id="tukfig" tabindex="0" role="button" aria-label="Open shuttle tuk-tuk design"><img src="img/tuktuk-wrap-v10e.jpg" alt="BKKBA shuttle tuk-tuk wrap design, front, rear and side views" loading="lazy"></div>
       <div class="bxb">
         <span class="k" data-t="tke">Brand in motion</span>
         <h3 data-t="tkh">A shuttle that carries the brand.</h3>
-        <p data-t="tkp">The hotel's shuttle tuk-tuk, wrapped in HIEX Blue with flowing waves in Light Blue, Light Orange and Orange. Logo on the roof, "Simple, Smart Travel" on the side, and "Follow me to" with the booking link at the rear. Every colour and logo placement conforms to the Holiday Inn Express guidelines.</p>
+        <p data-t="tkp">The wrap design for the hotel's own shuttle tuk-tuk: HIEX Blue with flowing waves in Light Blue, Light Orange and Orange. Logo on the roof, "Simple, Smart Travel" on the side, and "Follow me to" with the booking link at the rear. Every colour and logo placement conforms to the Holiday Inn Express guidelines.</p>
         <div class="bxc"><span data-t="tkc1">HIEX Blue 288 C</span><span data-t="tkc2">Brand palette only</span><span data-t="tkc3">Built with ASM Siam</span></div>
       </div>
     </div>
@@ -619,11 +709,111 @@ html[lang=th] .sub{line-height:1.6}
   </div>
 </div></section>
 
+<section class="band c" id="packages"><div class="wrap">
+  <p class="eyebrow" data-t="pke">Packages and rates</p>
+  <h2 data-t="pkh">Priced by data.<br><span class="grad">Packaged with purpose.</span></h2>
+  <p class="sub" data-t="pks">What is a room worth? I ask the booking data first. That is how I reset rates at Anurak Community Lodge and Cardamom Tented Camp, then built new packages for guests the hotels were missing.</p>
+  <div class="levers" id="levers"><!--pr--><span>Rates from historical data <b>✓</b></span><span>Stay-length ladder <b>2N / 3N</b></span><span>Room-type upsell <b>River View</b></span><span>Single traveller rate <b>+$80</b></span><span>Local-market rate <b>Cambodia</b></span><span>New segments <b>budget, locals, expats</b></span><span>Low-season levers <b>first 100 room nights</b></span><!--/pr--></div>
+  <div class="pk">
+    <div class="panel lt rv" style="background:var(--tint-blue)">
+      <div class="pk-h"><div><span class="tag">Anurak Community Lodge, Khao Sok</span><h3 data-t="pka">Rates reset. Three journeys built.</h3></div><a class="more-link" href="https://anuraklodge.com/packages-specials/" data-t="pkv">See it live</a></div>
+      <p class="pk-n" data-t="pkan">Price per person, THB</p>
+      <div class="lg"><span><i style="background:linear-gradient(90deg,#157BE5,#E35205)"></i><b data-t="lg1">Built end to end: concept, itinerary and rate</b></span><span><i style="background:linear-gradient(90deg,#002D72,#157BE5)"></i><b data-t="lg2">Rate reset from historical data</b></span></div>
+      <div id="anu"><!--pr--><div class="prow"><div class="nm">Jungle &amp; Lake<small>4D3N</small></div><div class="br"><i style="width:100.0%;--g:linear-gradient(90deg,#002D72,#157BE5);animation-delay:0ms"></i></div><div class="pr">18,290</div></div><div class="prow"><div class="nm">Culinary Foraging<small>4D3N</small></div><div class="br"><i style="width:89.3%;--g:linear-gradient(90deg,#002D72,#157BE5);animation-delay:70ms"></i></div><div class="pr">16,340</div></div><div class="prow"><div class="nm">Discovery<small>3D2N</small></div><div class="br"><i style="width:70.2%;--g:linear-gradient(90deg,#002D72,#157BE5);animation-delay:140ms"></i></div><div class="pr">12,840</div></div><div class="prow"><div class="nm">Getaway<small>3D2N</small></div><div class="br"><i style="width:62.5%;--g:linear-gradient(90deg,#002D72,#157BE5);animation-delay:210ms"></i></div><div class="pr">11,440</div></div><div class="prow new"><div class="nm">Sunrise to Starlight Cheow Lan<em class="hot">New</em><small>3D2N</small></div><div class="br"><i style="width:42.1%;--g:linear-gradient(90deg,#157BE5,#E35205);animation-delay:280ms"></i></div><div class="pr">7,700</div></div><div class="prow new"><div class="nm">Non-Stop Adventure<em class="hot">New</em><small>3D2N</small></div><div class="br"><i style="width:39.4%;--g:linear-gradient(90deg,#157BE5,#E35205);animation-delay:350ms"></i></div><div class="pr">7,200</div></div><div class="prow new"><div class="nm">Adventure at Ratchaprapha<em class="hot">New</em><small>3D2N</small></div><div class="br"><i style="width:38.3%;--g:linear-gradient(90deg,#157BE5,#E35205);animation-delay:420ms"></i></div><div class="pr">7,000</div></div><!--/pr--></div>
+      <p class="pk-x" data-t="pkx">The three new journeys open Cheow Lan Lake and Ratchaprapha to budget travellers, Thai locals and expats, from THB 7,000 to 7,700 per person, against THB 11,440 and up for the core packages.</p>
+      <p class="pk-n" style="margin-top:20px" data-t="pko">Low-season offers I created</p>
+      <div class="offers" id="anuoff"><!--pr--><div><b>THB 1,690</b><strong>Nature Escape</strong><span>Per room per night, with breakfast, bamboo rafting and tree planting</span></div><div><b>THB 2,290</b><strong>Wake Up in the Rainforest</strong><span>Per room per night, with breakfast</span><br><em class="hot">First 100 room nights only</em></div><div class="note2"><strong>Then demand changed</strong><span>Indian market demand arrived in October, so I scaled both offers back and now open them only when occupancy dips.</span></div><!--/pr--></div>
+    </div>
+    <div class="panel lt rv" style="background:var(--tint-blue)">
+      <div class="pk-h"><div><span class="tag">Cardamom Tented Camp, Cambodia</span><h3 data-t="pkc">One camp. A rate for every guest.</h3></div><a class="more-link" href="https://cardamomtentedcamp.com/getaway/" data-t="pkv2">See it live</a></div>
+      <p class="pk-n" data-t="pkcn">Rates reset from historical data across stay length, tent type, solo travellers and Cambodia residents. Price per person, USD.</p>
+      <div class="mx scroll" id="mx"><!--pr--><table><thead><tr><th>Stay</th><th>Getaway</th><th>Cambodia residents</th></tr></thead><tbody><tr><td>3D2N<br><span style="font-weight:400;color:var(--mute);font-size:12px">Standard</span></td><td><b>$445</b></td><td><b>$250</b><s>-44%</s></td></tr><tr><td>3D2N<br><span style="font-weight:400;color:var(--mute);font-size:12px">River View</span></td><td><b>$556</b></td><td><b>$353</b><s>-37%</s></td></tr><tr><td>4D3N<br><span style="font-weight:400;color:var(--mute);font-size:12px">Standard</span></td><td><b>$668</b></td><td><b>$366</b><s>-45%</s></td></tr><tr><td>4D3N<br><span style="font-weight:400;color:var(--mute);font-size:12px">River View</span></td><td><b>$834</b></td><td><b>$521</b><s>-38%</s></td></tr></tbody></table><!--/pr--></div>
+      <div class="offers" id="caroff"><!--pr--><div><b>$393</b><strong>Trekker</strong><span>3D2N, guided treks and river kayaking</span></div><div><b>$523</b><strong>Explorer</strong><span>4D3N, an extra day deeper in the forest</span></div><div><b>+$80</b><strong>Single traveller</strong><span>Added per person on Getaway rates</span></div><!--/pr--></div>
+    </div>
+  </div>
+  <p class="fine" data-t="pkf">Published prices on the hotel websites, November 2026.</p>
+</div></section>
+
+<section class="band lt c" id="scale"><div class="wrap">
+  <p class="eyebrow" data-t="sce">Portfolio thinking</p>
+  <h2 data-t="sch">Proven at property level.<br><span class="grad">Built for portfolio scale.</span></h2>
+  <p class="sub" data-t="scs">You might be wondering if this works beyond one hotel. Most of it already has. These are the playbooks I would bring to your cluster, country or region.</p>
+  <div class="scope" id="scope"><!--pr--><div><b class="cnt">3</b><span>properties managed at once</span></div><div><b class="cnt">2</b><span>countries, Thailand and Cambodia</span></div><div><b class="cnt">5</b><span>people led across Sales, Reservations and Social</span></div><div><b class="cnt">4</b><span>commercial functions connected</span></div><!--/pr--></div>
+  <div class="plays" id="plays"><!--pr--><article class="play rv"><div class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"></path></svg></div><h3>Channel playbook</h3><p>One strategy per OTA, built from guest behaviour and booking-window data.</p><div class="pt"><div><small>Proven at</small><span>3 properties, 2 countries</span></div><i aria-hidden="true">→</i><div><small>Ready for</small><span>Country or cluster OTA strategy</span></div></div></article><article class="play rv"><div class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"></path><path d="M15 7h6v6"></path></svg></div><h3>Rate architecture</h3><p>Package and rate ladders reset from historical data, with local-market and low-season levers.</p><div class="pt"><div><small>Proven at</small><span>Anurak and Cardamom</span></div><i aria-hidden="true">→</i><div><small>Ready for</small><span>Pricing frameworks across hotels</span></div></div></article><article class="play rv"><div class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg></div><h3>Pre-opening readiness</h3><p>Trade contracts, channels and a launch campaign live before day one.</p><div class="pt"><div><small>Proven at</small><span>Visama Explorer Nan, Holiday Inn Express &amp; Suites Bangkok Sukhumvit Asoke</span></div><i aria-hidden="true">→</i><div><small>Ready for</small><span>A regional pipeline of openings</span></div></div></article><article class="play rv"><div class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"></path><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"></path></svg></div><h3>Trade partner engine</h3><p>Onboarding, contract rates and FAM trip SOPs for DMCs and travel agents.</p><div class="pt"><div><small>Proven at</small><span>70+ contracts, 11 named partners</span></div><i aria-hidden="true">→</i><div><small>Ready for</small><span>Regional B2B and wholesale programmes</span></div></div></article><article class="play rv"><div class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></div><h3>Shared commercial tools</h3><p>Rate masters, booking trackers and SOPs that teams actually adopt.</p><div class="pt"><div><small>Proven at</small><span>3 properties</span></div><i aria-hidden="true">→</i><div><small>Ready for</small><span>Standard tools for a hotel group</span></div></div></article><article class="play rv"><div class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l15-6v14L3 13z"></path><path d="M7 13v5h3"></path></svg></div><h3>Agency and creator management</h3><p>Briefs tied to bookings and ROAS, not reach alone.</p><div class="pt"><div><small>Proven at</small><span>Syndacast, Move Ahead Media, Delivering Asia</span></div><i aria-hidden="true">→</i><div><small>Ready for</small><span>Regional agency rosters</span></div></div></article><!--/pr--></div>
+</div></section>
+
+<section class="band dk c" id="network"><div class="wrap">
+  <p class="eyebrow" data-t="ne">B2B network</p>
+  <h2 data-t="nhh">Friends in<br><span class="grad">every market.</span></h2>
+  <p class="sub" data-t="ns">OTAs cannot bring you everything. The guests who plan early and stay longer often come through travel agents and DMCs, so I go out and meet them.</p>
+  <div class="net">
+    <div class="panel rv">
+      <div class="stat3">
+        <div><b>70+</b><span data-t="s1">trade contracts in 7 countries</span></div>
+        <div><b>20+</b><span data-t="s2">deals before opening</span></div>
+        <div><b>THB 1.7M</b><span data-t="s3">group bookings</span></div>
+      </div>
+      <h3 style="margin-top:28px" data-t="ph">Partners onboarded or reactivated</h3>
+      <div id="partners" class="pp"><!--pr--><span class="pill" style="transition-delay:0ms">Discova</span><span class="pill" style="transition-delay:90ms">Easia Travel</span><span class="pill" style="transition-delay:180ms">Go Beyond</span><span class="pill" style="transition-delay:270ms">ICS Travel Group</span><span class="pill" style="transition-delay:360ms">G Adventures</span><span class="pill" style="transition-delay:450ms">Destination Asia</span><span class="pill" style="transition-delay:540ms">Khiri Travel</span><span class="pill" style="transition-delay:630ms">DTH Travel</span><span class="pill" style="transition-delay:720ms">H.I.S.</span><span class="pill" style="transition-delay:810ms">Go Vacation</span><span class="pill" style="transition-delay:900ms">Emotion Asia</span><!--/pr--></div>
+    </div>
+    <div class="map rv"><div class="fig" id="netfig"><svg id="netsvg" role="img" aria-label="Network map linking the properties in Thailand and Cambodia to trade partners in Europe, North America, Australia and New Zealand, Vietnam and Singapore"></svg></div></div>
+  </div>
+  <div class="markets" id="markets"><!--pr--><div data-k="eu"><b>Europe</b><span>Long-standing DMC and tour operator base for eco-luxury stays</span></div><div data-k="na"><b>North America</b><span>USA and Canada, grown as Europe softened</span></div><div data-k="au"><b>Australia and New Zealand</b><span>Strengthening source markets, targeted through trade</span></div><div data-k="vn"><b>Vietnam</b><span>A new market opened for Cardamom, with higher DMC rates</span></div><div data-k="sg"><b>Singapore</b><span>Trade partners for regional and short-haul demand</span></div><!--/pr--></div>
+  <div class="otg"><h3 data-t="gh">On the ground.</h3><p data-t="gs">Partnerships are built face to face: with OTA market managers, at trade shows and across industry events.</p></div>
+  <div class="bento fold" id="bento"><!--pr--><figure class="c2 r2" data-i="0" tabindex="0"><img src="img/ev-booking.jpg" alt="Booking.com market manager" loading="lazy" style="object-position:50% 35%"><figcaption><b>Booking.com market manager</b><span>Planning channel strategy for a new property.</span></figcaption></figure><figure class="r2 tall" data-i="1" tabindex="0"><img src="img/ev-trip.jpg" alt="Trip.com Group" loading="lazy" style="object-position:50% 55%"><figcaption><b>Trip.com Group</b><span>Meeting the market manager to open a B2B partnership.</span></figcaption></figure><figure class="r2 tall" data-i="2" tabindex="0"><img src="img/ev-booth-v2.jpg" alt="Pitching at the booth" loading="lazy" style="object-position:60% 40%"><figcaption><b>Pitching at the booth</b><span>Turning conversations into contracts.</span></figcaption></figure><figure class="c2 r2" data-i="3" tabindex="0"><img src="img/ev-tradeshow.jpg" alt="Leading the trade show team" loading="lazy" style="object-position:50% 40%"><figcaption><b>Leading the trade show team</b><span>Selling Anurak and Visama Explorer Nan direct to travellers.</span></figcaption></figure><figure class="c2" data-i="4" tabindex="0"><img src="img/ev-ntcc-1.jpg" alt="NTCC Networking &amp; SME Fair 2025" loading="lazy" style="object-position:50% 30%"><figcaption><b>NTCC Networking &amp; SME Fair 2025</b><span>Building relationships across the industry.</span></figcaption></figure><figure class="c2" data-i="5" tabindex="0"><img src="img/ev-ntcc-2.jpg" alt="Hotelier to hotelier" loading="lazy" style="object-position:50% 30%"><figcaption><b>Hotelier to hotelier</b><span>Sharing ideas with peers at NTCC.</span></figcaption></figure><figure class="c2" data-i="6" tabindex="0"><img src="img/ev-dida.jpg" alt="DIDA Engage Thailand" loading="lazy" style="object-position:30% 40%"><figcaption><b>DIDA Engage Thailand</b><span>B2B distribution partners.</span></figcaption></figure><figure class="c2" data-i="7" tabindex="0"><img src="img/ev-party.jpg" alt="Celebrating with trade partners" loading="lazy" style="object-position:50% 35%"><figcaption><b>Celebrating with trade partners</b><span>Year-end gathering with the travel trade.</span></figcaption></figure><!--/pr--></div>
+  <button type="button" class="morebtn" data-more="bento"></button>
+  <div class="two">
+    <div class="panel"><h3 data-t="ah">Agencies, aligned.</h3><p data-t="ap">I brief and manage digital marketing, social media and PR agencies, including Syndacast, Move Ahead Media and Delivering Asia: setting the commercial goal, signing off creative and holding campaigns to booking and ROAS targets, not reach alone. At IHG I also work with IHGANA Marketing Shared Services.</p></div>
+    <div class="panel"><h3 data-t="th3">Trade sales, simplified.</h3><p data-t="tp">Contract rates for every property, a Group and Series Booking Tracker, an Agent Inspection and FAM Trip SOP, and sales kits for standard and VIP accounts. Partners get fast, accurate answers.</p></div>
+  </div>
+</div></section>
+
+<section class="band c" id="content"><div class="wrap">
+  <p class="eyebrow" data-t="ke">Content and creators</p>
+  <h2 data-t="kh">Posts with<br><span class="grad">a purpose.</span></h2>
+  <p class="sub" data-t="ks">Before I post anything, I ask one question: what is this for? If I cannot answer, it does not go out.</p>
+  <div class="soc">
+    <h3 class="och rv" data-t="och">The opening, planned to the day.</h3>
+    <p class="ocs rv" data-t="ocs">The hotel opened on 23 December 2026. I planned and built the content calendar that follows, from 24 December to 31 January: Facebook and Instagram, Reels and LinkedIn, in Thai and English. The first goal is branding and awareness: helping Bangkok know the hotel is here, and what it stands for.</p>
+    <div class="ocst rv"><div><b class="cnt">29</b><span data-t="ocs1">posting days, planned</span></div><div><b class="cnt">7</b><span data-t="ocs2">Reels, cut in Premiere Pro</span></div><div><b class="cnt">11</b><span data-t="ocs3">LinkedIn posts for B2B buyers</span></div><div><b>1:1</b><span data-t="ocs4">one artwork set for Facebook and Instagram</span></div></div>
+    <div class="cpx">
+      <div class="cpv"><div class="rls" id="rls"></div><p class="rln" data-t="rln">Shown without sound. The music is licensed for Meta platforms only.</p></div>
+      <div class="cpt rv">
+        <span class="k" data-t="cpk">Captions for SEO and GEO</span>
+        <h3 data-t="cph">Written for guests. Clear to search and AI.</h3>
+        <p data-t="cpp">People now find hotels through Google Search and AI assistants as well as the feed. So I write captions around facts a machine can read and a guest can use: names, distances, times and what is included.</p>
+        <blockquote class="cap"><small data-t="cpl">The caption behind this Reel</small>The doors are open. Come on in. <mark>Breakfast is included in every room</mark>, <mark>the gym never closes</mark>, and <mark>the MRT is 600 m away</mark>.<span lang="th">ประตูเปิดแล้ว เข้ามาดูข้างในกัน <mark>อาหารเช้ารวมทุกห้อง</mark> <mark>ฟิตเนสเปิด 24 ชม.</mark> และ<mark>ห่างจาก MRT สุขุมวิทแค่ 600 เมตร</mark></span></blockquote>
+        <ul class="cpr" id="cpr"><!--pr--><li><b>Name real places.</b>BTS Asok, MRT Sukhumvit, QSNCC, SWU Prasarnmit.</li><li><b>Facts over adjectives.</b>600 m to the MRT. Breakfast 6 to 10 am. Check-out at noon.</li><li><b>Answer the question.</b>How do I get to the stadium from Asoke? The caption gives the route.</li><li><b>Two languages, same facts.</b>Thai and English in one post, each written to read naturally.</li><!--/pr--></ul>
+      </div>
+    </div>
+    <div class="fdh rv"><h3 data-t="fdh">Every post has a job.</h3><div class="fdt" id="fdt" role="group" aria-label="Filter posts"></div></div>
+    <div class="feed fold" id="feed"><!--pr--><figure data-i="0" tabindex="0" class=""><div class="im"><img src="img/so/headliner.jpg" alt="Meet the real headliner." loading="lazy"></div><figcaption><i style="background:var(--orange)"></i>Follow demand</figcaption></figure><figure data-i="1" tabindex="0" class=""><div class="im"><img src="img/so/swu-4am.jpg" alt="Only one of you has to be up at 4 am." loading="lazy"></div><figcaption><i style="background:var(--orange)"></i>Follow demand</figcaption></figure><figure data-i="2" tabindex="0" class=""><div class="im"><img src="img/so/santa.jpg" alt="Long night, Santa?" loading="lazy"></div><figcaption><i style="background:var(--light-orange)"></i>Keep the promise</figcaption></figure><figure data-i="3" tabindex="0" class=""><div class="im"><img src="img/so/countdowns.jpg" alt="One hotel. Three countdowns." loading="lazy"></div><figcaption><i style="background:var(--bright-blue)"></i>Sell the location</figcaption></figure><figure data-i="4" tabindex="0" class=""><div class="im"><img src="img/so/marathon.jpg" alt="Sleep. Stretch. Run." loading="lazy"></div><figcaption><i style="background:var(--orange)"></i>Follow demand</figcaption></figure><figure data-i="5" tabindex="0" class=""><div class="im"><img src="img/so/plate.jpg" alt="What's on your plate?" loading="lazy"></div><figcaption><i style="background:var(--light-orange)"></i>Keep the promise</figcaption></figure><figure data-i="6" tabindex="0" class=""><div class="im"><img src="img/so/after-dark.jpg" alt="Asoke after dark." loading="lazy"></div><figcaption><i style="background:var(--bright-blue)"></i>Sell the location</figcaption></figure><figure data-i="7" tabindex="0" class=""><div class="im"><img src="img/so/2027.jpg" alt="Room 2027 is ready." loading="lazy"></div><figcaption><i style="background:var(--middle-blue)"></i>Own the moment</figcaption></figure><figure data-i="8" tabindex="0" class=""><div class="im"><img src="img/so/qsncc.jpg" alt="Your 9 am is one stop away." loading="lazy"></div><figcaption><i style="background:var(--orange)"></i>Follow demand</figcaption></figure><figure data-i="9" tabindex="0" class=""><div class="im"><img src="img/so/first-breakfast.jpg" alt="Never skip breakfast." loading="lazy"></div><figcaption><i style="background:var(--light-orange)"></i>Keep the promise</figcaption></figure><figure data-i="10" tabindex="0" class=""><div class="im"><img src="img/so/swu-next.jpg" alt="Rehearsal done. Where to next?" loading="lazy"></div><figcaption><i style="background:var(--orange)"></i>Follow demand</figcaption></figure><figure data-i="11" tabindex="0" class=""><div class="im"><img src="img/so/home.jpg" alt="Getting home." loading="lazy"></div><figcaption><i style="background:var(--middle-blue)"></i>Own the moment</figcaption></figure><!--/pr--></div>
+    <button type="button" class="morebtn" data-more="feed"></button>
+    <div class="dmd rv">
+      <div><span class="k" data-t="dmk">Content follows demand</span><h3 data-t="dmh">Find the reason to travel. Post before the guest books.</h3><p data-t="dmp">I map the city's events against the calendar, then plan posts ahead of each one. The concert and graduation posts are built for paid boosts.</p></div>
+      <ul class="dml" id="dml"><!--pr--><li><b>10 Jan</b><span>Bangkok Marathon<small>Runners who need an early night</small></span></li><li><b>16 Jan</b><span>SWU graduation rehearsal<small>Families, on the same street as the campus</small></span></li><li><b>16 to 17 Jan</b><span>Stadium concert, Rajamangala<small>Fans who need a bed after the show</small></span></li><li><b>20 to 24 Jan</b><span>Big week at QSNCC<small>Delegates, one MRT stop away</small></span></li><!--/pr--></ul>
+    </div>
+    <div class="lip rv">
+      <div class="lit"><span class="k" data-t="lik">LinkedIn</span><h3 data-t="lih">Same hotel. A different buyer.</h3><p data-t="lip">On LinkedIn the reader is a travel manager, an agent or a meeting planner. So the questions change: what is in the rate, how far is the convention centre, which code do I book.</p></div>
+      <div class="lig" id="lig"><!--pr--><figure data-i="0" tabindex="0"><img src="img/so/li-address.jpg" alt="Asoke has a new address." loading="lazy"></figure><figure data-i="1" tabindex="0"><img src="img/so/li-rate.jpg" alt="What is already in the rate?" loading="lazy"></figure><figure data-i="2" tabindex="0"><img src="img/so/li-qsncc.jpg" alt="Big week at QSNCC?" loading="lazy"></figure><figure data-i="3" tabindex="0"><img src="img/so/li-code.jpg" alt="One code to remember: BKKBA." loading="lazy"></figure><!--/pr--></div>
+    </div>
+  </div>
+  <div class="kol rv">
+    <div>
+      <h3 data-t="oh">Creators who convert.</h3>
+      <p data-t="op">I select and brief KOLs and travel creators whose audience matches the guest a property needs, then build their content around a bookable offer. Reach turns into stays, not just views.</p>
+    </div>
+    <div class="steps" id="kolsteps"><!--pr--><div><b>Match.</b>An audience that fits the guest.</div><div><b>Brief.</b>Story, angle and must-haves.</div><div><b>Offer.</b>A bookable deal in every post.</div><div><b>Measure.</b>Bookings, not just views.</div><!--/pr--></div>
+  </div>
+</div></section>
+
+
 <section class="band lt c" id="work"><div class="wrap">
   <p class="eyebrow" data-t="we">Selected work</p>
   <h2 data-t="whh">Made for day one.</h2>
-  <p class="sub" data-t="ws">Photoshoots, sales kits and launch materials for a hotel still being built. Each one with a commercial job.</p>
-  <div class="gallery" id="gallery"></div>
+  <p class="sub" data-t="ws">The hotel was still being built when we made these. Have a look around, every piece had a commercial job to do.</p>
+  <div class="gallery fold" id="gallery"><!--pr--><figure data-i="0" tabindex="0"><div class="im"><img src="img/shoot-monitor.jpg" alt="Hotel photoshoot direction" loading="lazy"></div><figcaption><b>Hotel photoshoot direction</b>Every room type shot twice: wide for the website and OTAs, vertical for social.</figcaption></figure><figure data-i="1" tabindex="0"><div class="im"><img src="img/shoot-direct.jpg" alt="On set with the photographer" loading="lazy"></div><figcaption><b>On set with the photographer</b>Styling each corner so a guest can picture themselves in the room.</figcaption></figure><figure data-i="2" tabindex="0"><div class="im"><img src="img/saleskit.jpg" alt="Hello Express Asoke sales kit" loading="lazy"></div><figcaption><b>Hello Express Asoke sales kit</b>Trade and corporate sales kit, designed to the Holiday Inn Express brand.</figcaption></figure><figure data-i="3" tabindex="0"><div class="im"><img src="img/vipbox.jpg" alt="VIP sales kit box" loading="lazy"></div><figcaption><b>VIP sales kit box</b>Gift set for key accounts and VIP partners.</figcaption></figure><figure data-i="4" tabindex="0"><div class="im"><img src="img/trial-stay-invite-v2.jpg" alt="Trial stay invitation" loading="lazy"></div><figcaption><b>Trial stay invitation</b>Pre-opening invitation for first guests and partners.</figcaption></figure><figure data-i="5" tabindex="0"><div class="im"><img src="img/salesbook.jpg" alt="Sales kit book, printed" loading="lazy"></div><figcaption><b>Sales kit book, printed</b>Covers produced for sales calls and agent visits.</figcaption></figure><figure data-i="6" tabindex="0"><div class="im"><img src="img/barrier.jpg" alt="Arrival and parking signage" loading="lazy"></div><figcaption><b>Arrival and parking signage</b>Car barrier, welcome and entrance sign concepts to brand standards.</figcaption></figure><figure data-i="7" tabindex="0"><div class="im"><img src="img/lanyard.jpg" alt="Employee lanyard" loading="lazy"></div><figcaption><b>Employee lanyard</b>Team identity piece for the pre-opening staff.</figcaption></figure><figure data-i="8" tabindex="0"><div class="im"><img src="img/shirt.jpg" alt="Team shirt design" loading="lazy"></div><figcaption><b>Team shirt design</b>Staff polo carrying the hotel's team mission.</figcaption></figure><figure data-i="9" tabindex="0"><div class="im"><img src="img/shoot-twin.jpg" alt="Twin room, live preview" loading="lazy"></div><figcaption><b>Twin room, live preview</b>Checking composition on the tethered monitor before each shot.</figcaption></figure><figure data-i="10" tabindex="0"><div class="im"><img src="img/shoot-door.jpg" alt="Detail shots" loading="lazy"></div><figcaption><b>Detail shots</b>Doors, safety signage and finishes captured for listings.</figcaption></figure><!--/pr--></div>
+  <button type="button" class="morebtn" data-more="gallery"></button>
 </div></section>
 
 <section class="band c" id="distribution"><div class="wrap">
@@ -644,41 +834,36 @@ html[lang=th] .sub{line-height:1.6}
       <p style="color:var(--mute);margin:20px 0 0" data-t="dp">Same hotels. Same rooms. The difference was treating each channel as its own guest, with its own rate, timing and content.</p>
     </div>
   </div>
-  <div class="otas" id="ota"></div>
+  <div class="otas" id="ota"><!--pr--><article class="oc rv"><figure><img src="img/logo-booking.png" alt="Booking.com logo" loading="lazy"></figure><div class="beh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg><span>Plans months ahead.</span></div><p>Predominantly European guests with long booking windows and high intent.</p><div class="win in"><span>When they book</span><div class="ax"><i class="zone" style="left:2%;width:56%;--o:left"></i></div><div class="ends"><span>Months ahead</span><span>Arrival</span></div></div><div class="play"><b>Play:</b> protect rate, push early bird offers, invest in content.</div></article><article class="oc rv"><figure><img src="img/logo-agoda.png" alt="Agoda logo" loading="lazy"></figure><div class="beh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg><span>Books last minute.</span></div><p>Short lead times, price-sensitive, converts fast when rooms are available.</p><div class="win in"><span>When they book</span><div class="ax"><i class="zone" style="left:80%;width:18%;--o:right"></i></div><div class="ends"><span>Months ahead</span><span>Arrival</span></div></div><div class="play"><b>Play:</b> keep late inventory, promote in the final 7 to 14 days.</div></article><article class="oc rv"><figure><img src="img/logo-expedia.png" alt="Expedia Group logo" loading="lazy"></figure><div class="beh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"></path></svg><span>Follows US calendars.</span></div><p>Inconsistent patterns, one clear signal: predominantly American guests.</p><div class="win in"><span>When they book</span><div class="ax"><i class="zone" style="left:18%;width:68%;--o:center"></i></div><div class="ends"><span>Months ahead</span><span>Arrival</span></div></div><div class="play"><b>Play:</b> align messaging and offers to US travel holidays.</div></article><article class="oc rv"><figure><img src="img/logo-trip.png" alt="Trip.com logo" loading="lazy"></figure><div class="beh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"></path><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"></path></svg><span>A partner, not a listing.</span></div><p>Growing fast with Thai travellers, approached as a B2B partnership.</p><div class="win in"><span>When they book</span><div class="ax"><i class="zone" style="left:70%;width:28%;--o:right"></i></div><div class="ends"><span>Months ahead</span><span>Arrival</span></div></div><div class="play"><b>Play:</b> capture Thai last-minute demand to lift low season.</div></article><!--/pr--></div>
   <p class="fine" data-t="df">Booking windows show each channel's pattern, not an exact scale.</p>
 </div></section>
 
 <section class="band lt c" id="career"><div class="wrap">
   <p class="eyebrow" data-t="re">Career</p>
   <h2 data-t="rh">From the front desk.<br>To the commercial desk.</h2>
-  <p class="sub" data-t="rs">Every role added one more part of the revenue chain.</p>
-  <ol class="tl rv" id="timeline"></ol>
+  <p class="sub" data-t="rs">Every job taught me one more part of how a hotel makes money.</p>
+  <ol class="tl rv" id="timeline"><!--pr--><li class=""><span class="yr">Early years</span><strong>Creative production, family business</strong><span>Radio spots, video and photo editing, from primary school to graduation</span></li><li class=""><span class="yr">2019</span><strong>Front Desk Receptionist</strong><span>Maesariang Viangngam Hotel</span></li><li class=""><span class="yr">2020</span><strong>Reservations Officer</strong><span>OTA inventory, pickup and channel reports</span></li><li class=""><span class="yr">2021</span><strong>Assistant General Manager</strong><span>B2B, OTA and marketing; record guest satisfaction</span></li><li class=""><span class="yr">2022</span><strong>Australia</strong><span>IBIS Hobart and W Brisbane internships</span></li><li class=""><span class="yr">2023</span><strong>Store Manager</strong><span>Massage Indulgence, Brisbane; revenue +140% YoY</span></li><li class=""><span class="yr">2024</span><strong>Sales Executive, then Sales Manager</strong><span>VHG Hospitality Asia; led a team of 5 in two countries</span></li><li class="now"><span class="yr">2026</span><strong>Digital Marketing Manager</strong><span>Holiday Inn Express &amp; Suites Bangkok Sukhumvit Asoke, an IHG brand hotel</span></li><!--/pr--></ol>
   <div class="kit">
-    <div class="panel"><h3 data-t="kw">What I work with.</h3><div id="skills"></div></div>
+    <div class="panel"><h3 data-t="kw">What I work with.</h3><div id="skills"><!--pr--><div class="sk"><div class="sk-h"><span class="ico" style="background:linear-gradient(150deg,#157BE5,#002D72)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l15-6v14L3 13z"></path><path d="M7 13v5h3"></path></svg></span><b>Marketing</b><small>7</small></div><div><span class="pill">Digital acquisition</span><span class="pill">SEO</span><span class="pill">Paid social</span><span class="pill">Website conversion</span><span class="pill">CRM and email automation</span><span class="pill">KOL partnerships</span><span class="pill">Agency management</span></div></div><div class="sk"><div class="sk-h"><span class="ico" style="background:linear-gradient(150deg,#1658B8,#001433)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></span><b>Distribution</b><small>3</small></div><div><span class="pill">OTA and distribution management</span><span class="pill">Meta search</span><span class="pill">Channel mix</span></div></div><div class="sk"><div class="sk-h"><span class="ico" style="background:linear-gradient(150deg,#E35205,#851726)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"></path><path d="M15 7h6v6"></path></svg></span><b>Revenue</b><small>3</small></div><div><span class="pill">Revenue optimisation</span><span class="pill">Pricing strategy</span><span class="pill">Commercial analytics</span></div></div><div class="sk"><div class="sk-h"><span class="ico" style="background:linear-gradient(150deg,#FFB86D,#E35205)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12l3 3 5-6"></path><circle cx="12" cy="12" r="9"></circle></svg></span><b>Sales</b><small>4</small></div><div><span class="pill">B2B sales</span><span class="pill">DMC and travel-agent partnerships</span><span class="pill">Group and series business</span><span class="pill">Team leadership</span></div></div><!--/pr--></div></div>
     <div class="panel"><h3 data-t="kl">Learning and systems.</h3>
-      <div class="creds" id="creds"></div>
+      <div class="creds" id="creds"><!--pr--><div class="cr"><div class="ico" style="background:linear-gradient(150deg,#E35205,#851726)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"></path><path d="M15 7h6v6"></path></svg></div><div><strong>Certification in Revenue Management for Hotels &amp; Resorts</strong><span>Dusit Thani College, 2026</span></div><em>Revenue</em></div><div class="cr"><div class="ico" style="background:linear-gradient(150deg,#157BE5,#002D72)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l15-6v14L3 13z"></path><path d="M7 13v5h3"></path></svg></div><div><strong>Google Digital Marketing &amp; E-commerce Specialization</strong><span>Google</span></div><em>Marketing</em></div><div class="cr"><div class="ico" style="background:linear-gradient(150deg,#1658B8,#001433)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg></div><div><strong>Google Data Analytics</strong><span>Google</span></div><em>Data</em></div><div class="cr"><div class="ico" style="background:linear-gradient(150deg,#FFB86D,#E35205)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12l3 3 5-6"></path><circle cx="12" cy="12" r="9"></circle></svg></div><div><strong>Sales Management Foundations Professional Certificate</strong><span>The Sales Management Association and LinkedIn</span></div><em>Sales</em></div><div class="cr"><div class="ico" style="background:linear-gradient(150deg,#002D72,#157BE5)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"></path><path d="M6 11v5c3 2 9 2 12 0v-5"></path><path d="M22 9v5"></path></svg></div><div><strong>Bachelor of Business Administration (BBA), Strategic Marketing</strong><span>University of the Thai Chamber of Commerce, Bangkok</span></div><em>Degree</em></div><!--/pr--></div>
       <p class="sys-h" data-t="sy">Systems I use every day</p>
-      <div class="sys" id="sys"></div>
+      <div class="sys" id="sys"><!--pr--><span style="--dot:#157BE5">OTA extranets</span><span style="--dot:#157BE5">IHG Boost</span><span style="--dot:#157BE5">Koddi</span><span style="--dot:#157BE5">Expedia TravelAds</span><span style="--dot:#157BE5">Expedia Accelerator</span><span style="--dot:#E35205">PMS</span><span style="--dot:#E35205">Booking engines</span><span style="--dot:#FFB86D">Mailchimp CRM automation</span><!--/pr--></div>
     </div>
   </div>
   <div class="built"><h3 data-t="bh">Built to run the business.</h3><p data-t="bs">Tools I designed so sales, reservations and partners work from one version of the truth.</p></div>
-  <div class="tools" id="tools"></div>
+  <div class="tools" id="tools"><!--pr--><article><div class="mock" aria-hidden="true"><div class="mrow"><i></i><b style="animation-delay:0s"></b><u></u></div><div class="mrow"><i></i><b style="animation-delay:0.35s"></b><u></u></div><div class="mrow"><i></i><b style="animation-delay:0.7s"></b><u></u></div><div class="mrow"><i></i><b style="animation-delay:1.0499999999999998s"></b><u></u></div></div><div class="txt"><h3>Package Rate Master</h3><p>Package pricing structure for Anurak and Visama Explorer Nan.</p></div></article><article><div class="mock" aria-hidden="true"><div class="cal"><i style="--c:rgba(255,255,255,.14);animation-delay:0s"></i><i style="--c:rgba(255,255,255,.14);animation-delay:0.25s"></i><i style="--c:#7cc0ff;animation-delay:0.5s"></i><i style="--c:#FFB86D;animation-delay:0.75s"></i><i style="--c:#7cc0ff;animation-delay:1s"></i><i style="--c:rgba(255,255,255,.14);animation-delay:1.25s"></i><i style="--c:rgba(255,255,255,.14);animation-delay:1.5s"></i><i style="--c:rgba(255,255,255,.14);animation-delay:0s"></i><i style="--c:rgba(255,255,255,.14);animation-delay:0.25s"></i><i style="--c:#FFB86D;animation-delay:0.5s"></i><i style="--c:#7cc0ff;animation-delay:0.75s"></i><i style="--c:#7cc0ff;animation-delay:1s"></i><i style="--c:#FFB86D;animation-delay:1.25s"></i><i style="--c:rgba(255,255,255,.14);animation-delay:1.5s"></i><i style="--c:rgba(255,255,255,.14);animation-delay:0s"></i><i style="--c:rgba(255,255,255,.14);animation-delay:0.25s"></i><i style="--c:#7cc0ff;animation-delay:0.5s"></i><i style="--c:#7cc0ff;animation-delay:0.75s"></i><i style="--c:#FFB86D;animation-delay:1s"></i><i style="--c:rgba(255,255,255,.14);animation-delay:1.25s"></i><i style="--c:rgba(255,255,255,.14);animation-delay:1.5s"></i></div></div><div class="txt"><h3>Contract rates and trackers</h3><p>Contract rates for three properties plus a Group and Series Booking Tracker.</p></div></article><article><div class="mock" aria-hidden="true"><ul class="chk"><li><span style="animation-delay:0s"></span><i style="width:70%"></i></li><li><span style="animation-delay:0.6s"></span><i style="width:55%"></i></li><li><span style="animation-delay:1.2s"></span><i style="width:80%"></i></li><li><span style="animation-delay:1.7999999999999998s"></span><i style="width:45%"></i></li></ul></div><div class="txt"><h3>Agent inspection SOP</h3><p>Process for FAM trips and agent site inspections.</p></div></article><!--/pr--></div>
 </div></section>
 
-<section class="band c" id="voices"><div class="wrap">
-  <p class="eyebrow" data-t="ve">In their words</p>
-  <h2 data-t="vh">Don't just take<br><span class="grad">my word for it.</span></h2>
-  <div id="quotes"></div>
-</div></section>
 
 <footer class="band dk c" id="contact"><div class="wrap">
   <p class="eyebrow" data-t="xe">Contact</p>
   <h2 data-t="xh">Many hotels.<br><span class="grad">One commercial engine.</span></h2>
-  <p class="sub" data-t="xs">Open to conversations about commercial strategy, distribution and partnerships, for one hotel or a whole portfolio.</p>
+  <p class="sub" data-t="xs">Thank you for reading this far. If something here made you think of your own hotel, one property or a whole portfolio, I would love to hear about it.</p>
   <p class="dir" data-t="xd">Where I am heading: commercial leadership at portfolio level, bringing sales, marketing and revenue together across many hotels.</p>
   <div class="cta"><a class="pillbtn" id="mail" href="#contact" data-t="x1">Email me</a><a class="more-link" href="https://www.linkedin.com/in/tippathai-kelvin" data-t="x2">Connect on LinkedIn</a></div>
   <div class="contact"><span id="em">Email shown when JavaScript is on</span> <button type="button" id="cp" class="cpy" data-t="xc">Copy</button><br>linkedin.com/in/tippathai-kelvin<br><span data-t="xb">Based in Bangkok, Thailand</span></div>
-  <p class="note" data-t="xn">Performance figures come from property reports at VHG Hospitality Asia, 2024 to 2026. Holiday Inn Express work shown as part of the BKKBA pre-opening. Partner and channel names and logos belong to their owners.</p>
+  <p class="note" data-t="xn">Performance figures come from property reports at VHG Hospitality Asia, 2024 to 2026. Holiday Inn Express work shown as part of the BKKBA pre-opening and opening. Partner and channel names and logos belong to their owners.</p>
 </div></footer>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Work preview"><button class="x" type="button" aria-label="Close">✕</button><button class="pv" type="button" aria-label="Previous">‹</button><img alt=""><p></p><button class="nx" type="button" aria-label="Next">›</button></div>
@@ -687,37 +872,38 @@ html[lang=th] .sub{line-height:1.6}
 {
 const $=id=>document.getElementById(id);
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const rio=new IntersectionObserver(es=>{for(const x of es){const v=x.target;if(x.isIntersecting)v.play().catch(()=>{});else v.pause()}},{threshold:.35});
 let L='en';try{if(localStorage.getItem('lang')==='th')L='th'}catch(e){}
 const tx=v=>typeof v==='object'&&v?(v[L]??v.en):v;
 
 const TH={
-n1:"ไฮไลต์",n10:"แบรนด์",bre:"ความสม่ำเสมอของแบรนด์",brh:'ตรงแบรนด์<br><span class="grad">ในทุกจุดสัมผัส</span>',brs:"ในช่วง pre-opening ทุกจุดสัมผัสต้องเริ่มจากศูนย์ ผมแปลงมาตรฐานระดับโลกของ Holiday Inn Express ให้เป็นชิ้นงานในพื้นที่ ที่แขก พาร์ทเนอร์ และทีมงานได้เห็นจริง",tke:"แบรนด์ที่เคลื่อนที่ได้",tkh:"รถรับส่งที่พาแบรนด์ไปทุกถนน",tkp:"รถตุ๊กตุ๊กรับส่งของโรงแรม แรปด้วยสี HIEX Blue พร้อมลายคลื่นสี Light Blue, Light Orange และ Orange โลโก้บนหลังคา \"Simple, Smart Travel\" ที่ข้างรถ และ \"Follow me to\" พร้อมลิงก์จองที่ท้ายรถ ทุกสีและตำแหน่งโลโก้เป็นไปตามคู่มือ Holiday Inn Express",tkc1:"HIEX Blue 288 C",tkc2:"ใช้เฉพาะสีแบรนด์",tkc3:"ทำงานร่วมกับ ASM Siam",tre:"ความถูกต้องที่แขกเห็นจริง",trh:"จับจุดที่แปลด้วยเครื่องพลาด",trp:"ผมตรวจหน้าภาษาไทยของโรงแรมบน IHG.com และขั้นตอนการจอง แล้วแจ้ง 48 จุด พร้อมคำแก้ที่นำไปใช้ได้ทันที เรียงตามระดับที่ทำให้แขกเข้าใจผิด ปัจจุบัน IHG รับทราบและกำลังดำเนินการแก้ไขแล้ว",trs1:"จุดที่ตรวจ",trs2:"ความสำคัญสูง ข้อมูลผิดหรือขัดกัน",trs3:"ประเภทหน้าที่ตรวจ",trl1:"เวลาเช็คอินและเช็คเอาต์ที่อ่านได้ว่าเที่ยงคืน แก้เป็น 15:00 และ 12:00 ตามรูปแบบไทย",trl2:"หน้าเดียวกันบอกว่ามีรถรับส่งในพื้นที่ และบอกว่าไม่มี",trl3:"ตัวเลขแปลกปลอมหน้าชื่อห้อง พบแบบเดียวกันที่โรงแรมอื่นด้วย จึงชี้สาเหตุระดับระบบ ไม่ใช่แค่ของเรา",trl4:"อภิธานศัพท์ภาษาไทย เพื่อใช้คำเดียวกันทุกหน้า",ve:"เสียงจากหัวหน้า",vh:'ไม่ต้องเชื่อผม<br><span class="grad">ฟังจากหัวหน้าผมได้เลย</span>',sce:"คิดแบบพอร์ตโฟลิโอ",sch:'พิสูจน์แล้วในระดับโรงแรม<br><span class="grad">พร้อมขยายสู่ระดับพอร์ตโฟลิโอ</span>',scs:"งานส่วนใหญ่ของผมดูแลมากกว่าหนึ่งโรงแรมอยู่แล้ว นี่คือเพลย์บุ๊กที่ผมพร้อมนำไปใช้ในระดับคลัสเตอร์ ประเทศ หรือภูมิภาค",xd:"เป้าหมายของผม: เป็นผู้นำด้าน commercial ในระดับพอร์ตโฟลิโอ ที่รวม sales, marketing และ revenue ให้ทำงานร่วมกันในหลายโรงแรม",n8:"แพ็กเกจ",n9:"ขยายผล",pke:"แพ็กเกจและราคา",pkh:'ตั้งราคาจากข้อมูล<br><span class="grad">สร้างแพ็กเกจอย่างมีเป้าหมาย</span>',pks:"ผมปรับราคาแพ็กเกจของ Anurak Community Lodge และ Cardamom Tented Camp ใหม่จากข้อมูลการจองในอดีต แล้วสร้างแพ็กเกจใหม่และดีลช่วง low season เพื่อเข้าถึงกลุ่มลูกค้าที่โรงแรมยังไม่ได้",pka:"ปรับราคาใหม่ สร้างใหม่สามเส้นทาง",lg1:"สร้างเองทั้งหมด: คอนเซปต์ เส้นทาง และราคา",lg2:"ปรับราคาใหม่จากข้อมูลในอดีต",pkx:"สามเส้นทางใหม่พาเขื่อนเชี่ยวหลานและทะเลสาบรัชชประภาไปถึงนักท่องเที่ยวงบประหยัด คนไทย และชาวต่างชาติที่อยู่ในไทย ในราคา 7,000 ถึง 7,700 บาทต่อท่าน เทียบกับแพ็กเกจหลักที่เริ่ม 11,440 บาท",pko:"ดีลช่วง low season ที่ผมคิดขึ้น",pkv:"ดูหน้าจริง",pkv2:"ดูหน้าจริง",pkan:"ราคาต่อท่าน (บาท)",pkc:"แคมป์เดียว มีเรตสำหรับลูกค้าทุกกลุ่ม",pkcn:"ปรับราคาใหม่จากข้อมูลในอดีต ครอบคลุมจำนวนคืน ประเภทเต็นท์ ผู้เดินทางคนเดียว และผู้พักอาศัยในกัมพูชา ราคาต่อท่าน (USD)",pkf:"ราคาที่ประกาศบนเว็บไซต์โรงแรม ณ พฤศจิกายน 2026",n2:"กรณีศึกษา",n3:"เครือข่าย",n4:"คอนเทนต์",n5:"ผลงาน",n6:"เส้นทางอาชีพ",n7:"ติดต่อ",
+n1:"ไฮไลต์",cs0:"ทุกเคสเริ่มจากปัญหาที่คุณอาจคุ้นเคย นี่คือสิ่งที่ผมทำ และสิ่งที่เปลี่ยนไป",hie:"ยินดีที่ได้รู้จักครับ",hih:'สวัสดีครับ ผม<span class="grad">เคลวิน</span>',hil:"โตมากับงานคอนเทนต์ เรียนรู้โรงแรมจากเคาน์เตอร์ต้อนรับ วันนี้ทำงานกับตัวเลข",hi0:"ที่บ้านผมทำงาน creative production ผมเลยได้ช่วยงานตั้งแต่ประถมจนเรียนจบ ทั้งอัดและตัดต่อสปอตรายการวิทยุ ตัดต่อวิดีโอ และทำภาพ ผมทำคอนเทนต์มาก่อนจะรู้จักคำว่า content marketing เสียอีก",hi1:"งานโรงแรมงานแรกของผมคือปี 2019 เช็กอินแขกอยู่ที่โรงแรมในแม่สะเรียง จากนั้นย้ายไปดูแลงานจอง แล้วขึ้นเป็นผู้ช่วยผู้จัดการทั่วไป",hi2:"ต่อมาผมไปออสเตรเลีย ฝึกงานโรงแรมที่ Hobart และ Brisbane แล้วเป็นผู้จัดการร้าน พอกลับมาเอเชีย ผมได้ดูแลการขายโรงแรมที่พักทั้งในไทยและกัมพูชา และช่วยพาโรงแรมใหม่ที่น่านจากยังไม่มียอดจองไปจนถึงวันเปิด",hi3:"วันนี้ผมดูแล digital marketing ที่ Holiday Inn Express &amp; Suites Bangkok Sukhumvit Asoke เราเพิ่งเปิดให้แขกเข้าพักอย่างเป็นทางการเมื่อ 23 ธันวาคม 2026 คุณเลยมาเจอผมในช่วงที่ยุ่งและสนุกมากพอดี",hi4:"ลองเลื่อนดูได้ตามสบายครับ ตัวเลขอยู่ถัดไปนี้เลย",hib:"อยู่กรุงเทพฯ พร้อมคุยเสมอครับ",cpk:"Caption สำหรับ SEO และ GEO",cph:"เขียนให้คนอ่าน ให้ Search และ AI เข้าใจ",cpp:"วันนี้คนหาโรงแรมผ่าน Google Search และผู้ช่วย AI ไม่ใช่แค่บนฟีด ผมจึงเขียน caption จากข้อเท็จจริงที่ระบบอ่านได้และแขกใช้ได้จริง ทั้งชื่อสถานที่ ระยะทาง เวลา และสิ่งที่รวมในราคา",cpl:"Caption ของ Reel นี้",tmh:"ทีมที่อยู่เบื้องหลังวันนี้",tmp:"ที่ Holiday Inn Express &amp; Suites Bangkok Sukhumvit Asoke ผมดูแลทีมเอเจนซี 4 คน และทำงานเคียงข้างฝ่ายขายและฝ่ายรายได้ใน Commercial Team ของโรงแรม",och:"ช่วงเปิดโรงแรม วางแผนเป็นรายวัน",ocs:"โรงแรมเปิดเมื่อ 23 ธันวาคม 2026 ผมวางแผนและผลิตคอนเทนต์ต่อเนื่องตั้งแต่ 24 ธันวาคม ถึง 31 มกราคม ทั้ง Facebook และ Instagram, Reels และ LinkedIn เป็นภาษาไทยและอังกฤษ เป้าหมายแรกคือ Branding และ Awareness ให้คนรู้ว่าโรงแรมเปิดแล้ว และจำได้ว่าแบรนด์นี้ให้อะไร",ocs1:"วันที่วางแผนโพสต์",ocs2:"Reels ตัดต่อด้วย Premiere Pro",ocs3:"โพสต์ LinkedIn สำหรับลูกค้า B2B",ocs4:"อาร์ตเวิร์กชุดเดียว ใช้ได้ทั้ง Facebook และ Instagram",rln:"แสดงแบบไม่มีเสียง เพราะเพลงได้สิทธิ์ใช้เฉพาะบนแพลตฟอร์มของ Meta",fdh:"ทุกโพสต์มีหน้าที่",dmk:"คอนเทนต์ตามดีมานด์",dmh:"หาเหตุผลที่คนจะเดินทาง แล้วโพสต์ก่อนลูกค้าจอง",dmp:"ผมไล่ดูอีเวนต์ในเมืองเทียบกับปฏิทิน แล้ววางโพสต์ไว้ล่วงหน้าก่อนแต่ละงาน โดยโพสต์คอนเสิร์ตและรับปริญญาทำมาสำหรับ boost แบบเสียเงิน",lik:"LinkedIn",lih:"โรงแรมเดิม ผู้ซื้อคนละกลุ่ม",lip:"บน LinkedIn ผู้อ่านคือ travel manager, เอเจนต์ หรือผู้จัดงานประชุม คำถามจึงเปลี่ยนไป: ราคารวมอะไรบ้าง ศูนย์ประชุมไกลแค่ไหน และต้องจองด้วยรหัสอะไร",n10:"แบรนด์",pfc:"โฆษณาแนวตั้ง 20 วินาที สำหรับ Reels, TikTok และ Stories ตัดต่อด้วย Premiere Pro",pfr:"วินัยเดียวกัน ในทุกจุดสัมผัส",bre:"จากแบรนด์สู่ตลาด",brh:'คำสัญญาเดียวของแบรนด์<br><span class="grad">ที่ทำมาเพื่อกรุงเทพฯ</span>',brs:"คุณน่าจะเคยได้ยินชื่อ Holiday Inn Express อยู่แล้ว งานของผมคือทำให้คุณมีเหตุผลที่จะเลือกเราในกรุงเทพฯ นี่คือวิธีที่คำสัญญาข้อเดียวของแบรนด์กลายเป็นโฆษณา",tke:"แบรนด์ที่เคลื่อนที่ได้",tkh:"รถรับส่งที่พาแบรนด์ไปทุกถนน",tkp:"ดีไซน์แรปสำหรับรถตุ๊กตุ๊กรับส่งของโรงแรม สี HIEX Blue พร้อมลายคลื่นสี Light Blue, Light Orange และ Orange โลโก้บนหลังคา \"Simple, Smart Travel\" ที่ข้างรถ และ \"Follow me to\" พร้อมลิงก์จองที่ท้ายรถ ทุกสีและตำแหน่งโลโก้เป็นไปตามคู่มือ Holiday Inn Express",tkc1:"HIEX Blue 288 C",tkc2:"ใช้เฉพาะสีแบรนด์",tkc3:"ทำงานร่วมกับ ASM Siam",tre:"ความถูกต้องที่แขกเห็นจริง",trh:"จับจุดที่แปลด้วยเครื่องพลาด",trp:"ผมตรวจหน้าภาษาไทยของโรงแรมบน IHG.com และขั้นตอนการจอง แล้วแจ้ง 48 จุด พร้อมคำแก้ที่นำไปใช้ได้ทันที เรียงตามระดับที่ทำให้แขกเข้าใจผิด ปัจจุบัน IHG รับทราบและกำลังดำเนินการแก้ไขแล้ว",trs1:"จุดที่ตรวจ",trs2:"ความสำคัญสูง ข้อมูลผิดหรือขัดกัน",trs3:"ประเภทหน้าที่ตรวจ",trl1:"เวลาเช็คอินและเช็คเอาต์ที่อ่านได้ว่าเที่ยงคืน แก้เป็น 15:00 และ 12:00 ตามรูปแบบไทย",trl2:"หน้าเดียวกันบอกว่ามีรถรับส่งในพื้นที่ และบอกว่าไม่มี",trl3:"ตัวเลขแปลกปลอมหน้าชื่อห้อง พบแบบเดียวกันที่โรงแรมอื่นด้วย จึงชี้สาเหตุระดับระบบ ไม่ใช่แค่ของเรา",trl4:"อภิธานศัพท์ภาษาไทย เพื่อใช้คำเดียวกันทุกหน้า",ve:"เสียงจากหัวหน้า",vh:'ไม่ต้องเชื่อผม<br><span class="grad">ฟังจากหัวหน้าผมได้เลย</span>',sce:"คิดแบบพอร์ตโฟลิโอ",sch:'พิสูจน์แล้วในระดับโรงแรม<br><span class="grad">พร้อมขยายสู่ระดับพอร์ตโฟลิโอ</span>',scs:"คุณอาจสงสัยว่าวิธีนี้ใช้ได้กับมากกว่าหนึ่งโรงแรมไหม ส่วนใหญ่ผมทำมาแล้วครับ และนี่คือเพลย์บุ๊กที่ผมพร้อมนำไปใช้กับคลัสเตอร์ ประเทศ หรือภูมิภาคของคุณ",xd:"เป้าหมายของผม: เป็นผู้นำด้าน commercial ในระดับพอร์ตโฟลิโอ ที่รวม sales, marketing และ revenue ให้ทำงานร่วมกันในหลายโรงแรม",n8:"แพ็กเกจ",n9:"ขยายผล",pke:"แพ็กเกจและราคา",pkh:'ตั้งราคาจากข้อมูล<br><span class="grad">สร้างแพ็กเกจอย่างมีเป้าหมาย</span>',pks:"ห้องหนึ่งห้องควรราคาเท่าไร ผมถามข้อมูลการจองก่อนเสมอ ผมปรับราคาของ Anurak Community Lodge และ Cardamom Tented Camp ด้วยวิธีนี้ แล้วสร้างแพ็กเกจใหม่ให้กลุ่มลูกค้าที่โรงแรมยังไม่ได้",pka:"ปรับราคาใหม่ สร้างใหม่สามเส้นทาง",lg1:"สร้างเองทั้งหมด: คอนเซปต์ เส้นทาง และราคา",lg2:"ปรับราคาใหม่จากข้อมูลในอดีต",pkx:"สามเส้นทางใหม่พาเขื่อนเชี่ยวหลานและทะเลสาบรัชชประภาไปถึงนักท่องเที่ยวงบประหยัด คนไทย และชาวต่างชาติที่อยู่ในไทย ในราคา 7,000 ถึง 7,700 บาทต่อท่าน เทียบกับแพ็กเกจหลักที่เริ่ม 11,440 บาท",pko:"ดีลช่วง low season ที่ผมคิดขึ้น",pkv:"ดูหน้าจริง",pkv2:"ดูหน้าจริง",pkan:"ราคาต่อท่าน (บาท)",pkc:"แคมป์เดียว มีเรตสำหรับลูกค้าทุกกลุ่ม",pkcn:"ปรับราคาใหม่จากข้อมูลในอดีต ครอบคลุมจำนวนคืน ประเภทเต็นท์ ผู้เดินทางคนเดียว และผู้พักอาศัยในกัมพูชา ราคาต่อท่าน (USD)",pkf:"ราคาที่ประกาศบนเว็บไซต์โรงแรม ณ พฤศจิกายน 2026",n2:"กรณีศึกษา",n3:"เครือข่าย",n4:"คอนเทนต์",n5:"ผลงาน",n6:"เส้นทางอาชีพ",n7:"ติดต่อ",
 h1:'เปลี่ยนดีมานด์<br><span class="grad">ให้เป็นรายได้</span>',
-hs:"กลยุทธ์เชิงพาณิชย์ ครบทั้ง Marketing, Revenue, Distribution และ Sales ตั้งแต่โรงแรมเดียวจนถึงพอร์ตโฟลิโอหลายประเทศ สร้างมาเพื่อ",
+hs:"ผมเชื่อม Marketing, Revenue, Distribution และ Sales เข้าด้วยกัน ตั้งแต่โรงแรมเดียวจนถึงพอร์ตโฟลิโอหลายประเทศ ทั้งหมดสร้างมาเพื่อ",
 hp:"&#8203;",c1:"ดูผลงาน",c2:"ติดต่อผม",ch1:"ROAS ช่วงเปิดตัว",ch2:"รายได้ OTA",
 hl:"ดูไฮไลต์",nh:"ตัวเลขทั้งหมด แบบเต็มๆ",np:"การเติบโตเทียบปีต่อปี พอร์ตโฟลิโอ VHG Hospitality Asia ปี 2024 ถึง 2026",ta:"ทั้งหมด",
-fe:"วิธีทำงาน",fh:'สี่ทีม<br><span class="grad">เป้าหมายรายได้เดียว</span>',fs:"Marketing สร้างดีมานด์ Distribution เก็บดีมานด์ Revenue ทำให้คุ้มที่สุด Sales ขยายให้ไกลขึ้น",
+fe:"วิธีทำงาน",fh:'สี่ทีม<br><span class="grad">เป้าหมายรายได้เดียว</span>',fs:"Marketing สร้างดีมานด์ Distribution เก็บดีมานด์ Revenue ทำให้คุ้มที่สุด Sales ขยายให้ไกลขึ้น งานของผมคือทำให้ทั้งสี่ทีมคุยกัน",
 ce:"กรณีศึกษา",chh:"โรงแรมจริง<br>ตัวเลขจริง",
-ne:"เครือข่าย B2B",nhh:'มีเพื่อน<br><span class="grad">ในทุกตลาด</span>',ns:"Travel agent และ DMC นำธุรกิจที่จองล่วงหน้านานและมูลค่าสูงมาให้ ซึ่ง OTA อย่างเดียวให้ไม่ได้ ผมสร้างพาร์ทเนอร์เหล่านี้ และทำให้พวกเขาส่งแขกมาอย่างต่อเนื่อง",
+ne:"เครือข่าย B2B",nhh:'มีเพื่อน<br><span class="grad">ในทุกตลาด</span>',ns:"OTA ไม่ได้พาลูกค้ามาให้ครบทุกกลุ่ม ลูกค้าที่วางแผนล่วงหน้าและพักนานกว่ามักมาทาง travel agent และ DMC ผมจึงออกไปเจอพวกเขาด้วยตัวเอง",
 s1:"สัญญาเทรดใน 7 ประเทศ",s2:"ดีลก่อนเปิดโรงแรม",s3:"ยอดจองกรุ๊ป",ph:"พาร์ทเนอร์ที่ดึงเข้ามาและปลุกให้กลับมา",
 gh:"ลงพื้นที่จริง",gs:"พาร์ทเนอร์สร้างได้ด้วยการเจอหน้ากัน ทั้งกับ market manager ของ OTA ในงานเทรดโชว์ และในงานอีเวนต์ของวงการ",ah:"เอเจนซี เดินไปทางเดียวกัน",ap:"ผมบรีฟและดูแลเอเจนซีทั้งด้าน digital marketing, โซเชียลมีเดีย และ PR เช่น Syndacast, Move Ahead Media และ Delivering Asia ตั้งเป้าหมายเชิงพาณิชย์ อนุมัติงานครีเอทีฟ และวัดผลแคมเปญจากยอดจองและ ROAS ไม่ใช่แค่ reach ที่ IHG ผมยังทำงานร่วมกับ IHGANA Marketing Shared Services ด้วย",
 th3:"งานขายเทรด ง่ายขึ้น",tp:"Contract rate ของทุกโรงแรม, Group and Series Booking Tracker, SOP สำหรับ Agent Inspection และ FAM Trip รวมถึง sales kit สำหรับลูกค้าทั่วไปและ VIP พาร์ทเนอร์จึงได้คำตอบที่เร็วและแม่นยำ",
-ke:"คอนเทนต์และครีเอเตอร์",kh:'ทุกโพสต์<br><span class="grad">มีเป้าหมาย</span>',ks:"ทุกโพสต์มีหน้าที่ ขยับช่วงเวลาการจอง เพิ่มยอดจองตรง หรือผูกการเข้าพักเข้ากับ loyalty",
+ke:"คอนเทนต์และครีเอเตอร์",kh:'ทุกโพสต์<br><span class="grad">มีเป้าหมาย</span>',ks:"ก่อนโพสต์อะไร ผมถามตัวเองข้อเดียวว่า โพสต์นี้มีไว้เพื่ออะไร ถ้าตอบไม่ได้ ก็ยังไม่โพสต์",
 kc:"โพสต์เปิดจอง Holiday Inn Express &amp; Suites Bangkok Sukhumvit Asoke พฤศจิกายน 2026",wh:"หกเหตุผลที่โพสต์นี้ได้ผล",
 oh:"ครีเอเตอร์ที่เปลี่ยนยอดวิวเป็นยอดจอง",op:"ผมคัดเลือกและบรีฟ KOL และครีเอเตอร์สายท่องเที่ยวที่มีผู้ติดตามตรงกับกลุ่มลูกค้าที่โรงแรมต้องการ แล้วสร้างคอนเทนต์ให้ผูกกับข้อเสนอที่จองได้จริง reach จึงกลายเป็นการเข้าพัก ไม่ใช่แค่ยอดวิว",
-we:"ผลงานคัดสรร",whh:"พร้อมตั้งแต่วันแรก",ws:"งานถ่ายภาพ sales kit และสื่อเปิดตัวสำหรับโรงแรมที่ยังสร้างไม่เสร็จ ทุกชิ้นมีหน้าที่เชิงพาณิชย์",
+we:"ผลงานคัดสรร",whh:"พร้อมตั้งแต่วันแรก",ws:"ตอนทำงานชุดนี้ โรงแรมยังสร้างไม่เสร็จเลยครับ ลองดูได้ตามสบาย ทุกชิ้นมีหน้าที่เชิงพาณิชย์ของมัน",
 de:"Distribution",dh:'ทุกช่องทาง<br><span class="grad">มีเพลย์บุ๊กของตัวเอง</span>',
 dq:"โรงแรมที่ชนะเรื่อง distribution ไม่ใช่โรงแรมที่อยู่บนช่องทางเยอะที่สุด แต่เป็นโรงแรมที่เข้าใจว่าลูกค้าแต่ละกลุ่มมาจากไหน",
 dqs:"จากโพสต์ LinkedIn ที่มีคนอ่านมากที่สุดของผม ครอบคลุม 3 โรงแรมในไทยและกัมพูชา",dl:"อ่านบน LinkedIn",
 d1:"ยอดผลิตจาก OTA",d2:"รายได้ OTA",d3:"ADR รักษาไว้ได้ขณะยอดโต",dp:"โรงแรมเดิม ห้องเดิม สิ่งที่ต่างคือการมองแต่ละช่องทางเป็นลูกค้าคนละกลุ่ม มีราคา จังหวะ และเนื้อหาของตัวเอง",
 df:"แถบช่วงการจองแสดงรูปแบบของแต่ละช่องทาง ไม่ได้วาดตามสเกลจริง",
-re:"เส้นทางอาชีพ",rh:"จากเคาน์เตอร์ต้อนรับ<br>สู่โต๊ะกลยุทธ์",rs:"ทุกบทบาทเพิ่มอีกหนึ่งข้อต่อในห่วงโซ่รายได้",
+re:"เส้นทางอาชีพ",rh:"จากเคาน์เตอร์ต้อนรับ<br>สู่โต๊ะกลยุทธ์",rs:"ทุกงานสอนผมเพิ่มอีกหนึ่งเรื่อง ว่าโรงแรมสร้างรายได้อย่างไร",
 kw:"สิ่งที่ผมถนัด",kl:"การเรียนรู้และระบบ",sy:"ระบบที่ใช้งานทุกวัน",bh:"เครื่องมือที่สร้างไว้ขับเคลื่อนธุรกิจ",bs:"เครื่องมือที่ผมออกแบบเอง ให้ทีมขาย ทีมสำรองห้องพัก และพาร์ทเนอร์ทำงานจากข้อมูลชุดเดียวกัน",cr1:"The Sales Management Association และ LinkedIn",
 cr2:"ปริญญาตรี บริหารธุรกิจบัณฑิต (BBA) สาขาการตลาดเชิงกลยุทธ์",cr3:"มหาวิทยาลัยหอการค้าไทย กรุงเทพฯ",cr4:"ระบบที่ใช้งานจริง",
 cr5:"OTA extranet, PMS, booking engine, Mailchimp CRM automation, IHG Boost, Koddi, Expedia TravelAds และ Expedia Accelerator",
-xe:"ติดต่อ",xh:'หลายโรงแรม<br><span class="grad">ขับเคลื่อนด้วยระบบเดียว</span>',xs:"ยินดีพูดคุยเรื่องกลยุทธ์เชิงพาณิชย์ distribution และพาร์ทเนอร์ ทั้งสำหรับโรงแรมเดียวและทั้งพอร์ตโฟลิโอ",
+xe:"ติดต่อ",xh:'หลายโรงแรม<br><span class="grad">ขับเคลื่อนด้วยระบบเดียว</span>',xs:"ขอบคุณที่อ่านมาถึงตรงนี้นะครับ ถ้ามีอะไรในหน้านี้ทำให้นึกถึงโรงแรมของคุณ จะโรงแรมเดียวหรือทั้งพอร์ตโฟลิโอ เล่าให้ผมฟังได้เลย",
 x1:"ส่งอีเมลหาผม",x2:"เชื่อมต่อบน LinkedIn",xc:"คัดลอก",xb:"อยู่ที่กรุงเทพฯ ประเทศไทย",
-xn:"ตัวเลขผลงานมาจากรายงานผลประกอบการของโรงแรมในเครือ VHG Hospitality Asia ปี 2024 ถึง 2026 ผลงาน Holiday Inn Express เป็นส่วนหนึ่งของ pre-opening โรงแรม BKKBA ชื่อและโลโก้ของพาร์ทเนอร์และช่องทางเป็นของเจ้าของแต่ละราย"
+xn:"ตัวเลขผลงานมาจากรายงานผลประกอบการของโรงแรมในเครือ VHG Hospitality Asia ปี 2024 ถึง 2026 ผลงาน Holiday Inn Express เป็นส่วนหนึ่งของช่วง pre-opening และเปิดโรงแรม BKKBA ชื่อและโลโก้ของพาร์ทเนอร์และช่องทางเป็นของเจ้าของแต่ละราย"
 };
 const EN={};document.querySelectorAll('[data-t]').forEach(el=>EN[el.dataset.t]=el.innerHTML);
 const UI={to:{en:"to",th:"เป็น"},ch:{en:"The challenge",th:"โจทย์"},did:{en:"What I did",th:"สิ่งที่ผมทำ"},soon:{en:"In progress. Results in 2027.",th:"กำลังดำเนินการ ผลลัพธ์มาในปี 2027"},soonc:{en:"Directing Phase 1 of the hotel photoshoot.",th:"กำกับการถ่ายภาพโรงแรม เฟส 1"},when:{en:"When they book",th:"ช่วงที่จอง"},ahead:{en:"Months ahead",th:"ล่วงหน้าหลายเดือน"},arr:{en:"Arrival",th:"วันเข้าพัก"},hub:{en:"Our hotels",th:"โรงแรมของเรา"},hubs:{en:"Thailand and Cambodia",th:"ไทยและกัมพูชา"},copied:{en:"Copied",th:"คัดลอกแล้ว"},sel:{en:"Select and copy",th:"เลือกแล้วคัดลอก"}};
@@ -729,7 +915,7 @@ const tiles=[
   ["Anurak Community Lodge","+35.6%",{en:"Direct booking ADR. Rate-led, not discount-led.",th:"ADR จองตรง โตด้วยราคา ไม่ใช่ส่วนลด"},{en:"Direct room nights +17.9%",th:"คืนเข้าพักจองตรง +17.9%"},"linear-gradient(160deg,#1658B8,#001433)"],
   [CAM,"+38%",{en:"DMC and B2B revenue. Trade-led growth.",th:"รายได้ DMC และ B2B โตด้วยเทรด"},{en:"DMC share 54.8% to 64.5%",th:"สัดส่วน DMC จาก 54.8% เป็น 64.5%"},"linear-gradient(160deg,#002D72,#157BE5)"],
   [{en:"Partners in 7 countries",th:"พาร์ทเนอร์ใน 7 ประเทศ"},"70+",{en:"Trade contracts signed. Partners worldwide.",th:"สัญญาเทรดที่เซ็น พาร์ทเนอร์ทั่วโลก"},{en:"Plus 20+ deals before opening",th:"อีก 20+ ดีลก่อนเปิดโรงแรม"},"linear-gradient(160deg,#0b3f8f,#001433)"],
-  ["Holiday Inn Express","195",{en:"Rooms to launch with IHG in Bangkok.",th:"ห้องพักที่จะเปิดตัวกับ IHG ในกรุงเทพฯ"},{en:"Results coming in 2027",th:"ผลลัพธ์จะมาในปี 2027"},"linear-gradient(160deg,#157BE5,#E35205)"]
+  ["Holiday Inn Express","195",{en:"Rooms opened with IHG in Bangkok, 23 December 2026.",th:"ห้องพักที่เปิดตัวกับ IHG ในกรุงเทพฯ 23 ธันวาคม 2026"},{en:"Results coming in 2027",th:"ผลลัพธ์จะมาในปี 2027"},"linear-gradient(160deg,#157BE5,#E35205)"]
 ];
 const uplift=[
   [{en:"OTA revenue",th:"รายได้ OTA"},"Anurak",100.1],
@@ -771,8 +957,8 @@ const cases=[
    big:"+38%",bl:{en:"DMC and B2B wholesale revenue",th:"รายได้ DMC และ B2B wholesale"},db:[[{en:"DMC share of revenue",th:"สัดส่วนรายได้จาก DMC"},54.8,64.5]],
    more:{en:"Total revenue +17.4%, DMC room nights +28.3%, blended ADR +16.3% since 2024.",th:"รายได้รวม +17.4% คืนเข้าพักจาก DMC +28.3% ADR เฉลี่ย +16.3% ตั้งแต่ปี 2024"}},
   {tag:"Holiday Inn Express & Suites Bangkok Sukhumvit Asoke",t:{en:"A new hotel.<br>A new chapter.",th:"โรงแรมใหม่<br>บทใหม่"},
-   c:{en:"Selling a 195-room hotel that is still being built, inside an international brand system.",th:"ขายโรงแรม 195 ห้องที่ยังสร้างไม่เสร็จ ภายใต้ระบบแบรนด์ระดับสากล"},
-   d:{en:"Leading pre-opening digital marketing and commercial activation with Revenue Management, IHG shared services and external agencies.",th:"นำทีม digital marketing และการขับเคลื่อนเชิงพาณิชย์ช่วง pre-opening ร่วมกับ Revenue Management, IHG shared services และเอเจนซีภายนอก"},
+   c:{en:"Selling a 195-room hotel before it was finished, then opening it on 23 December 2026, inside an international brand system.",th:"ขายโรงแรม 195 ห้องตั้งแต่ยังสร้างไม่เสร็จ จนเปิดให้บริการเมื่อ 23 ธันวาคม 2026 ภายใต้ระบบแบรนด์ระดับสากล"},
+   d:{en:"Leading pre-opening and opening digital marketing and commercial activation with Revenue Management, IHG shared services and external agencies.",th:"นำทีม digital marketing และการขับเคลื่อนเชิงพาณิชย์ตั้งแต่ช่วง pre-opening จนถึงเปิดโรงแรม ร่วมกับ Revenue Management, IHG shared services และเอเจนซีภายนอก"},
    soon:[{en:"Paid social and Google campaigns focused on direct revenue",th:"แคมเปญโซเชียลและ Google ที่เน้นรายได้จองตรง"},{en:"SEO across IHG.com and the hotel website",th:"SEO บน IHG.com และเว็บไซต์โรงแรม"},{en:"OTA and meta search merchandising: IHG Boost, Koddi, Expedia TravelAds and Accelerator",th:"Merchandising บน OTA และ meta search: IHG Boost, Koddi, Expedia TravelAds และ Accelerator"},{en:"Hotel photoshoot direction, Phase 1 complete",th:"กำกับการถ่ายภาพโรงแรม เฟส 1 เสร็จแล้ว"}],img:"img/kelvin-shoot.jpg"}
 ];
 const partners=["Discova","Easia Travel","Go Beyond","ICS Travel Group","G Adventures","Destination Asia","Khiri Travel","DTH Travel","H.I.S.","Go Vacation","Emotion Asia"];
@@ -783,15 +969,63 @@ const markets=[
   {k:"vn",n:{en:"Vietnam",th:"เวียดนาม"},s:{en:"A new market opened for Cardamom, with higher DMC rates",th:"ตลาดใหม่ที่เปิดให้ Cardamom ด้วยราคา DMC ที่สูงขึ้น"},x:.88,y:.30},
   {k:"sg",n:{en:"Singapore",th:"สิงคโปร์"},s:{en:"Trade partners for regional and short-haul demand",th:"พาร์ทเนอร์เทรดสำหรับดีมานด์ระยะใกล้ในภูมิภาค"},x:.30,y:.84}
 ];
-const why=[
-  [{en:"A hook that moves the booking window.",th:"Hook ที่ทำให้ลูกค้าจองเร็วขึ้น"},{en:"Bookings now open from 15 January 2027, earlier than guests expected.",th:"เปิดรับจองเข้าพักตั้งแต่ 15 มกราคม 2027 เร็วกว่าที่ลูกค้าคาดไว้"}],
-  [{en:"A clear offer. With dates.",th:"ข้อเสนอชัด พร้อมวันที่"},{en:"Up to 30% off. Book by 15 December, stay 15 January to 30 April.",th:"ลดสูงสุด 30% จองภายใน 15 ธันวาคม เข้าพัก 15 มกราคม ถึง 30 เมษายน"}],
-  [{en:"Loyalty, built in.",th:"ผูก loyalty ไว้ในตัว"},{en:"The IHG Global Cyber Sale is for IHG One Rewards members, growing direct members from day one.",th:"IHG Global Cyber Sale สำหรับสมาชิก IHG One Rewards ช่วยเพิ่มสมาชิกจองตรงตั้งแต่วันแรก"}],
-  [{en:"Location, proven.",th:"ทำเลที่พิสูจน์ได้"},{en:"Sukhumvit 23, near BTS Asok and MRT Sukhumvit. The first thing city guests check.",th:"สุขุมวิท 23 ใกล้ BTS อโศก และ MRT สุขุมวิท สิ่งแรกที่ลูกค้าในเมืองเช็ก"}],
-  [{en:"Bilingual by design.",th:"สองภาษาตั้งแต่ต้น"},{en:"English and Thai in one post, for international travellers and the domestic market.",th:"อังกฤษและไทยในโพสต์เดียว ถึงทั้งนักท่องเที่ยวต่างชาติและตลาดในประเทศ"}],
-  [{en:"Made to be found.",th:"ออกแบบให้ถูกค้นเจอ"},{en:"Brand, area and campaign hashtags reach beyond current followers.",th:"Hashtag แบรนด์ ย่าน และแคมเปญ พาโพสต์ไปไกลกว่าผู้ติดตามเดิม"}]
-];
 const kol=[[{en:"Match.",th:"จับคู่"},{en:"An audience that fits the guest.",th:"ผู้ติดตามตรงกับลูกค้า"}],[{en:"Brief.",th:"บรีฟ"},{en:"Story, angle and must-haves.",th:"เรื่องราว มุมมอง และสิ่งที่ต้องมี"}],[{en:"Offer.",th:"ข้อเสนอ"},{en:"A bookable deal in every post.",th:"ดีลที่จองได้ในทุกโพสต์"}],[{en:"Measure.",th:"วัดผล"},{en:"Bookings, not just views.",th:"ดูยอดจอง ไม่ใช่แค่ยอดวิว"}]];
+const pfsteps=[
+  [{en:"The promise.",th:"คำสัญญา"},{en:"Breakfast included with every stay. One of Holiday Inn Express's core brand promises, and the one I chose to lead with.",th:"อาหารเช้ารวมในทุกการเข้าพัก หนึ่งในคำสัญญาหลักของแบรนด์ Holiday Inn Express และเป็นข้อที่ผมเลือกมาเป็นตัวนำ"}],
+  [{en:"The market.",th:"ตลาด"},{en:"Bangkok city stays are compared rate by rate. Breakfast turns a price into value a guest can picture before they book.",th:"ห้องพักในกรุงเทพฯ ถูกเทียบกันทีละราคา อาหารเช้าเปลี่ยนตัวเลขให้เป็นความคุ้มที่ลูกค้านึกภาพออกก่อนกดจอง"}],
+  [{en:"The film.",th:"ตัววิดีโอ"},{en:"20 seconds, vertical, paced after the Holiday Inn Express Gen5 brand film and closed on the hotel's own logo.",th:"20 วินาที แนวตั้ง จังหวะตามวิดีโอแบรนด์ Holiday Inn Express Gen5 และปิดท้ายด้วยโลโก้ของโรงแรมเอง"}],
+  [{en:"Localised, not translated.",th:"ปรับให้เข้ากับคนไทย ไม่ใช่แค่แปล"},{en:"The Thai version is written for Thai guests, not word for word: <q>พักกี่คืน ก็อิ่มทุกเช้า</q>. Same promise, a line Thais would actually say.",th:"เวอร์ชันไทยเขียนให้คนไทยโดยเฉพาะ ไม่ได้แปลคำต่อคำ: <q>พักกี่คืน ก็อิ่มทุกเช้า</q> คำสัญญาเดิม ในประโยคที่คนไทยพูดกันจริง"}],
+  [{en:"One action.",th:"ให้ทำสิ่งเดียว"},{en:"The promise stays on screen in every shot. The last frame asks for one thing: book direct on ihg.com.",th:"คำสัญญาอยู่บนจอในทุกช็อต และเฟรมสุดท้ายขอแค่สิ่งเดียว คือจองตรงที่ ihg.com"}]
+];
+const team=[
+  ["",{en:"I lead",th:"ทีมที่ผมดูแล"},{en:"4 agency specialists",th:"ผู้เชี่ยวชาญจากเอเจนซี 4 คน"},[
+    [1,{en:"Digital marketing agency",th:"Digital Marketing Agency"},{en:"1 person",th:"1 คน"}],
+    [3,{en:"Social media agency",th:"Social Media Agency"},{en:"3 people",th:"3 คน"}]]],
+  ["w",{en:"I work with",th:"ทีมที่ผมทำงานร่วมด้วย"},{en:"The hotel's commercial team",th:"Commercial Team ของโรงแรม"},[
+    [1,"Assistant Director of Sales",{en:"1 person",th:"1 คน"}],
+    [1,"Sales Executive",{en:"1 person",th:"1 คน"}],
+    [1,"Revenue Specialist",{en:"1 person",th:"1 คน"}]]]
+];
+const man='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"/></svg>';
+const cpr=[
+  [{en:"Name real places.",th:"ระบุชื่อสถานที่จริง"},{en:"BTS Asok, MRT Sukhumvit, QSNCC, SWU Prasarnmit.",th:"BTS อโศก, MRT สุขุมวิท, QSNCC, มศว ประสานมิตร"}],
+  [{en:"Facts over adjectives.",th:"ข้อเท็จจริงมาก่อนคำสวย"},{en:"600 m to the MRT. Breakfast 6 to 10 am. Check-out at noon.",th:"ห่าง MRT 600 เมตร อาหารเช้า 6 ถึง 10 โมง เช็กเอาต์เที่ยง"}],
+  [{en:"Answer the question.",th:"ตอบคำถามที่คนถาม"},{en:"How do I get to the stadium from Asoke? The caption gives the route.",th:"จากอโศกไปสนามยังไง Caption บอกเส้นทางไว้แล้ว"}],
+  [{en:"Two languages, same facts.",th:"สองภาษา ข้อมูลเดียวกัน"},{en:"Thai and English in one post, each written to read naturally.",th:"ไทยและอังกฤษในโพสต์เดียว เขียนให้อ่านลื่นทั้งสองภาษา"}]
+];
+const reels=[
+  ["vid/reel-come-on-in.mp4","img/so/reel-come-on-in.jpg",{en:"Come on in.",th:"Come on in."},{en:"Opening Reel, 24 December 2026",th:"Reel เปิดโรงแรม 24 ธันวาคม 2026"}]
+];
+const fcat={dem:{en:"Follow demand",th:"ตามดีมานด์",c:"var(--orange)"},loc:{en:"Sell the location",th:"ขายทำเล",c:"var(--bright-blue)"},pro:{en:"Keep the promise",th:"ย้ำคำสัญญาแบรนด์",c:"var(--light-orange)"},mom:{en:"Own the moment",th:"ตามเทศกาล",c:"var(--middle-blue)"}};
+const feed=[
+  ["headliner","dem",{en:"Meet the real headliner.",th:"Meet the real headliner."},{en:"For concert-goers at Rajamangala, 16 and 17 January. Made for a paid boost.",th:"สำหรับคนไปคอนเสิร์ตที่ราชมังฯ 16 และ 17 ม.ค. ทำมาสำหรับ boost"}],
+  ["swu-4am","dem",{en:"Only one of you has to be up at 4 am.",th:"ตื่นตี 4 คนเดียวพอ"},{en:"For graduates' families at SWU Prasarnmit, on the same street. Made for a paid boost.",th:"สำหรับครอบครัวบัณฑิต มศว ประสานมิตร ซอยเดียวกับโรงแรม ทำมาสำหรับ boost"}],
+  ["santa","pro",{en:"Long night, Santa?",th:"Long night, Santa?"},{en:"Christmas Day, told through breakfast included until 10 am.",th:"วันคริสต์มาส เล่าผ่านอาหารเช้ารวมถึง 10 โมง"}],
+  ["countdowns","loc",{en:"One hotel. Three countdowns.",th:"One hotel. Three countdowns."},{en:"Three New Year countdowns close to the BTS.",th:"เคานต์ดาวน์ 3 ที่ ใกล้รถไฟฟ้า"}],
+  ["marathon","dem",{en:"Sleep. Stretch. Run.",th:"Sleep. Stretch. Run."},{en:"For runners in town for the Bangkok Marathon, 10 January.",th:"สำหรับนักวิ่งที่มางานกรุงเทพมาราธอน 10 ม.ค."}],
+  ["plate","pro",{en:"What's on your plate?",th:"What's on your plate?"},{en:"The breakfast buffet, one dish at a time.",th:"บุฟเฟต์อาหารเช้า ทีละจาน"}],
+  ["after-dark","loc",{en:"Asoke after dark.",th:"Asoke after dark."},{en:"The neighbourhood once the offices close.",th:"ย่านอโศกหลังเลิกงาน"}],
+  ["2027","mom",{en:"Room 2027 is ready.",th:"Room 2027 is ready."},{en:"New Year's Eve, as a room number.",th:"คืนสิ้นปี เล่าเป็นเลขห้อง"}],
+  ["qsncc","dem",{en:"Your 9 am is one stop away.",th:"ประชุม 9 โมง ห่างแค่ 1 สถานี"},{en:"For delegates at a big week at QSNCC, 20 to 24 January.",th:"สำหรับผู้ร่วมงานที่ QSNCC 20 ถึง 24 ม.ค."}],
+  ["first-breakfast","pro",{en:"Never skip breakfast.",th:"Never skip breakfast."},{en:"Resolution number one for 2027.",th:"ปณิธานข้อแรกของปี 2027"}],
+  ["swu-next","dem",{en:"Rehearsal done. Where to next?",th:"ซ้อมเสร็จแล้ว ไปไหนต่อ"},{en:"A second touch for the same graduation audience. Made for a paid boost.",th:"โพสต์ที่สองถึงกลุ่มรับปริญญาเดิม ทำมาสำหรับ boost"}],
+  ["home","mom",{en:"Getting home.",th:"Getting home."},{en:"The best part of the countdown.",th:"ส่วนที่ดีที่สุดของคืนเคานต์ดาวน์"}]
+];
+const dml=[
+  [{en:"10 Jan",th:"10 ม.ค."},{en:"Bangkok Marathon",th:"กรุงเทพมาราธอน"},{en:"Runners who need an early night",th:"นักวิ่งที่ต้องนอนเร็ว"}],
+  [{en:"16 Jan",th:"16 ม.ค."},{en:"SWU graduation rehearsal",th:"ซ้อมรับปริญญา มศว"},{en:"Families, on the same street as the campus",th:"ครอบครัวบัณฑิต อยู่ซอยเดียวกับมหาวิทยาลัย"}],
+  [{en:"16 to 17 Jan",th:"16 ถึง 17 ม.ค."},{en:"Stadium concert, Rajamangala",th:"คอนเสิร์ตที่ราชมังคลากีฬาสถาน"},{en:"Fans who need a bed after the show",th:"แฟนเพลงที่ต้องการที่นอนหลังจบงาน"}],
+  [{en:"20 to 24 Jan",th:"20 ถึง 24 ม.ค."},{en:"Big week at QSNCC",th:"งานใหญ่ที่ QSNCC"},{en:"Delegates, one MRT stop away",th:"ผู้ร่วมงาน ห่างแค่ 1 สถานี MRT"}]
+];
+const lig=[
+  ["li-address",{en:"Asoke has a new address.",th:"Asoke has a new address."},{en:"The opening announcement, for the trade.",th:"ประกาศเปิดโรงแรมสำหรับคู่ค้า"}],
+  ["li-rate",{en:"What is already in the rate?",th:"What is already in the rate?"},{en:"For travel managers: fewer lines on the folio.",th:"สำหรับ travel manager: ค่าใช้จ่ายในบิลน้อยลง"}],
+  ["li-qsncc",{en:"Big week at QSNCC?",th:"Big week at QSNCC?"},{en:"For meeting planners: one stop away.",th:"สำหรับผู้จัดงานประชุม: ห่างแค่ 1 สถานี"}],
+  ["li-code",{en:"One code to remember: BKKBA.",th:"One code to remember: BKKBA."},{en:"GDS codes, ready for agents' 2027 programmes.",th:"รหัส GDS พร้อมสำหรับโปรแกรมปี 2027 ของเอเจนต์"}]
+];
+let fsel='all';
+const fbox=()=>feed.map(f=>["img/so/"+f[0]+".jpg",f[2],f[3]]);
+const lbox=()=>lig.map(f=>["img/so/"+f[0]+".jpg",f[1],f[2]]);
 const gallery=[
   ["img/shoot-monitor.jpg",{en:"Hotel photoshoot direction",th:"กำกับการถ่ายภาพโรงแรม"},{en:"Every room type shot twice: wide for the website and OTAs, vertical for social.",th:"ถ่ายทุกประเภทห้องสองแบบ แนวนอนสำหรับเว็บไซต์และ OTA แนวตั้งสำหรับโซเชียล"}],
   ["img/shoot-direct.jpg",{en:"On set with the photographer",th:"ในกองถ่ายกับช่างภาพ"},{en:"Styling each corner so a guest can picture themselves in the room.",th:"จัดทุกมุมให้ลูกค้านึกภาพตัวเองอยู่ในห้องได้"}],
@@ -808,12 +1042,11 @@ const gallery=[
 const events=[
   ["img/ev-booking.jpg","c2 r2",{en:"Booking.com market manager",th:"พบ market manager ของ Booking.com"},{en:"Planning channel strategy for a new property.",th:"วางกลยุทธ์ช่องทางสำหรับโรงแรมใหม่"},"50% 35%"],
   ["img/ev-trip.jpg","r2 tall",{en:"Trip.com Group",th:"Trip.com Group"},{en:"Meeting the market manager to open a B2B partnership.",th:"พบ market manager เพื่อเปิดพาร์ทเนอร์ B2B"},"50% 55%"],
-  ["img/ev-techspace.jpg","r2 tall",{en:"Thailand Techspace 2025",th:"Thailand Techspace 2025"},{en:"Keeping up with hotel technology.",th:"ตามทันเทคโนโลยีโรงแรม"},"50% 30%"],
+  ["img/ev-booth-v2.jpg","r2 tall",{en:"Pitching at the booth",th:"นำเสนอที่บูธ"},{en:"Turning conversations into contracts.",th:"เปลี่ยนบทสนทนาให้เป็นสัญญา"},"60% 40%"],
   ["img/ev-tradeshow.jpg","c2 r2",{en:"Leading the trade show team",th:"นำทีมขายในงานเทรดโชว์"},{en:"Selling Anurak and Visama Explorer Nan direct to travellers.",th:"ขาย Anurak และ Visama Explorer Nan ตรงถึงนักท่องเที่ยว"},"50% 40%"],
   ["img/ev-ntcc-1.jpg","c2",{en:"NTCC Networking & SME Fair 2025",th:"NTCC Networking & SME Fair 2025"},{en:"Building relationships across the industry.",th:"สร้างความสัมพันธ์กับคนในวงการ"},"50% 30%"],
-  ["img/ev-booth.jpg","",{en:"Pitching at the booth",th:"นำเสนอที่บูธ"},{en:"Turning conversations into contracts.",th:"เปลี่ยนบทสนทนาให้เป็นสัญญา"},"50% 40%"],
-  ["img/ev-dida.jpg","",{en:"DIDA Engage Thailand",th:"DIDA Engage Thailand"},{en:"B2B distribution partners.",th:"พาร์ทเนอร์ B2B distribution"},"30% 40%"],
   ["img/ev-ntcc-2.jpg","c2",{en:"Hotelier to hotelier",th:"คุยกันแบบคนโรงแรม"},{en:"Sharing ideas with peers at NTCC.",th:"แลกเปลี่ยนไอเดียกับคนโรงแรมที่งาน NTCC"},"50% 30%"],
+  ["img/ev-dida.jpg","c2",{en:"DIDA Engage Thailand",th:"DIDA Engage Thailand"},{en:"B2B distribution partners.",th:"พาร์ทเนอร์ B2B distribution"},"30% 40%"],
   ["img/ev-party.jpg","c2",{en:"Celebrating with trade partners",th:"ฉลองกับพาร์ทเนอร์เทรด"},{en:"Year-end gathering with the travel trade.",th:"งานพบปะส่งท้ายปีกับพาร์ทเนอร์ท่องเที่ยว"},"50% 35%"]
 ];
 const ic={
@@ -830,13 +1063,14 @@ const ota=[
   {n:"Trip.com",l:"trip",i:"link",b:{en:"A partner, not a listing.",th:"พาร์ทเนอร์ ไม่ใช่แค่ลิสติ้ง"},g:{en:"Growing fast with Thai travellers, approached as a B2B partnership.",th:"โตเร็วในกลุ่มนักท่องเที่ยวไทย เข้าหาในฐานะพาร์ทเนอร์ B2B"},z:[70,98],o:"right",play:{en:"capture Thai last-minute demand to lift low season.",th:"เก็บดีมานด์คนไทยที่จองกระชั้นชิด เพื่อดันยอดช่วง low season"}}
 ];
 const tl=[
+  [{en:"Early years",th:"วัยเด็ก"},{en:"Creative production, family business",th:"งาน creative production ของที่บ้าน"},{en:"Radio spots, video and photo editing, from primary school to graduation",th:"สปอตวิทยุ ตัดต่อวิดีโอและภาพ ตั้งแต่ประถมจนเรียนจบ"}],
   ["2019",{en:"Front Desk Receptionist",th:"พนักงานต้อนรับส่วนหน้า"},"Maesariang Viangngam Hotel"],
   ["2020",{en:"Reservations Officer",th:"เจ้าหน้าที่สำรองห้องพัก"},{en:"OTA inventory, pickup and channel reports",th:"ดูแล inventory บน OTA, pickup และรายงานช่องทาง"}],
   ["2021",{en:"Assistant General Manager",th:"ผู้ช่วยผู้จัดการทั่วไป"},{en:"B2B, OTA and marketing; record guest satisfaction",th:"ดูแล B2B, OTA และการตลาด คะแนนความพึงพอใจสูงสุดเป็นประวัติการณ์"}],
   ["2022",{en:"Australia",th:"ออสเตรเลีย"},{en:"IBIS Hobart and W Brisbane internships",th:"ฝึกงานที่ IBIS Hobart และ W Brisbane"}],
   ["2023",{en:"Store Manager",th:"ผู้จัดการร้าน"},{en:"Massage Indulgence, Brisbane; revenue +140% YoY",th:"Massage Indulgence, Brisbane รายได้ +140% เทียบปีก่อน"}],
   ["2024",{en:"Sales Executive, then Sales Manager",th:"Sales Executive และ Sales Manager"},{en:"VHG Hospitality Asia; led a team of 5 in two countries",th:"VHG Hospitality Asia นำทีม 5 คนในสองประเทศ"}],
-  ["2026","Digital Marketing Manager",{en:"IHG Hotels & Resorts, Bangkok",th:"IHG Hotels & Resorts กรุงเทพฯ"}]
+  ["2026","Digital Marketing Manager",{en:"Holiday Inn Express & Suites Bangkok Sukhumvit Asoke, an IHG brand hotel",th:"Holiday Inn Express & Suites Bangkok Sukhumvit Asoke โรงแรมในแบรนด์ IHG"}]
 ];
 const skills=[
   {n:"Marketing",g:"linear-gradient(150deg,#157BE5,#002D72)",i:"mkt",k:["Digital acquisition","SEO",{en:"Paid social",th:"โฆษณาโซเชียล"},{en:"Website conversion",th:"Conversion บนเว็บไซต์"},{en:"CRM and email automation",th:"CRM และอีเมลอัตโนมัติ"},{en:"KOL partnerships",th:"พาร์ทเนอร์ KOL"},{en:"Agency management",th:"การบริหารเอเจนซี"}]},
@@ -861,7 +1095,7 @@ const scope=[["3",{en:"properties managed at once",th:"โรงแรมที�
 const plays=[
   {i:"globe",t:{en:"Channel playbook",th:"เพลย์บุ๊กช่องทาง"},d:{en:"One strategy per OTA, built from guest behaviour and booking-window data.",th:"กลยุทธ์แยกตาม OTA สร้างจากพฤติกรรมลูกค้าและข้อมูลช่วงเวลาการจอง"},pv:{en:"3 properties, 2 countries",th:"3 โรงแรม 2 ประเทศ"},rf:{en:"Country or cluster OTA strategy",th:"กลยุทธ์ OTA ระดับประเทศหรือคลัสเตอร์"}},
   {i:"rev",t:{en:"Rate architecture",th:"โครงสร้างราคา"},d:{en:"Package and rate ladders reset from historical data, with local-market and low-season levers.",th:"บันไดราคาแพ็กเกจที่ปรับจากข้อมูลในอดีต พร้อมเรตตลาดในประเทศและเครื่องมือช่วง low season"},pv:{en:"Anurak and Cardamom",th:"Anurak และ Cardamom"},rf:{en:"Pricing frameworks across hotels",th:"กรอบการตั้งราคาสำหรับหลายโรงแรม"}},
-  {i:"cal",t:{en:"Pre-opening readiness",th:"ความพร้อมก่อนเปิดโรงแรม"},d:{en:"Trade contracts, channels and a launch campaign live before day one.",th:"สัญญาเทรด ช่องทางขาย และแคมเปญเปิดตัว พร้อมก่อนวันแรก"},pv:{en:"Visama Explorer Nan, Holiday Inn Express Asoke",th:"Visama Explorer Nan, Holiday Inn Express Asoke"},rf:{en:"A regional pipeline of openings",th:"โรงแรมที่จะเปิดใหม่ทั้งภูมิภาค"}},
+  {i:"cal",t:{en:"Pre-opening readiness",th:"ความพร้อมก่อนเปิดโรงแรม"},d:{en:"Trade contracts, channels and a launch campaign live before day one.",th:"สัญญาเทรด ช่องทางขาย และแคมเปญเปิดตัว พร้อมก่อนวันแรก"},pv:{en:"Visama Explorer Nan, Holiday Inn Express & Suites Bangkok Sukhumvit Asoke",th:"Visama Explorer Nan, Holiday Inn Express & Suites Bangkok Sukhumvit Asoke"},rf:{en:"A regional pipeline of openings",th:"โรงแรมที่จะเปิดใหม่ทั้งภูมิภาค"}},
   {i:"link",t:{en:"Trade partner engine",th:"ระบบพาร์ทเนอร์เทรด"},d:{en:"Onboarding, contract rates and FAM trip SOPs for DMCs and travel agents.",th:"การดึงพาร์ทเนอร์เข้าระบบ contract rate และ SOP สำหรับ FAM trip ของ DMC และ travel agent"},pv:{en:"70+ contracts, 11 named partners",th:"70+ สัญญา พาร์ทเนอร์ 11 ราย"},rf:{en:"Regional B2B and wholesale programmes",th:"โปรแกรม B2B และ wholesale ระดับภูมิภาค"}},
   {i:"data",t:{en:"Shared commercial tools",th:"เครื่องมือ commercial ที่ใช้ร่วมกัน"},d:{en:"Rate masters, booking trackers and SOPs that teams actually adopt.",th:"Rate master, booking tracker และ SOP ที่ทีมนำไปใช้จริง"},pv:{en:"3 properties",th:"3 โรงแรม"},rf:{en:"Standard tools for a hotel group",th:"เครื่องมือมาตรฐานสำหรับกลุ่มโรงแรม"}},
   {i:"mkt",t:{en:"Agency and creator management",th:"การบริหารเอเจนซีและครีเอเตอร์"},d:{en:"Briefs tied to bookings and ROAS, not reach alone.",th:"บรีฟที่ผูกกับยอดจองและ ROAS ไม่ใช่แค่ reach"},pv:{en:"Syndacast, Move Ahead Media, Delivering Asia",th:"Syndacast, Move Ahead Media, Delivering Asia"},rf:{en:"Regional agency rosters",th:"การดูแลเอเจนซีระดับภูมิภาค"}}
@@ -874,7 +1108,7 @@ const quotes=[{
   tags:[{en:"Hospitality pre-opening experience",th:"ประสบการณ์เปิดโรงแรม"},{en:"Co-Founder, Rolling Hospitality",th:"Co-Founder, Rolling Hospitality"}]
 }];
 const journey=[
-  {n:"01",t:{en:"Discover",th:"รู้จัก"},d:{en:"Launch content and a photoshoot planned for every screen.",th:"คอนเทนต์เปิดตัว และงานถ่ายภาพที่วางแผนให้ใช้ได้ทุกหน้าจอ"},img:["img/post-launch.jpg","img/shoot-monitor.jpg"],items:[{en:"Bilingual launch post",th:"โพสต์เปิดตัวสองภาษา"},{en:"Wide and vertical shots",th:"ภาพแนวนอนและแนวตั้ง"}]},
+  {n:"01",t:{en:"Discover",th:"รู้จัก"},d:{en:"Launch content and a photoshoot planned for every screen.",th:"คอนเทนต์เปิดตัว และงานถ่ายภาพที่วางแผนให้ใช้ได้ทุกหน้าจอ"},img:["img/breakfast-poster-en.jpg","img/shoot-monitor.jpg"],items:[{en:"Bilingual launch post",th:"โพสต์เปิดตัวสองภาษา"},{en:"Wide and vertical shots",th:"ภาพแนวนอนและแนวตั้ง"}]},
   {n:"02",t:{en:"Book",th:"จอง"},d:{en:"One look across IHG.com, OTAs and the trade.",th:"ภาพลักษณ์เดียวกันทั้งบน IHG.com, OTA และช่องทางเทรด"},img:["img/saleskit.jpg","img/trial-stay-invite-v2.jpg"],items:[{en:"Trade sales kits",th:"Sales kit สำหรับเทรด"},{en:"Trial stay invitation",th:"บัตรเชิญ trial stay"}]},
   {n:"03",t:{en:"Arrive",th:"มาถึง"},d:{en:"The brand starts on the street, before the lobby.",th:"แบรนด์เริ่มตั้งแต่บนถนน ก่อนถึงล็อบบี้"},img:["img/barrier.jpg"],items:[{en:"Parking and welcome signage",th:"ป้ายที่จอดรถและป้ายต้อนรับ"},{en:"Shuttle tuk-tuk wrap (in design)",th:"ลายรถตุ๊กตุ๊กรับส่ง (กำลังออกแบบ)"}]},
   {n:"04",t:{en:"Stay",th:"เข้าพัก"},d:{en:"Consistent from the team uniform to the room screen.",th:"สม่ำเสมอตั้งแต่ชุดพนักงานจนถึงหน้าจอในห้องพัก"},img:["img/lanyard.jpg","img/shirt.jpg"],items:[{en:"Team lanyard and polo",th:"สายคล้องบัตรและเสื้อโปโลทีม"},{en:"In-room TV content (in progress)",th:"คอนเทนต์ทีวีในห้องพัก (กำลังทำ)"}]}
@@ -938,11 +1172,10 @@ const render=()=>{
   $('bento').innerHTML=events.map((g,i)=>`<figure class="${g[1]}" data-i="${i}" tabindex="0"><img src="${g[0]}" alt="${tx(g[2])}" loading="lazy" style="object-position:${g[4]}"><figcaption><b>${tx(g[2])}</b><span>${tx(g[3])}</span></figcaption></figure>`).join('');
   $('markets').innerHTML=markets.map(m=>`<div data-k="${m.k}"><b>${tx(m.n)}</b><span>${tx(m.s)}</span></div>`).join('');
   drawNet();
-  $('why').innerHTML=why.map(w=>`<li><div><b>${tx(w[0])}</b><span>${tx(w[1])}</span></div></li>`).join('');
   $('kolsteps').innerHTML=kol.map(s=>`<div><b>${tx(s[0])}</b>${tx(s[1])}</div>`).join('');
   $('gallery').innerHTML=gallery.map((g,i)=>`<figure data-i="${i}" tabindex="0"><div class="im"><img src="${g[0]}" alt="${tx(g[1])}" loading="lazy"></div><figcaption><b>${tx(g[1])}</b>${tx(g[2])}</figcaption></figure>`).join('');
   $('ota').innerHTML=ota.map(o=>`<article class="oc rv"><figure><img src="img/logo-${o.l}.png" alt="${o.n} logo" loading="lazy"></figure><div class="beh">${ic[o.i]}<span>${tx(o.b)}</span></div><p>${tx(o.g)}</p><div class="win"><span>${tx(UI.when)}</span><div class="ax"><i class="zone" style="left:${o.z[0]}%;width:${o.z[1]-o.z[0]}%;--o:${o.o}"></i></div><div class="ends"><span>${tx(UI.ahead)}</span><span>${tx(UI.arr)}</span></div></div><div class="play"><b>${tx(PL)}</b> ${tx(o.play)}</div></article>`).join('');
-  $('timeline').innerHTML=tl.map((t,i)=>`<li class="${i===tl.length-1?'now':''}"><span class="yr">${t[0]}</span><strong>${tx(t[1])}</strong><span>${tx(t[2])}</span></li>`).join('');
+  $('timeline').innerHTML=tl.map((t,i)=>`<li class="${i===tl.length-1?'now':''}"><span class="yr">${tx(t[0])}</span><strong>${tx(t[1])}</strong><span>${tx(t[2])}</span></li>`).join('');
   $('skills').innerHTML=skills.map(g=>`<div class="sk"><div class="sk-h"><span class="ico" style="background:${g.g}">${cic[g.i]}</span><b>${g.n}</b><small>${g.k.length}</small></div><div>${g.k.map(x=>`<span class="pill">${tx(x)}</span>`).join('')}</div></div>`).join('');
   $('tools').innerHTML=tools.map((w,i)=>`<article><div class="mock" aria-hidden="true">${mock[i]()}</div><div class="txt"><h3>${tx(w[0])}</h3><p>${tx(w[1])}</p></div></article>`).join('');
   $('levers').innerHTML=levers.map(l=>`<span>${tx(l[0])} <b>${tx(l[1])}</b></span>`).join('');
@@ -956,6 +1189,17 @@ const render=()=>{
   $('plays').innerHTML=plays.map(x=>`<article class="play rv"><div class="pi">${(ic[x.i]||cic[x.i])}</div><h3>${tx(x.t)}</h3><p>${tx(x.d)}</p><div class="pt"><div><small>${L==='th'?'พิสูจน์แล้วที่':'Proven at'}</small><span>${tx(x.pv)}</span></div><i aria-hidden="true">→</i><div><small>${L==='th'?'พร้อมสำหรับ':'Ready for'}</small><span>${tx(x.rf)}</span></div></div></article>`).join('');
   $('quotes').innerHTML=quotes.map(x=>`<figure class="qt rv"><span class="qm" aria-hidden="true">\u201C</span><blockquote>${x.q}</blockquote>${L==='th'?`<p class="qth">${x.th}<br><small>คำแปลโดยประมาณ ต้นฉบับเป็นภาษาอังกฤษ</small></p>`:''}<figcaption><span class="av">${x.i}</span><div><b>${x.n}</b><span>${tx(x.r)}</span><small>${tx(x.d)}</small></div><div class="qtags">${x.tags.map(t=>`<em>${tx(t)}</em>`).join('')}</div></figcaption><a class="more-link" href="https://www.linkedin.com/in/tippathai-kelvin/details/recommendations/">${L==='th'?'ดูบน LinkedIn':'Read it on LinkedIn'}</a></figure>`).join('');
   /* journey (Discover, Book, Arrive, Stay) kept in data, hidden until better imagery is ready */
+  $('pfsteps').innerHTML=pfsteps.map((x,i)=>`<div class="pfst rv"><b>0${i+1}</b><div><h3>${tx(x[0])}</h3><p>${tx(x[1])}</p></div></div>`).join('');
+  setAd(L);
+  $('tmg').innerHTML=team.map(t=>`<div class="tmc ${t[0]}"><b>${tx(t[1])}</b><strong>${tx(t[2])}</strong><ul>${t[3].map(m=>`<li><span class="ppl">${man.repeat(m[0])}</span><span>${tx(m[1])}<small>${tx(m[2])}</small></span></li>`).join('')}</ul></div>`).join('');
+  $('cpr').innerHTML=cpr.map(c=>`<li><b>${tx(c[0])}</b>${tx(c[1])}</li>`).join('');
+  $('rls').innerHTML=reels.map(r=>`<figure class="rl rv"><div class="rlf"><video muted loop playsinline preload="none" poster="${r[1]}" src="${r[0]}" aria-label="${tx(r[2])}"></video></div><figcaption><b>${tx(r[2])}</b>${tx(r[3])}</figcaption></figure>`).join('');
+  $('fdt').innerHTML=[['all',{en:'All',th:'ทั้งหมด'}],...Object.entries(fcat).map(([k,v])=>[k,v])].map(([k,v])=>`<button type="button" data-f="${k}" aria-pressed="${k===fsel}">${tx(v)}</button>`).join('');
+  $('feed').innerHTML=feed.map((f,i)=>`<figure data-i="${i}" tabindex="0" class="${fsel==='all'||fsel===f[1]?'':'off'}"><div class="im"><img src="img/so/${f[0]}.jpg" alt="${tx(f[2])}" loading="lazy"></div><figcaption><i style="background:${fcat[f[1]].c}"></i>${tx(fcat[f[1]])}</figcaption></figure>`).join('');
+  $('dml').innerHTML=dml.map(d=>`<li><b>${tx(d[0])}</b><span>${tx(d[1])}<small>${tx(d[2])}</small></span></li>`).join('');
+  $('lig').innerHTML=lig.map((f,i)=>`<figure data-i="${i}" tabindex="0"><img src="img/so/${f[0]}.jpg" alt="${tx(f[1])}" loading="lazy"></figure>`).join('');
+  watchReels();
+  moreBtns();
   $('rules').innerHTML=rules.map((r,i)=>`<div class="rule rv"><b>0${i+1}</b><h3>${tx(r.t)}</h3><p>${tx(r.d)}</p></div>`).join('');
   $('creds').innerHTML=creds.map(c=>`<div class="cr"><div class="ico" style="background:${c.g}">${cic[c.i]}</div><div><strong>${tx(c.t)}</strong><span>${tx(c.o)}</span></div><em>${tx(c.c)}</em></div>`).join('');
   $('sys').innerHTML=sys.map(x=>`<span style="--dot:${x[1]}">${x[0]}</span>`).join('');
@@ -999,6 +1243,20 @@ const lb=$('lb'),lbi=lb.querySelector('img'),lbp=lb.querySelector('p');let cur=0
 const ev2=events.map(e=>[e[0],e[2],e[3]]);
 const show=(i,list)=>{if(list)set=list;cur=(i+set.length)%set.length;const g=set[cur];lbi.src=g[0];lbi.alt=tx(g[1]);lbp.innerHTML=`<b>${tx(g[1])}</b>${tx(g[2])}`;lb.classList.add('open')};
 const close=()=>lb.classList.remove('open');
+const opened={};
+function moreBtns(){const n={bento:events.length,gallery:gallery.length,feed:feed.length};document.querySelectorAll('.morebtn').forEach(b=>{const k=b.dataset.more;b.textContent=L==='th'?`ดูทั้งหมด ${n[k]} ชิ้น`:`Show all ${n[k]}`;b.hidden=!!opened[k]||(k==='feed'&&fsel!=='all')})}
+document.querySelectorAll('.morebtn').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.more,g=$(k),i=6;opened[k]=true;g.classList.remove('fold');moreBtns();const f=g.children[i];if(f)f.focus({preventScroll:true})}));
+function watchReels(){document.querySelectorAll('#rls video').forEach(v=>{if(reduce){v.controls=true;return}rio.observe(v)})}
+$('fdt').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;fsel=b.dataset.f;document.querySelectorAll('#fdt button').forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelectorAll('#feed figure').forEach(f=>f.classList.toggle('off',!(fsel==='all'||feed[+f.dataset.i][1]===fsel)));$('feed').classList.toggle('fold',fsel==='all'&&!opened.feed);moreBtns()});
+const fopen=(el,list)=>{const f=el.closest('figure');if(f)show(+f.dataset.i,list())};
+$('feed').addEventListener('click',e=>fopen(e.target,fbox));
+$('lig').addEventListener('click',e=>fopen(e.target,lbox));
+['feed','lig'].forEach(id=>$(id).addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();fopen(e.target,id==='feed'?fbox:lbox)}}));
+let adL='en';
+function setAd(l){const v=$('bfv');if(!v||l===adL&&v.dataset.ok)return;adL=l;v.dataset.ok=1;const playing=!v.paused;v.poster=`img/breakfast-poster-${l}.jpg`;v.src=`vid/breakfast-20s-${l}.mp4`;document.querySelectorAll('.pft button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===l));if(playing)v.play().catch(()=>{})}
+document.querySelectorAll('.pft button').forEach(b=>b.addEventListener('click',()=>{setAd(b.dataset.v);$('bfv').play().catch(()=>{})}));
+$('bfsnd').addEventListener('click',()=>{const v=$('bfv');v.muted=!v.muted;$('bfsnd').setAttribute('aria-pressed',!v.muted);$('bfsnd').setAttribute('aria-label',v.muted?'Turn sound on':'Turn sound off');$('bfw').setAttribute('d',v.muted?'M17 9l4 6M21 9l-4 6':'M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12');if(!v.muted)v.play().catch(()=>{})});
+if(reduce){$('bfv').controls=true}else{new IntersectionObserver(es=>{for(const x of es){const v=x.target;if(x.isIntersecting)v.play().catch(()=>{});else v.pause()}},{threshold:.4}).observe($('bfv'))}
 $('tukfig').addEventListener('click',()=>show(0,[["img/tuktuk-wrap-v10e.jpg",{en:"BKKBA shuttle tuk-tuk wrap",th:"ดีไซน์แรปรถตุ๊กตุ๊กรับส่ง BKKBA"},{en:"Front, rear and both sides, in HIEX Blue with brand-palette waves.",th:"ด้านหน้า ท้าย และสองข้าง สี HIEX Blue พร้อมลายคลื่นในสีแบรนด์"}]]));
 $('tukfig').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();$('tukfig').click()}});
 $('gallery').addEventListener('click',e=>{const f=e.target.closest('figure');if(f)show(+f.dataset.i,gallery)});
